@@ -3,7 +3,7 @@
 # BASE: the program built from the tag fork-base, which is ferrous-llm v0.4.1 with the command longchat and nothing else.
 S=$(cd "$(dirname "$0")/../.." && pwd) M=${MODEL:-/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf} B=${BIN:-target/release/ferrous-llm}
 say() { sleep 20; echo; echo "# $1 | $(date +%T) | $(nvidia-smi --query-gpu=name,temperature.gpu,clocks.sm,clocks.mem,utilization.gpu,memory.used --format=csv,noheader)"; }
-lines() { grep --line-buffered -vE "^\[(load|mem)\]" | cut -d'|' -f1-4 | sed -u -E 's/\|( [0-9]+){12,}.*//'; }
+lines() { grep --line-buffered -vE "^\[(load|mem)\]" | stdbuf -oL cut -d'|' -f1-4 | sed -u -E 's/\|( [0-9]+){12,}.*//'; }
 say "the attention alone: median, tenth percentile, smallest, ms for all 28 layers"
 $B attnbench 1000 6000 30000 60000 120000
 say "the original engine: a chat of 29983 tokens"

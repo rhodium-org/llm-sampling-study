@@ -6,5 +6,5 @@ S=$(cd "$(dirname "$0")/../.." && pwd) M=${MODEL:?} B=${BIN:-target/release/ferr
 hot() { cat /sys/class/thermal/thermal_zone*/temp 2> /dev/null | sort -n | tail -1; }
 echo "# whole tokens and batches | $(date +%T) | $(lscpu | sed -n 's/^Model name: *//p'), ${THREADS:-4} threads | $(hot)"
 $B longchat --backend cpu --threads ${THREADS:-4} --model $M --chats $S/longc.txt --first 1 --step 9 --read shared+far1024 --ways original,normal,b0.25,b0.125,shared+far1024 \
-  --at ${AT:-50,1000,6000,12000,20000} --rounds ${ROUNDS:-3} --rest ${REST:-10} --batches 3 --max-tokens ${TOKENS:-16} 2>&1 | grep --line-buffered -vE "^\[(load|mem)\]" | cut -d'|' -f1-6 | sed -u -E 's/\|( [0-9]+){12,}.*//'
+  --at ${AT:-50,1000,6000,12000,20000} --rounds ${ROUNDS:-3} --rest ${REST:-10} --batches 3 --max-tokens ${TOKENS:-16} 2>&1 | grep --line-buffered -vE "^\[(load|mem)\]" | stdbuf -oL cut -d'|' -f1-6 | sed -u -E 's/\|( [0-9]+){12,}.*//'
 echo "# end | $(date +%T) | $(hot)"
