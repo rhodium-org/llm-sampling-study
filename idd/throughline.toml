@@ -139,4 +139,7 @@ needs = "incoming:answers"
 # the graphics card benchmark keeps its own questions
 [[sources]]
 namespace = "gpu"
-path = "../gpu/idd"
+# in this repository, but pinned like any other source, because others compose this graph by url
+url = "https://github.com/rhodium-org/llm-sampling-study"
+ref = "v1.0.0"
+subdir = "gpu/idd"
