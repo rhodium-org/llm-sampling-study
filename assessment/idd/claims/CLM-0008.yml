@@ -1,0 +1,18 @@
+uid: CLM-0008
+type: claim
+status: proposed
+title: Replies drift less when rare blocks count less than their full weight
+text: Blocks from far back are drawn rarely, and one over their probability can be
+  hundreds. When no block counts more than 16 times, replies after a long text stay
+  closer to the normal ones.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0003
+  type: about
+  stamp: sha256:f22f392f5d2e83e12742a9944abc57496cf15218e55695160d7d320161890344
+attrs:
+  origin: ai
+key: c9da1689-7155-428f-a016-e4565194e54d

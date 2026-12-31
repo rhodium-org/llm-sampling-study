@@ -5,7 +5,8 @@ title: A random butterfly for reading long texts
 text: 'While a long text is read, every token sees the first 256 tokens, the newest
   1024, and N from in between, in random blocks of 32: the same number for every
   doubling of the distance, counted one over their probability, drawn anew for every
-  layer. The batch that asks for output sees everything.'
+  layer. The end of the text, where the question usually is, sees everything: at
+  least the last 256 tokens.'
 rationale: Many tokens are read at once, so there is nothing to guide the choice;
   what is far away is seen by fewer tokens, but by some.
 normative: true
