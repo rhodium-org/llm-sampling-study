@@ -18,7 +18,7 @@ while read -r t i w what _; do
   case ",$what," in *,follow,*) [ $(has $t $i $w "follow exact") -ge 5 ] || done=;; esac
   [ -n "$done" ] && continue
   ninja -j 10 -C build-cuda llama-attn-cut > build-cuda.log 2>&1 || { echo "BUILD FAILED"; tail -5 build-cuda.log; exit 1; }
-  z=${w%%_*}; case $z in all) V="A=1";; batch) V="READ_BATCH=256";; far*) V="READ_FAR=${z#far}";; lim*) V="READ_FAR=${z#lim} LLAMA_ATTN_READ_LIMIT=16";;
+  z=${w%%_*}; case $z in all) V="A=1";; batch) V="READ_BATCH=256";; far*) V="READ_FAR=${z#far} LLAMA_ATTN_READ_LIMIT=0 LLAMA_ATTN_READ_WORDS=0";; lim*) V="READ_FAR=${z#lim} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0";;
     word*) V="READ_FAR=${z#word} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0.5";; *) echo "$w?"; touch $f.bad; continue;; esac
   case $w in *_*) V="$V LLAMA_ATTN_READ_FULL=${w#*_}";; esac
   case ",$what," in *,follow,*) cat $S/$K $O/replies.txt 2> /dev/null | grep -aE "^$t $i all exact " | cut -d' ' -f4- > $f.follow; V="$V FOLLOW=$f.follow"; [ -n "$C" ] || V="$V FOLLOW_ONLY=1";; esac
