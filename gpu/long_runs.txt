@@ -1,11 +1,15 @@
 # What long_texts.sh runs, in this order. Text 0 is for finding a rule, texts 1 to 3 are for judging it
 t120 0 far0 follow,exact
 t120 0 lim1024 follow,exact
+t120 0 word1024 follow,exact
+t120 0 word4096 follow,exact
 t120 0 far1024 follow
 t120 0 far4096 follow
 t120 0 lim4096 follow,exact
 t60 0 far0 follow,exact
 t60 0 lim1024 follow
+t60 0 word1024 follow,exact
+t60 0 word4096 follow
 t60 0 far1024 follow
 t120 0 far0_7-13 follow
 t120 0 far0_14-20 follow
