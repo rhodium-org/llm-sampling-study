@@ -1,0 +1,23 @@
+uid: MTH-0002
+type: method
+status: proposed
+title: Guided blocks for replies
+text: 'For each new token only a share of the past is read, in blocks of 32 neighbouring
+  tokens, the same for all query heads that share a key head. Certain are the first
+  block, the newest 32 tokens, every block that lately held at least 5% of a head''s
+  attention, and the block after it. The others are drawn at random, likelier the
+  more attention a block held, with a small floor. A drawn block counts one over
+  its probability: the logarithm is added to its scores. What a block held is remembered
+  from the last time it was read, less by a fifth for every token since. Everything
+  is read below about 300 tokens and for the first token after anything but the plain
+  continuation of the chat.'
+rationale: Attention is positive and adds up to one, so a sample of it gives a sum
+  with small errors, and where it falls moves slowly from token to token.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+attrs:
+  origin: hybrid
+key: 68b68026-c09d-42bc-a96a-6f7dee28d38f

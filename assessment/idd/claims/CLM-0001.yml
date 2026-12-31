@@ -1,0 +1,14 @@
+uid: CLM-0001
+type: claim
+status: proposed
+title: In long chats, looking back takes most of the time
+text: The time for a token grows evenly with the length of the chat, and nearly all
+  of the growth is attention.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+attrs:
+  origin: ai
+key: a54ec09c-bbad-42fe-a748-5d0d65962b0e

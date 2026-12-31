@@ -1,0 +1,15 @@
+uid: REQ-0004
+type: requirement
+status: proposed
+title: Show that the method was at work
+text: How much of the past was read, and how often everything was. A silent fallback
+  looks like perfect quality.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:faeb79706c0afd34d85b10a80f29925977e72b474e5ad3764934fa4e7d2c3eeb
+attrs:
+  priority: must
+  origin: ai
+key: 2e05229e-49ce-41c1-8345-2cbd876847b1

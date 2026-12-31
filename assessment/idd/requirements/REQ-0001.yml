@@ -1,0 +1,15 @@
+uid: REQ-0001
+type: requirement
+status: proposed
+title: Write down first what can be won
+text: The time of a whole token in the unmodified engine at several lengths, and
+  how much of it is attention.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:faeb79706c0afd34d85b10a80f29925977e72b474e5ad3764934fa4e7d2c3eeb
+attrs:
+  priority: must
+  origin: ai
+key: 28347180-b261-453e-9d12-5bfe678b805b

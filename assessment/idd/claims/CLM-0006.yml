@@ -1,0 +1,16 @@
+uid: CLM-0006
+type: claim
+status: proposed
+title: With far tokens, the time to read a text grows in proportion to its length
+text: Read in full, it grows with the square.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0003
+  type: about
+  stamp: sha256:c15774b2fb24596df6ac26e829ced87c1379d3b5f97fe090efe81e7dc4b6dcbf
+attrs:
+  origin: ai
+key: 27272444-9f47-4607-81c1-33712e22dbf1

@@ -1,0 +1,10 @@
+uid: QST-0002
+type: question
+status: proposed
+title: Do the methods work for other kinds of attention?
+text: Latent attention, sliding windows and hybrids with recurrent layers were left
+  out.
+normative: false
+attrs:
+  origin: ai
+key: 60d75e5d-9a12-4ac4-8187-a7a1a03e0d4e

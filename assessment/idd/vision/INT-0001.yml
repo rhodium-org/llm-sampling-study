@@ -1,0 +1,11 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Find out whether random, partial evaluation makes a language model answer
+  faster while its replies stay usable
+text: A model looks at everything that was said for every word it writes. The question
+  is how much of that can be left to chance, and what it costs.
+normative: false
+attrs:
+  origin: hybrid
+key: a9405c92-bdba-4acc-9e0a-311c45c38e13

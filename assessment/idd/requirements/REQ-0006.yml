@@ -1,0 +1,14 @@
+uid: REQ-0006
+type: requirement
+status: proposed
+title: Use public or invented texts only
+text: So that anyone can repeat it.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:faeb79706c0afd34d85b10a80f29925977e72b474e5ad3764934fa4e7d2c3eeb
+attrs:
+  priority: must
+  origin: ai
+key: 39a29ffe-0606-45ef-9f3d-6088ce879a36

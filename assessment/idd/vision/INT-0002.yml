@@ -1,0 +1,11 @@
+uid: INT-0002
+type: intent
+status: proposed
+title: Say what holds in general
+text: The methods and what is claimed about them name no engine. Each engine has
+  a graph of its own that brings the evidence and links to what it supports or contradicts,
+  so that a result of one program is not taken for a property of the method.
+normative: false
+attrs:
+  origin: hybrid
+key: f1e82608-588a-4b98-af8a-dc06f201e96b

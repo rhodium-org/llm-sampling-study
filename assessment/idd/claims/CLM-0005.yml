@@ -1,0 +1,17 @@
+uid: CLM-0005
+type: claim
+status: proposed
+title: What guided blocks save grows with the chat
+text: Measured against the best exact method, not only against an engine without
+  shared reads. The gain ends at the part of a token that is not attention.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0002
+  type: about
+  stamp: sha256:c1670ca922b29688858c4aa0da0218a48f7ddabd9f580e1fd2f054a503d6ac42
+attrs:
+  origin: ai
+key: 80b108ea-3f9c-4870-b1b6-a1ad8df4d697

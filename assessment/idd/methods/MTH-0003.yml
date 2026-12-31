@@ -1,0 +1,18 @@
+uid: MTH-0003
+type: method
+status: proposed
+title: A random butterfly for reading long texts
+text: 'While a long text is read, every token sees the first 256 tokens, the newest
+  1024, and N from in between, in random blocks of 32: the same number for every
+  doubling of the distance, counted one over their probability, drawn anew for every
+  layer. The batch that asks for output sees everything.'
+rationale: Many tokens are read at once, so there is nothing to guide the choice;
+  what is far away is seen by fewer tokens, but by some.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+attrs:
+  origin: hybrid
+key: 4d2295c7-4bd2-40ca-b4f3-1d111ec5a1e3

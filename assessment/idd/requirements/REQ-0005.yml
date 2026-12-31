@@ -1,0 +1,14 @@
+uid: REQ-0005
+type: requirement
+status: proposed
+title: Keep a method's name only for its rules
+text: An engine that uses other rules or constants says so.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:faeb79706c0afd34d85b10a80f29925977e72b474e5ad3764934fa4e7d2c3eeb
+attrs:
+  priority: must
+  origin: ai
+key: a46576f6-0f4d-4a1b-9b72-9d73383e6eb3

@@ -1,0 +1,14 @@
+uid: REQ-0007
+type: requirement
+status: proposed
+title: Report what did not carry over
+text: With the number that shows it.
+normative: true
+links:
+- target: INT-0002
+  type: derives_from
+  stamp: sha256:faeb79706c0afd34d85b10a80f29925977e72b474e5ad3764934fa4e7d2c3eeb
+attrs:
+  priority: must
+  origin: ai
+key: 749a5a7e-4816-4c75-9401-d5562e2b0341

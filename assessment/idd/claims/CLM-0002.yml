@@ -1,0 +1,17 @@
+uid: CLM-0002
+type: claim
+status: proposed
+title: Shared reads pay and lose nothing
+text: They are faster in every long chat, and the replies are those of the original
+  up to rounding.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0001
+  type: about
+  stamp: sha256:b03fd5936dc0a61364b3e9a253895cf2dd3e917af10b6b5daccdbcd2a6257d2c
+attrs:
+  origin: ai
+key: 32c2fce8-98e5-4d40-b768-2927c313d4e4

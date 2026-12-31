@@ -1,0 +1,14 @@
+uid: MTH-0001
+type: method
+status: proposed
+title: Shared reads
+text: In many models several query heads share one head of keys and values. They
+  read it once instead of once each. Nothing is left out, only the rounding may differ.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+attrs:
+  origin: hybrid
+key: 66d11621-8e83-4319-bb29-3688048e2148

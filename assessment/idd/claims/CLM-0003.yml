@@ -1,0 +1,17 @@
+uid: CLM-0003
+type: claim
+status: proposed
+title: With a quarter of the past, replies are as good as with other rounding
+text: Two readers who do not know which is which find the same facts, meaning and
+  quality as in replies that differ from the normal ones in rounding only.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0002
+  type: about
+  stamp: sha256:c1670ca922b29688858c4aa0da0218a48f7ddabd9f580e1fd2f054a503d6ac42
+attrs:
+  origin: ai
+key: e694d87c-f1d2-4aee-b7b9-2dfbbe67ab51

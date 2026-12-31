@@ -1,0 +1,9 @@
+uid: QST-0001
+type: question
+status: proposed
+title: Do larger models need more or less of the past?
+text: Quality was read on a model with 1.5 billion weights.
+normative: false
+attrs:
+  origin: ai
+key: fef2cab3-57a7-4042-8eaf-525cfe0a5109
