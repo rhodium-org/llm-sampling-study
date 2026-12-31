@@ -24,7 +24,7 @@ The readers saw neither the keys nor each other's scores.
 
 Both readers are language models, not people: the first is Claude Opus 5.6, the second Claude Sonnet 5.6.
 
-The scores in `first/` are from an earlier version of the replies and are not used in any table. They taught two things. Two readings by the same model
+The scores in `first/` are from a first pass over the same replies about facts and documents and are not used in any table. They taught two things. Two readings by the same model
 agreed on the meaning of all 130 replies, which says that the model is steady and not that another judge would agree. And both had asked an adviser
 model about the scale and changed scores after it. Another model with the replies in another order agreed on 95 of 100 and 28 of 30. Since then the
 readers are two different models, each with a sheet of its own, and take no advice.
