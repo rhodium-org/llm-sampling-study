@@ -3,6 +3,9 @@ t120 0 far0 follow,exact
 t120 0 lim1024 follow,exact
 t120 0 word1024 follow,exact
 t120 0 word4096 follow,exact
+t30 chats word1024 replies
+t30 chats lim1024 replies
+t30 chats all replies
 t60 0 word1024 follow,exact
 t60 0 far0 follow
 t60 0 lim1024 follow
