@@ -1,0 +1,166 @@
+# ferrous-llm: what carried over
+
+[ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) is an inference engine written from scratch in Rust and CUDA. The fork
+[rhodium-org/ferrous-llm](https://github.com/rhodium-org/ferrous-llm) (branch `sampled-attention`, from v0.4.1) got the three methods of
+[assessment](../../assessment): shared reads, guided blocks for replies, and a random butterfly for reading long texts. This folder has what was
+measured, how, and by which script. The model is Qwen2.5-1.5B-Instruct (Q4_K_M) with a memory in FP16, unless something else is said.
+
+## In short
+
+| What | Result |
+|---|---|
+| Shared reads on a card | A token after 30000 others takes 7.5 ms instead of 193 on an RTX 2060, exact up to rounding. Reading 30000 tokens takes 88 s instead of 272 |
+| Guided blocks, a quarter read | 5.6 instead of 7.5 ms after 30000 tokens, 8.4 instead of 15.8 after 120000. Replies as good as with other rounding |
+| Without a card, on a laptop | 309 ms with the loops of the original, 197 with shared reads, 109 with a quarter read, after 30000 tokens |
+| Random far tokens for reading | 66 instead of 88 s for 30000 tokens on the RTX 2060, 32 instead of 49 minutes on the laptop. Quality: not judged yet |
+
+Nearly all of the gain on a card is exact. The original engine is fast in short chats and leaves most of the card idle in long ones.
+
+## Where the time goes
+
+The original gives each of the 12 query heads one group of 128 threads. It walks over the past in four strands, one step after the other, so a longer
+chat means more steps, and most of the card waits for memory. Heads that share keys and values read them once each. So the time grows evenly with the
+chat, and a faster card does not help: a token after 30000 others takes 192 ms on an RTX 2060 and 191 ms on an RTX 3090. Looking back is 185 of the
+192 ms; everything else takes 5 ms, whatever the length.
+
+## Whole tokens on a card
+
+RTX 2060, nothing else on the card, ms for one token of a reply, everything included. The ways took turns, three rounds (two from 60000 on); smallest
+and largest of the rounds. (x) = times as fast as shared reads, the best exact method. "Original program" is the engine without our changes, "Original"
+the same attention inside the fork. Beyond 32768 tokens the model was not trained, so there only the speed means something.
+
+| Tokens before | Original program | Original | Shared reads | Blocks, all | Blocks, 25% | Blocks, 12.5% |
+|---|---|---|---|---|---|---|
+| 50 | 4.9 | 5.0-5.1 | 4.8-4.9 | 4.9 (0.99x) | 4.9 (0.99x) | 4.9 (0.99x) |
+| 1000 | 10.8-10.9 | 10.9-11.0 | 4.9-5.0 | 5.0 (0.99x) | 5.0 (0.99x) | 5.0 (0.99x) |
+| 6000 | 42.0-42.1 | 42.2-42.3 | 5.2-5.3 | 5.4 (0.97x) | 5.0-5.1 (1.04x) | 5.0 (1.05x) |
+| 12000 | 79.8 | 80.3 | 5.8-5.9 | 6.0-6.1 (0.96x) | 5.2 (1.13x) | 5.1-5.2 (1.14x) |
+| 20000 | 129.9 | 130.5-130.7 | 6.5-6.6 | 6.9-7.0 (0.95x) | 5.4-5.5 (1.20x) | 5.2-5.3 (1.25x) |
+| 29982 | 192.3-192.4 | 192.4-193.6 | 7.5-7.7 | 7.9-8.1 (0.95x) | 5.6-5.8 (1.33x) | 5.2-5.5 (1.42x) |
+| 60000 | - | 380.1 | 10.3 | - | 6.5 (1.59x) | 5.7 (1.80x) |
+| 120000 | - | 755.5-756.1 | 15.8 | - | 8.3-8.4 (1.90x) | 6.7-6.9 (2.37x) |
+
+At 30000 tokens shared reads make a token 26 times as fast, and that is exact up to rounding; sampling adds a factor of 1.3 at 30000, 1.6 at 60000 and
+1.9 at 120000 tokens. Choosing the blocks is included. It takes 0.3 ms per token at 30000 tokens and 0.8 ms at 120000 on the processor of that computer,
+an AMD Ryzen 7 4750G.
+
+An RTX 3090 needs 3.8 ms with shared reads after 30000 tokens. There guided blocks save nothing below 8000 tokens and 14% at 26000 (3.18 instead of
+3.70 ms). That card ran another service, so only quiet moments count and there is no table.
+
+Qwen2.5-7B-Instruct-1M (Q4_K_M), all of it on the RTX 2060:
+
+| Tokens before | Original | Shared reads | Blocks, 25% |
+|---|---|---|---|
+| 1000 | 22.5 | 17.0 | 17.0 |
+| 6000 | 55 | 18.2 | 17.4 |
+| 12000 | 94 | 19.6 | 17.6 |
+
+## Without a card
+
+The option `--backend cpu` of the fork runs a dense model without an NVIDIA card or driver. The original engine cannot do that: its last step for every
+token, the output head, runs on a card. A laptop with an Intel i5-8265U, 4 threads, one token of a reply, everything included, ms. The ways took turns,
+three rounds, ten seconds of rest before each; median, and smallest and largest of the rounds:
+
+| Tokens before | Loops of the original | Shared reads, same bits | Blocks, 25% | Blocks, 12.5% |
+|---|---|---|---|---|
+| 50 | 82 (81-82) | 82 (81-97) | 81 (80-82) | 82 (80-83) |
+| 1000 | 96 (90-104) | 91 (85-121) | 86 (83-98) | 90 (83-128) |
+| 6000 | 120 (120-121) | 102 (102-109), 1.2x | 85 (84-128), 1.4x | 83 (81-87), 1.4x |
+| 12000 | 169 (168-172) | 125 (124-132), 1.4x | 90 (89-91), 1.9x | 84 (84-84), 2.0x |
+| 20000 | 233 (233-243) | 185 (158-188), 1.3x | 97 (96-98), 2.4x | 89 (87-92), 2.6x |
+| 29982 | 309 (309-317) | 197 (195-198), 1.6x | 109 (108-109), 2.9x | 96 (93-98), 3.2x |
+
+(x) = times as fast as the loops of the original. About 80 ms of every token are matrix products and stay. This processor has no AVX-512, for which the
+engine has better code.
+
+A batch of 16 tokens of a prompt, ms:
+
+| Tokens before | Loops of the original | Shared reads, same bits | With 1024 far tokens |
+|---|---|---|---|
+| 1000 | 1059 | 1170 | 1023 |
+| 6000 | 1521 | 1168 | 1023 |
+| 12000 | 2404 | 1411 | 1022 |
+| 20000 | 3981 | 1766 | 1017 |
+| 29982 | 5876 | 2192 | 1013 |
+
+From these, reading 30000 tokens takes 98 minutes with the loops of the original, 49 with shared reads and 32 with far tokens. A laptop that works
+without a rest gets hot and slows down: read in one go, the same text took 44 minutes with far tokens. A text of 11992 tokens read in one go took 27
+minutes with the loops of the original, 20 with shared reads and 18 with far tokens. That is 1.35 to 1.4 times what the single batches say in all three
+ways, so the ratio between them holds. Each way was read once, and some light work ran beside the first two of these.
+
+## Replies
+
+The 26 long chats of this repository, 2700 to 30000 tokens, each read once and answered in every way from the same memory. Two blind readers, Claude
+Opus 5.6 and Claude Sonnet 5.6, scored the complete replies: each had a sheet in another order, no key, and took no advice ([judge](judge)). The
+yardstick is "other rounding", the shared reads: exact, but added up in another order, which already changes the wording of most replies. Points and
+quality are the mean of both readers.
+
+| Attention | 20 chats, single facts: points of 75 | Quality 0-2 | Same meaning as the original | 6 questions about a whole document: points of 31 | Quality 0-2 | Same meaning |
+|---|---|---|---|---|---|---|
+| Original (reference) | 68 | 1.40 | | 22 | 1.42 | |
+| Everything, other rounding | 69 | 1.43 | 11.5 of 20 | 21 | 1.42 | 4 of 6 |
+| Blocks, 25% | 68 | 1.50 | 11.5 of 20 | 22.5 | 1.33 | 2 of 6 |
+| Blocks, 12.5% | 70.5 | 1.50 | 9 of 20 | 18 | 0.83 | 1 of 6 |
+
+With a quarter read, facts, quality and meaning are what other rounding gives. Answers about a whole document have as many points, but more often other
+ones than the original. With an eighth read those answers get worse: 95% of the resampled differences in quality lie between -0.92 and -0.17.
+
+The readers agree on the meaning of 125 of 130 replies, scored the same reply alike when it came twice (52 of 52), and found every hidden copy of the
+reference. The next word is the one of the original in 98.6% of 2921 places with other rounding, in 96.0% with a quarter read and in 92.7% with an
+eighth. All replies are in `results/replies.txt`, all scores in `judge/tally.txt`.
+
+## Reading long texts
+
+RTX 2060, one chat of 29982 tokens from beginning to end:
+
+| Way | Seconds | Tokens per second in each fifth of the text |
+|---|---|---|
+| Original engine | 272 | 303, 166, 111, 84, 67 |
+| Shared reads | 88 | 465, 388, 336, 302, 271 |
+| 1024 far tokens | 66 | 474, 473, 458, 444, 425 |
+| Start and newest only | 65 | 486, 483, 466, 453, 436 |
+
+With far tokens a text of 120000 tokens was read in 274 s, at an even speed. The attention of a batch of 16 tokens then takes 2.4 ms at any length,
+instead of 26 ms with shared reads and 207 ms in the original at 30000 tokens. The other work of a batch takes about 31 ms and stays, which is why far
+tokens win less here than their attention alone would allow.
+
+16 long texts of 12000 to 30000 tokens were read in different ways and then answered with the attention of the original engine: everything with other
+rounding, the start and the newest tokens only, 1024 far tokens with and without a limit of 16 on what a drawn block counts, and 4096 far tokens. The
+last of these runs and the blind reading of the replies are still to come, so nothing is said here about quality yet.
+
+## What did not carry over
+
+- **Guided blocks in chats of ordinary length on a card.** After 6000 tokens they save 0.2 of 5.3 ms. Looking back is so fast there that the other 5 ms
+  hide it.
+- **Most of the gain of far tokens.** They cut the attention of a batch to a tenth, but this engine reads prompts in batches of 16 tokens with 31 ms of
+  other work each, so a text of 30000 tokens takes a quarter less time and not nine tenths.
+- **"The batch that asks for output sees everything."** In llama.cpp that batch has up to 512 tokens and holds the question. Here it has 16, which is too
+  few, so the last 256 tokens see everything.
+- **The bits of the original on a card.** Its kernel adds up four strands, and they are why it is slow. Shared reads add up in another order, so the last
+  bits differ. On the processor they are the same.
+- **An idea from a review of the code:** a block that was drawn with a high weight is remembered with too little attention. Correcting that made no reply
+  better: the next word was the one of the original in 95.8 instead of 96.0% of the places with a quarter read. The rule stayed as it is.
+
+## Limits
+
+- One small model for the replies, two cards, one laptop. The larger model was only timed.
+- The readers of the replies are language models, and 26 and 16 chats cannot settle small differences.
+- Texts of more than 30000 tokens were only timed. For llama.cpp there are signs that far tokens lose facts at 120000 tokens.
+- What the original project says about its own speed was not checked.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `base.sh`, `timing.sh`, `timing_split.sh` | the original engine first; then all ways in turns; then a larger model |
+| `processor.sh` | whole tokens and batches on a computer without a card |
+| `replies.sh`, `reading.sh` | replies in all ways from the same memory; replies after a text was read in different ways |
+| `same.sh`, `chat.sh` | is the fork without options the original? the program as a person uses it |
+| `report.py`, `report_processor.py`, `mksheets.py`, `tally.py` | tables from the timings; sheets for the blind readers; their scores |
+| `results/` | what the scripts printed: times, every reply, the tests |
+| `judge/` | the sheets, what the readers were told, their scores and the keys |
+| `idd/` | the findings as a graph; each links to the claim or rule of the [assessment](../../assessment) that it answers |
+
+To repeat it: build the fork (`cargo build --release`, needs the CUDA compiler but no card), build the tag `fork-base` as `BASE`, and run a script from
+the top of the source tree. The model is [Qwen/Qwen2.5-1.5B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF), and the texts are the
+ones of this repository.

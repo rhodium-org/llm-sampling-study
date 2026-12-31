@@ -1,0 +1,21 @@
+uid: FND-0012
+type: finding
+status: proposed
+title: The rules are those of llama.cpp, with one difference while a text is read
+text: 360 recorded choices of the llama.cpp code come out the same for the same input
+  and seed, blocks and weights. The end of a text sees everything in both; there
+  it is the last batch of up to 512 tokens, here the last 256 tokens, because a batch
+  has 16.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0005
+  type: answers
+  stamp: sha256:f763b567245021fce7de5317cb1d48e2b931ee7b90e65e1a6ea41f5a18985275
+attrs:
+  outcome: supports
+  evidence: testdata/choices.txt and the tests in the fork
+  origin: ai
+key: fffc50fa-885d-4396-bd47-5fd12518b733

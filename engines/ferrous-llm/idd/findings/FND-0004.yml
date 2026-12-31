@@ -1,0 +1,24 @@
+uid: FND-0004
+type: finding
+status: proposed
+title: With an eighth read, answers about a whole document get worse, questions about
+  facts do not
+text: 'Whole document: 18 of 31 points against 21 with other rounding, quality 0.83
+  against 1.42. Single facts: 70.5 of 75 against 69, quality 1.50 against 1.43, though
+  the meaning is kept less often, 9 of 20 against 11.5.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0004
+  type: answers
+  stamp: sha256:d77db35b7c90f14ed9c4ee16e86d3c541086e2b129439bd8534a7bbfbfc9434f
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: supports
+  evidence: judge/tally.txt
+  origin: ai
+key: 067430e9-b2c4-4c7a-bf0f-b52827f1fa8b

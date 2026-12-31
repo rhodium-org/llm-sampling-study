@@ -1,0 +1,25 @@
+uid: FND-0001
+type: finding
+status: proposed
+title: Nearly all of the time of a long chat goes into looking back
+text: 'The original engine needs 4.9 ms for a token after 50 tokens, 42 after 6000,
+  80 after 12000 and 192 after 30000 on an RTX 2060. The attention alone takes 185
+  of the 192 ms. An RTX 3090 is not faster in long chats, 191 ms: each query head
+  has one group of threads that walks over the past step by step, so the card waits
+  for memory instead of being full.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0001
+  type: answers
+  stamp: sha256:56184853dfa4c6aa1f46051cb673f280a173509d2f22d7e02474ecd4d25f94f4
+- target: assessment:REQ-0001
+  type: answers
+  stamp: sha256:1339c10991db2451850b5d30c81816f9e8feb7fc171b9d7df096e98cf17f18f6
+attrs:
+  outcome: supports
+  evidence: results/timing_rtx2060.txt, results/base_rtx3090_shared.txt
+  origin: ai
+key: c21c7383-82ae-49fe-bc58-7fae68598dcf

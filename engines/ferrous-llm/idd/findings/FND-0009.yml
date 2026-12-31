@@ -1,0 +1,26 @@
+uid: FND-0009
+type: finding
+status: proposed
+title: With far tokens a text of 30000 tokens is read at an even speed
+text: 'RTX 2060: 474 tokens per second in the first fifth of the text and 425 in
+  the last, 66 s in all; with shared reads 465 and 271, 88 s; the original engine
+  303 and 67, 272 s. A text of 120000 tokens took 274 s. The attention of a batch
+  of 16 tokens falls from 26 to 2.4 ms at 30000 tokens, but the other work of a batch,
+  mostly matrix products, takes 31 ms and stays, so far tokens save a quarter of
+  the time and not nine tenths.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0006
+  type: answers
+  stamp: sha256:9f1da2205720a7c05467d19b7f66ce19a4d076f97fca197671d5c0a5d0e165c9
+- target: assessment:REQ-0007
+  type: answers
+  stamp: sha256:d9c565cc8918438a38bb84d29da69e7c677f466b4086231658cc1a26bd821ee9
+attrs:
+  outcome: supports
+  evidence: results/timing_rtx2060.txt, results/reading.txt
+  origin: ai
+key: 6de3eb7d-7f96-41c0-a497-6a2b50069fa3

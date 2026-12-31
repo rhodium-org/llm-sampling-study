@@ -1,0 +1,28 @@
+uid: FND-0002
+type: finding
+status: proposed
+title: Shared reads over the whole card make a token after 30000 others 26 times
+  as fast
+text: 'RTX 2060, whole tokens: 5.3 instead of 42 ms after 6000 tokens, 7.5 instead
+  of 193 after 30000, 15.8 instead of 756 after 120000. RTX 3090: 3.8 instead of
+  191 ms after 30000. At 50 tokens nothing is lost. The replies are the original
+  ones up to rounding: the same next word in 98.6% of 2921 places, 11.5 of 20 replies
+  with the same meaning, no facts lost. Reading 30000 tokens takes 88 instead of
+  272 s on the RTX 2060. Most of the gain is not the sharing but that the whole card
+  takes part.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0002
+  type: answers
+  stamp: sha256:2613ff4a6c1cd08722d95d542e78a7ed465b52a508195b10e8919410d645510b
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+attrs:
+  outcome: supports
+  evidence: results/timing_rtx2060.txt, results/replies.txt, judge/tally.txt
+  origin: ai
+key: aab4855b-47ec-4af6-ae93-c7abdc1ca366

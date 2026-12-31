@@ -1,0 +1,29 @@
+uid: FND-0005
+type: finding
+status: proposed
+title: On a card guided blocks save time only in very long chats
+text: 'Against shared reads, the best exact method, whole tokens with a quarter read.
+  RTX 2060: 5.1 instead of 5.3 ms after 6000 tokens, 5.6 instead of 7.5 after 30000,
+  6.5 instead of 10.3 after 60000, 8.4 instead of 15.8 after 120000. RTX 3090: nothing
+  below 8000 tokens, and 3.18 instead of 3.70 ms at 26000. A card is so fast at looking
+  back that the 5 ms of other work, 3 on the RTX 3090, hide the gain until the chat
+  is long.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0005
+  type: answers
+  stamp: sha256:4aaee174306fb0c99973a9a74c0f464a0210870619e3c15a67a1b8cce0590f93
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+- target: assessment:REQ-0007
+  type: answers
+  stamp: sha256:d9c565cc8918438a38bb84d29da69e7c677f466b4086231658cc1a26bd821ee9
+attrs:
+  outcome: mixed
+  evidence: results/timing_rtx2060.txt, results/replies.txt
+  origin: ai
+key: 57c2f348-5b23-4972-a9f9-854119156418

@@ -1,0 +1,24 @@
+uid: FND-0010
+type: finding
+status: proposed
+title: Remembering a drawn block with its exact share brings nothing that can be
+  measured
+text: A review of the code found that a block drawn with a high weight is remembered
+  with too little attention, because its weight stays in the sum, and that in simulations
+  it is then sometimes lost again. With the weight taken out of the sum too, the
+  next word is the one of the original in 95.8 instead of 96.0% of 2921 places with
+  a quarter read, and in 92.3 instead of 92.7% with an eighth, while as much is read
+  as before. So the rule stays as it is in llama.cpp.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0007
+  type: answers
+  stamp: sha256:d9c565cc8918438a38bb84d29da69e7c677f466b4086231658cc1a26bd821ee9
+attrs:
+  outcome: supports
+  evidence: results/replies_exact_share.txt, results/replies.txt
+  origin: ai
+key: 362702db-2bcd-4785-adfe-5ff0c9e6be27

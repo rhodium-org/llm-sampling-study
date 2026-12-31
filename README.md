@@ -12,6 +12,9 @@ Everything here can be repeated from this repository, public models (Qwen2.5-0.5
 documentation of llama.cpp. All processor times are from one laptop (Intel i5-8265U, 4 threads), all card times from an RTX 2060 and
 an RX 5700 XT. Other machines will differ.
 
+This page is about llama.cpp, the first engine. What the methods are, how they are judged and what is claimed about them, whatever program runs
+them, is in [assessment](assessment). Other engines bring their own evidence: [ferrous-llm](engines/ferrous-llm).
+
 ## What was found
 
 | Idea | Result | Finding |

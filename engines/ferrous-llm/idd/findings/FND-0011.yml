@@ -1,0 +1,22 @@
+uid: FND-0011
+type: finding
+status: proposed
+title: The method was at work in every run
+text: 'The summary of each of the 52 guided replies: 26% and 14% of the past read
+  on average for the shares 0.25 and 0.125, exactly one token of each reply read
+  in full, choosing 0.07 ms per token. While 16 texts were read with 1024 far tokens,
+  15386 of 20762 batches saw only 13 to 28% of the past, and the others, the beginning
+  and the end of each text, everything.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0004
+  type: answers
+  stamp: sha256:3905d78547fc89466157f589324da738750b216d604b205e575538fc4c2890ea
+attrs:
+  outcome: supports
+  evidence: results/replies.txt, results/reading.txt
+  origin: ai
+key: 97e59dbe-27fd-45b6-9aa6-8e1eba286800

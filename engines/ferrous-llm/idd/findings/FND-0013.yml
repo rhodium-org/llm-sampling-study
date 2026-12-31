@@ -1,0 +1,19 @@
+uid: FND-0013
+type: finding
+status: proposed
+title: Every text is public or invented
+text: The chats of this repository, made from the documentation of llama.cpp with
+  invented facts, the README of ferrous-llm, and two public models.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0006
+  type: answers
+  stamp: sha256:41341327e40fb61b076eeac28b94cc101e97f188ca713ab51c11930ca7fb4bfe
+attrs:
+  outcome: supports
+  evidence: results/, chat.sh, the scripts of this repository
+  origin: ai
+key: 74750627-c28d-401d-8b36-6cb756b2d237

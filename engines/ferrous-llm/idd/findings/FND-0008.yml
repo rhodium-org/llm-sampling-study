@@ -1,0 +1,26 @@
+uid: FND-0008
+type: finding
+status: proposed
+title: Without a card far tokens cut the time to read 30000 tokens to a third
+text: 'From single batches of 16 tokens at six lengths, in turns, with rests: 98
+  minutes with the loops of the original, 49 with shared reads, 32 with 1024 far
+  tokens. With far tokens a batch takes 1.0 s at any length; with the original loops
+  1.1 s after 1000 tokens and 5.9 s after 30000. Without rests the laptop gets hot
+  and everything takes 1.35 to 1.4 times as long, in the same ratio: a text of 11992
+  tokens read in one go took 27, 20 and 18 minutes.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0006
+  type: answers
+  stamp: sha256:9f1da2205720a7c05467d19b7f66ce19a4d076f97fca197671d5c0a5d0e165c9
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+attrs:
+  outcome: supports
+  evidence: results/processor_laptop.txt, results/processor_reading.txt
+  origin: ai
+key: 717fa2e6-0238-4707-b8ab-eb4c1e939c27

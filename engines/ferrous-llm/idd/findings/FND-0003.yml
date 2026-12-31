@@ -1,0 +1,28 @@
+uid: FND-0003
+type: finding
+status: proposed
+title: With a quarter of the past read, facts and quality stay, but answers about
+  a whole document drift
+text: '26 chats, two blind readers, Claude Opus 5.6 and Claude Sonnet 5.6, who agree
+  on 125 of 130 meanings. Questions about single facts, 20 chats of 5000 to 30000
+  tokens: 68 of 75 points against 69 with other rounding, quality 1.50 against 1.43,
+  the meaning kept in 11.5 of 20 against 11.5. Six questions about a whole document:
+  22.5 of 31 points against 21 and quality 1.33 against 1.42, but the meaning kept
+  in 2 of 6 against 4: other points of the document are picked. The next word is
+  the original one in 96.0% of the places, 98.6% with other rounding.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0003
+  type: answers
+  stamp: sha256:5a318080e0877f76b38e195c15f0faaf24bd52405e5368e54e28ed24cca9dc81
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: mixed
+  evidence: judge/tally.txt, results/replies.txt
+  origin: ai
+key: cecac15c-5ef2-4400-8ba9-07c6570041e7

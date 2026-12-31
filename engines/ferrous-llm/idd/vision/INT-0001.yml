@@ -1,0 +1,11 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Say what the methods of the assessment bring in ferrous-llm
+text: 'An engine written from scratch in Rust and CUDA, with an attention of its
+  own. What holds in llama.cpp need not hold here: each finding brings evidence from
+  this engine for or against a claim of the assessment.'
+normative: false
+attrs:
+  origin: ai
+key: 517a1e12-6155-4dec-a936-6c08577f8203
