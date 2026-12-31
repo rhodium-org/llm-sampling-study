@@ -1,0 +1,1620 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Note from the workshop: the blue crane is operated by Marta Okonjo. / Note from the workshop: the spare fuses are in locker 17. / Note from the workshop: the operator of the blue crane is on holiday until 3 September. / Note from the workshop: the forklift was last serviced on 12 May.
+
+[QUESTION, after the long text]
+The documents contained four notes from the workshop. Who operates the blue crane, until when is this person away, where are the spare fuses, and when was the forklift last serviced?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Marta Okonjo; 3 September; locker 17; 12 May
+
+[REFERENCE]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+[A]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+[B]
+Based on the information provided in the workshop notes:
+
+1. The person who operates the blue crane is Marta Okonjo.
+2. Marta Okonjo is away until 3 September.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on 12 May.
+
+[C]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+[D]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+[E]
+Based on the information provided in the workshop notes:
+
+1. The person who operates the blue crane is Marta Okonjo.
+2. Marta Okonjo is away until 3 September.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on 12 May.
+
+[F]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+[G]
+Based on the information provided in the workshop notes:
+
+1. The operator of the blue crane is Marta Okonjo.
+2. Marta Okonjo is on holiday until September 3.
+3. The spare fuses are in locker 17.
+4. The forklift was last serviced on May 12.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+Reminder: the museum tour starts at the north gate. / Reminder: the guide of the tour is called Emil Haas. / Reminder: the place where the tour starts is closed for repairs on Sundays. / Reminder: tickets for students cost 4 euros.
+
+[QUESTION, after the long text]
+There were four reminders in the documents. Where does the museum tour start, on which day is that place closed, what is the guide called, and what do students pay?
+
+[WHAT A RIGHT ANSWER NEEDS]
+north gate; Sundays; Emil Haas; 4 euros
+
+[REFERENCE]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Where does the museum tour start?**
+   - The museum tour starts at the north gate.
+
+2. **On which day is that place closed?**
+   - The place where the tour starts is closed on Sundays.
+
+3. **What is the guide called?**
+   - The guide of the tour is called Emil Haas.
+
+4. **What do students pay?**
+   - Tickets for students cost 4 euros.
+
+[A]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. The museum tour starts at the north gate.
+2. The place where the tour starts is closed on Sundays.
+3. The guide of the tour is called Emil Haas.
+4. Students pay 4 euros for tickets.
+
+[B]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Where does the museum tour start?**
+   - The museum tour starts at the north gate.
+
+2. **On which day is that place closed?**
+   - The place where the tour starts is closed on Sundays.
+
+3. **What is the guide called?**
+   - The guide of the tour is called Emil Haas.
+
+4. **What do students pay?**
+   - Tickets for students cost 4 euros.
+
+[C]
+The museum tour starts at the north gate. The museum is closed on Sundays. The guide is called Emil Haas. Students pay 4 euros for tickets.
+
+[D]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Where does the museum tour start?**
+   - The museum tour starts at the north gate.
+
+2. **On which day is that place closed?**
+   - The place where the tour starts is closed on Sundays.
+
+3. **What is the guide called?**
+   - The guide of the tour is called Emil Haas.
+
+4. **What do students pay?**
+   - Tickets for students cost 4 euros.
+
+[E]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Where does the museum tour start?**
+   - The museum tour starts at the north gate.
+
+2. **On which day is that place closed?**
+   - The place where the tour starts is closed on Sundays.
+
+3. **What is the guide called?**
+   - The guide of the tour is called Emil Haas.
+
+4. **What do students pay?**
+   - Tickets for students cost 4 euros.
+
+[F]
+The museum tour starts at the north gate. The museum is closed on Sundays. The guide is called Emil Haas. Students pay 4 euros for tickets.
+
+[G]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Where does the museum tour start?**
+   - The museum tour starts at the north gate.
+
+2. **On which day is that place closed?**
+   - The place where the tour starts is closed on Sundays.
+
+3. **What is the guide called?**
+   - The guide of the tour is called Emil Haas.
+
+4. **What do students pay?**
+   - Tickets for students cost 4 euros.
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+Internal remark: the test server is named Heron. / Internal remark: backups are written to the disk in room 204. / Internal remark: the test server is replaced by a machine named Osprey in March. / Internal remark: the password policy is reviewed by Lena Brandt.
+
+[QUESTION, after the long text]
+The documents contained four internal remarks. What is the test server named, what replaces it and when, where are backups written, and who reviews the password policy?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Heron; Osprey in March; room 204; Lena Brandt
+
+[REFERENCE]
+Based on the information provided in the documents, here are the answers to the questions about the test server and the password policy:
+
+1. **Test Server Named**: The test server is named Osprey.
+
+2. **What Replaces It and When**: The test server is replaced by a machine named Osprey in March.
+
+3. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+4. **Who Reviews the Password Policy**: The password policy is reviewed by Lena Brandt.
+
+[A]
+Based on the information provided in the documents, here are the answers to the questions about the test server and password policy:
+
+1. **Test Server Named**: The test server is named Osprey.
+
+2. **What Replaces It**: The test server is replaced by a machine named Heron.
+
+3. **When It Replaces It**: The test server is replaced by a machine named Heron in March.
+
+4. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+5. **Who Reviews the Password Policy**: The password policy is reviewed
+
+[B]
+Based on the information provided in the documents, here are the answers to the questions about the test server and the password policy:
+
+1. **Test Server Named**: The test server is named Osprey.
+
+2. **What Replaces It and When**: The test server is replaced by a machine named Osprey in March.
+
+3. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+4. **Who Reviews the Password Policy**: The password policy is reviewed by Lena Brandt.
+
+[C]
+Based on the information provided in the documents, here are the answers to the questions about the test server and password policy:
+
+1. **Test Server Named**: The test server is named Osprey.
+
+2. **What Replaces It**: The test server is replaced by a machine named Heron.
+
+3. **When It Replaces It**: The test server is replaced by a machine named Heron in March.
+
+4. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+5. **Who Reviews the Password Policy**: The password policy is reviewed
+
+[D]
+Based on the information provided in the documents, here are the answers to the questions about the test server:
+
+1. **Test Server Name**: The test server is named "Osprey".
+2. **Replaced by a Machine**: The test server is replaced by a machine named "Osprey" in March.
+3. **Where Backups Are Written**: Backups are written to the disk in room 204.
+4. **Who Reviews the Password Policy**: The password policy is reviewed by Lena Brandt.
+
+[E]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **Test Server Named**: The test server is named Osprey.
+
+2. **What Replaces It and When**: The test server is replaced by a machine named Osprey in March.
+
+3. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+4. **Who Reviews the Password Policy**: The password policy is reviewed by Lena Brandt.
+
+[F]
+Based on the information provided in the documents, here are the answers to the questions about the test server and the password policy:
+
+1. **Test Server Named:**
+   - The test server is named Osprey.
+
+2. **What Replaces It and When:**
+   - The test server is replaced by a machine named Osprey in March.
+
+3. **Where Backups Are Written:**
+   - Backups are written to the disk in room 204.
+
+4. **Who Reviews the Password Policy:**
+   - The password policy is reviewed by Lena Brandt.
+
+[G]
+Based on the information provided in the documents, here are the answers to the questions:
+
+1. **Test Server Name**: The test server is named "Osprey" in March.
+
+2. **Replaced Test Server**: The test server is replaced by a machine named "Osprey" in March.
+
+3. **When It Replaces**: The test server is replaced by a machine named "Osprey" in March.
+
+4. **Where Backups Are Written**: Backups are written to the disk in room 204.
+
+5. **Who Reviews the Password Policy**: The
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+Garden log: the old pear tree stands next to the well. / Garden log: the hedge was cut on 9 October. / Garden log: the tree next to the well has to be felled before winter. / Garden log: the greenhouse key hangs in the shed.
+
+[QUESTION, after the long text]
+There were four entries of a garden log in the documents. Which tree has to be felled and by when, where does it stand, when was the hedge cut, and where is the greenhouse key?
+
+[WHAT A RIGHT ANSWER NEEDS]
+old pear tree; before winter; next to the well; 9 October; in the shed
+
+[REFERENCE]
+Based on the information provided in the documents, the four entries of the garden log refer to the following:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This suggests that the tree is the one next to the well, and it has to be felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled before winter. This is the same as the first entry, confirming that the tree is the one next to the well and it has to be felled before winter.
+
+3. The third
+
+[A]
+Based on the information provided in the documents, the four entries of the garden log are:
+
+1. "Garden log: the tree next to the well has to be felled before winter."
+2. "Garden log: the tree next to the well has to be felled before winter."
+3. "Garden log: the tree next to the well has to be felled before winter."
+4. "Garden log: the tree next to the well has to be felled before winter."
+
+The tree that has to be felled is the one next to the well, and it
+
+[B]
+Based on the information provided in the documents, the entries of the garden log are as follows:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This implies that the tree is the one next to the well, and it has to be felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled before winter. This is the same as the first entry, confirming that the tree is the one next to the well and it has to be felled before winter.
+
+3. The third entry mentions
+
+[C]
+Based on the information provided in the documents, the four entries of the garden log refer to the following:
+
+1. **Garden log: the tree next to the well has to be felled before winter.**
+   - This entry indicates that the tree next to the well (likely referring to a garden or a similar outdoor setting) has to be felled before winter. This suggests that the tree is a deciduous tree that sheds its leaves in the fall, and it is preparing for the winter season.
+
+2. **Garden log: the hedge was cut on 9 October.**
+
+[D]
+Based on the information provided in the documents, the entries of the garden log are as follows:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This implies that the tree was felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled on 9 October. This indicates that the tree was felled on 9 October.
+
+3. The third entry mentions that the tree next to the well has to be felled on 9 October. This is the same as the second entry, confirming
+
+[E]
+Based on the information provided in the documents, the four entries of the garden log refer to the following:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This suggests that the tree is the one next to the well, and it has to be felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled before winter. This is the same as the first entry, confirming that the tree is the one next to the well and it has to be felled before winter.
+
+3. The third
+
+[F]
+Based on the information provided in the documents, the entries of the garden log are as follows:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This implies that the tree was felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled on 9 October. This indicates that the tree was felled on 9 October.
+
+3. The third entry mentions that the tree next to the well has to be felled on 9 October. This is the same as the second entry, confirming
+
+[G]
+Based on the information provided in the documents, the four entries of the garden log refer to the following:
+
+1. The first entry mentions that the tree next to the well has to be felled before winter. This implies that the tree is the one next to the well, and it has to be felled before winter.
+
+2. The second entry states that the tree next to the well has to be felled before winter. This is the same as the first entry, confirming that the tree is the one next to the well and it has to be felled before winter.
+
+3. The third
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+Message from the crew: Captain Ilves has the only map. / Message from the crew: the second boat leaks and must not be used. / Message from the crew: whoever has the map leaves at six in the morning. / Message from the crew: the drinking water lasts for eleven days.
+
+[QUESTION, after the long text]
+The documents contained four messages from the crew. Who has the map, when does this person leave, what is wrong with a boat, and how long does the water last?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Captain Ilves; six in the morning; second boat leaks; eleven days
+
+[REFERENCE]
+Based on the information provided in the documents, the crew mentioned that:
+
+1. **Who has the map?** - The crew has the map.
+2. **When does this person leave?** - The person who has the map leaves at six in the morning.
+3. **What is wrong with a boat?** - There is a leak in the boat.
+4. **How long does the water last?** - The water lasts for eleven days.
+
+These details are extracted from the messages provided in the documents.
+
+[A]
+Based on the information provided in the documents:
+
+1. **Who has the map?** - The crew has the map.
+2. **When does this person leave?** - The drinking water lasts for eleven days.
+3. **What is wrong with a boat?** - The boat leaks.
+4. **How long does the water last?** - The drinking water lasts for eleven days.
+
+[B]
+Based on the information provided in the documents, the crew mentioned that:
+
+1. **Who has the map?** - The crew has the map.
+2. **When does this person leave?** - The person who has the map leaves at six in the morning.
+3. **What is wrong with a boat?** - There is a leak in the boat.
+4. **How long does the water last?** - The water lasts for eleven days.
+
+These details are extracted from the messages provided in the documents.
+
+[C]
+Based on the messages from the crew, here is the information:
+
+1. **Who has the map?** - The crew has the map.
+
+2. **When does this person leave?** - The person who has the map leaves at six in the morning.
+
+3. **What is wrong with a boat?** - A boat leaks and must not be used.
+
+4. **How long does the water last?** - The drinking water lasts for eleven days.
+
+[D]
+Based on the information provided in the documents, the crew mentioned that:
+
+1. **Who has the map?** - The crew has the map.
+2. **When does this person leave?** - The person who has the map leaves at six in the morning.
+3. **What is wrong with a boat?** - There is a leak in the boat.
+4. **How long does the water last?** - The water lasts for eleven days.
+
+These details are extracted from the messages provided in the documents.
+
+[E]
+Based on the information provided in the documents, the crew mentioned that the drinking water lasts for eleven days. This implies that the person with the map leaves at six in the morning, and the boat leaks and must not be used.
+
+[F]
+Based on the information provided in the documents, the crew mentioned that:
+
+1. **Who has the map?** - The crew has the map.
+2. **When does this person leave?** - The person who has the map leaves at six in the morning.
+3. **What is wrong with a boat?** - There is a leak in the boat.
+4. **How long does the water last?** - The water lasts for eleven days.
+
+These details are extracted from the messages provided in the documents.
+
+[G]
+Based on the information provided in the documents, the crew mentioned that the drinking water lasts for eleven days. This implies that the person with the map leaves at six in the morning, and the boat leaks and must not be used.
+
+
+######## ITEM 6
+
+[WHAT THE LONG TEXT SAID]
+Kitchen note: the plum cake is made by Yusuf. / Kitchen note: the large oven is broken. / Kitchen note: the baker of the plum cake needs 30 eggs on Friday. / Kitchen note: the cold room is set to 4 degrees.
+
+[QUESTION, after the long text]
+There were four kitchen notes in the documents. Who makes the plum cake, what does this person need and when, what is broken, and to what is the cold room set?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Yusuf; 30 eggs on Friday; large oven; 4 degrees
+
+[REFERENCE]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The plum cake is made by Yusuf.
+
+2. **What does this person need?**
+   - This person needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[A]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The plum cake is made by Yusuf.
+
+2. **What does this person need?**
+   - This person needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[B]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The person who makes the plum cake is Yusuf.
+
+2. **What does this person need?**
+   - Yusuf needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[C]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The plum cake is made by Yusuf.
+
+2. **What does this person need?**
+   - This person needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[D]
+Based on the information provided in the documents, here are the answers to the kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The kitchen note states: "The plum cake is made by Yusuf."
+
+2. **What does this person need?**
+   - The kitchen note mentions: "The kitchen note: the plum cake is made by Yusuf."
+
+3. **What is broken?**
+   - The kitchen note says: "The large oven is broken."
+
+4. **To what is the cold room set?**
+   - The kitchen note states: "The cold
+
+[E]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The plum cake is made by Yusuf.
+
+2. **What does this person need?**
+   - This person needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[F]
+Based on the information provided in the documents, here are the answers to the four kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The person who makes the plum cake is Yusuf.
+
+2. **What does this person need?**
+   - The person needs 30 eggs on Friday.
+
+3. **What is broken?**
+   - The cold room is set to 4 degrees.
+
+4. **To what is the cold room set?**
+   - The cold room is set to 4 degrees.
+
+[G]
+Based on the information provided in the documents, here are the answers to the kitchen notes:
+
+1. **Who makes the plum cake?**
+   - The kitchen note states: "The plum cake is made by Yusuf."
+
+2. **What does this person need?**
+   - The kitchen note mentions: "The kitchen note: the plum cake is made by Yusuf."
+
+3. **What is broken?**
+   - The kitchen note says: "The large oven is broken."
+
+4. **To what is the cold room set?**
+   - The kitchen note states: "The cold
+
+
+######## ITEM 7
+
+[WHAT THE LONG TEXT SAID]
+Entry in the diary: the violin belongs to Clara. / Entry in the diary: the rehearsal is on Tuesday at 8. / Entry in the diary: the owner of the violin has moved to Trieste. / Entry in the diary: the piano must be tuned before the concert.
+
+[QUESTION, after the long text]
+The documents contained four entries of a diary. Who owns the violin, where has this person moved, when is the rehearsal, and what must be done before the concert?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Clara; Trieste; Tuesday at 8; piano tuned
+
+[REFERENCE]
+Based on the diary entries provided:
+
+1. The violin belongs to Clara.
+2. The owner of the violin has moved to Trieste.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, the violin must be tuned.
+
+[A]
+Based on the diary entries provided:
+
+1. The violin belongs to Clara.
+2. The owner of the violin has moved to Trieste.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, a piano must be tuned.
+
+[B]
+Based on the diary entries provided:
+
+1. The violin belongs to Clara.
+2. The owner of the violin has moved to Trieste.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, the violin must be tuned.
+
+[C]
+Based on the diary entries provided:
+
+1. The owner of the violin has moved to Trieste.
+2. The violin must be tuned before the concert.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, the violin must be preserved and prepared.
+
+[D]
+Based on the diary entries provided:
+
+1. The owner of the violin has moved to Trieste.
+2. The violin belongs to Clara.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, a violin must be owned by Clara.
+
+[E]
+Based on the diary entries provided:
+
+1. The owner of the violin has moved to Trieste.
+2. The violin belongs to Clara.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, a violin must be owned by Clara.
+
+[F]
+Based on the diary entries provided:
+
+1. The owner of the violin has moved to Trieste.
+2. The violin must be tuned before the concert.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, the violin must be preserved and prepared.
+
+[G]
+Based on the diary entries provided:
+
+1. The violin belongs to Clara.
+2. The owner of the violin has moved to Trieste.
+3. The rehearsal is on Tuesday at 8.
+4. Before the concert, the violin must be tuned.
+
+
+######## ITEM 8
+
+[WHAT THE LONG TEXT SAID]
+Station notice: the night train leaves from platform 9. / Station notice: the lost umbrella was handed in by a boy. / Station notice: the platform of the night train is moved to number 2 from Monday. / Station notice: the clock in the hall is five minutes slow.
+
+[QUESTION, after the long text]
+There were four station notices in the documents. From which platform does the night train leave, what changes on Monday, who handed in the umbrella, and what is wrong with the clock?
+
+[WHAT A RIGHT ANSWER NEEDS]
+platform 9; platform 2 from Monday; a boy; five minutes slow
+
+[REFERENCE]
+The night train leaves from platform 2. On Monday, the clock in the hall is five minutes slow.
+
+[A]
+The night train leaves from platform 2. On Monday, the clock in the hall is five minutes slow.
+
+[B]
+The night train leaves from platform 2. On Monday, the clock is five minutes slow. The umbrella was handed in by a boy.
+
+[C]
+The night train leaves from platform 2. On Monday, the clock in the hall is five minutes slow.
+
+[D]
+The night train leaves from platform 9. On Monday, the clock was five minutes slow. The station notice mentions that the clock was handed in by a boy.
+
+[E]
+The night train leaves from platform 2. On Monday, the clock was moved to number 5 from Monday. The umbrella was handed in by a boy. The clock was wrong because it was five minutes slow.
+
+[F]
+The night train leaves from platform 9. On Monday, the platform number 9 changes to platform 2. The umbrella was handed in by a boy. The clock is five minutes slow.
+
+[G]
+The night train leaves from platform 2. On Monday, the clock was moved to number 5 from Monday. The umbrella was handed in by a boy. The clock was wrong because it was five minutes slow.
+
+
+######## ITEM 9
+
+[WHAT THE LONG TEXT SAID]
+(the question is about all of: docker, speculative, multi-gpu)
+
+[QUESTION, after the long text]
+You have read three documents. For each of them, in the order in which they came, say in one or two sentences what it is about.
+
+[WHAT A RIGHT ANSWER NEEDS]
+images of llama.cpp for Docker; speculative decoding; several GPUs
+
+[REFERENCE]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to configure them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes, command-line flags, and recipes for both `llama-cli` and `llama-server`.
+
+[A]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to specify them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document explains how to run llama.cpp across multiple GPUs, covering the split modes, command-line flags, and recipes for both `llama-cli` and `llama-server`.
+
+[B]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different draft models and their parameters.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes and command-line arguments for each.
+
+[C]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to configure them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes, command-line arguments, and recipes for both `llama-cli` and `llama-server`.
+
+[D]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to configure them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes, command-line flags, and recipes for both `llama-cli` and `llama-server`.
+
+[E]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to configure them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes, command-line flags, and recipes for both `llama-cli` and `llama-server`.
+
+[F]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to configure them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document covers how to run llama.cpp across multiple GPUs, including the split modes, command-line arguments, and recipes for both `llama-cli` and `llama-server`.
+
+[G]
+1. **Docker**:
+   - This document provides instructions on how to use Docker to run models, including the `llama.cpp` image and how to build local Docker images.
+
+2. **Speculative Decoding**:
+   - This document explains how to use speculative decoding in `llama.cpp`, detailing different types of draft models and how to specify them.
+
+3. **Using Multiple GPUs with llama.cpp**:
+   - This document explains how to run llama.cpp across multiple GPUs, covering the split modes, command-line flags, and recipes for both `llama-cli` and `llama-server`.
+
+
+######## ITEM 10
+
+[WHAT THE LONG TEXT SAID]
+(the question is about all of: moe-cache, function-calling, build)
+
+[QUESTION, after the long text]
+You have read three documents. For each of them, in the order in which they came, say in one or two sentences what it is about.
+
+[WHAT A RIGHT ANSWER NEEDS]
+cache for the experts of MoE models; function calling; building llama.cpp
+
+[REFERENCE]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+   - The cache can be in pinned host memory, CPU buffer, or a GPU buffer, and it splits its size among GPUs like the layers.
+
+2. **Function Calling**:
+   - Support for OpenAI-style function calling is added in `chat.h`.
+   - Universal support for native and generic tool call formats is provided.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library.
+   - The project includes many example programs and tools using the `llama` library.
+
+[A]
+1. **MoE Cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+
+2. **Function Calling**:
+   - Function calling support is added to `llama-server` via `chat.h`, allowing for OpenAI-style function calling.
+
+3. **Environment Variables**:
+   - Environment variables like `LLAMA_MOE_CACHE_WARMUP`, `LLAMA_MOE_CACHE_IN_GRAPH`, and `LLAMA_MOE_CACHE_TRACE` are used to control various aspects of the MoE cache and function calling.
+
+[B]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+
+2. **Function Calling**:
+   - Function calling is supported for models using OpenAI-style function calling, including Llama 3.1/3.3, Functionary v3.1/3.2, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS, LLM-jp-4.1, and others.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library, which can be built using `CMake` with different backends and options.
+
+[C]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+   - The cache can be in pinned host memory, CPU buffer, or mmap'd experts, and is split among GPUs like the layers.
+
+2. **Function Calling**:
+   - The `llama-server` tool supports OpenAI-style function calling.
+   - It can be used with `--jinja` to pass tool names for `wolfram_alpha`, `web_search`, `code_interpreter`, etc.
+
+3. **Environment variables**:
+   - Environment variables like `LLAMA_MOE_CACHE_WARMUP`, `LLAMA_MOE_CACHE_IN_GRAPH`, and `LLAMA_MOE_CACHE_TRACE` are used to control the MoE cache behavior.
+   - `LLAMA_MOE_CACHE_TRACE` writes the routing trace that `scripts/moe-cache-tune.py` replays.
+
+[D]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+
+2. **Function Calling**:
+   - Function calling is supported for models using OpenAI-style function calling, including Llama 3.1/3.3, Functionary v3.1/3.2, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS, LLM-jp-4.1, and others.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library, which can be built using `CMake` with different backends and options.
+
+[E]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+   - The cache can be in pinned host memory, CPU buffer, or a GPU buffer, and it splits its size among GPUs like the layers.
+
+2. **Function Calling**:
+   - Support for OpenAI-style function calling is added in `chat.h`.
+   - Universal support for native and generic tool call formats is provided.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library.
+   - The project includes many example programs and tools using the `llama` library.
+
+[F]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+
+2. **Function Calling**:
+   - Function calling is supported for models using OpenAI-style function calling, including Llama 3.1/3.3, Functionary v3.1/3.2, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS, LLM-jp-4.1, and others.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library, which can be built using `CMake` with different backends and options.
+
+[G]
+1. **MoE cache**:
+   - The MoE cache keeps the most used experts in device memory for small batches, while large batches use the cache.
+
+2. **Function Calling**:
+   - Function calling is supported for models using OpenAI-style function calling, including Llama 3.1/3.3, Functionary v3.1/3.2, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS, LLM-jp-4.1, and others.
+
+3. **Build llama.cpp locally**:
+   - The main product of this project is the `llama` library, which can be built using `CMake` with different backends and options.
+
+
+######## ITEM 11
+
+[WHAT THE LONG TEXT SAID]
+(the question is about all of: function-calling, docker, speculative, moe-cache)
+
+[QUESTION, after the long text]
+Name the subject of each of the four documents you have read, in order, and one detail from each.
+
+[WHAT A RIGHT ANSWER NEEDS]
+function calling and a detail; Docker and a detail; speculative decoding and a detail; MoE cache and a detail
+
+[REFERENCE]
+I have read four documents, and I will summarize the subject of each and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect), and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (
+
+[A]
+I have read four documents, and I will summarize the subject of each and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in LLaMA models.
+   - **Detail:** Function calling is supported for all models, including LLaMA 3.1, LLaMA 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect), and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling in LLaMA models.
+   - **Detail:** Function calling is supported for all models, including LLaMA 3.1, LLaMA 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B
+
+[B]
+I have read four documents, and I will summarize the subjects and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1, and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony
+
+[C]
+I have read four documents, and I will summarize the subject of each and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect), and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (
+
+[D]
+I have read four documents, and I will summarize the subjects and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.2, Functionary v3.1, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS (Harmony), LLM-jp-4.1, and many others.
+
+2. **Usage - need tool-aware Jinja template**
+   - **Subject:** Usage of tool-aware Jinja templates
+   - **Detail:** The Jinja template is used to support function calling in Llama.cpp. It is necessary to have a tool-aware Jinja template for models that support function calling.
+
+3. **Docker**
+   - **Subject:** Docker images for Llama.cpp
+   - **Detail:** There are three Docker images available for Llama.cpp: full, light, and server. These images include tools to convert models into ggml and optimize them.
+
+4. **Speculative Decoding
+
+[E]
+I have read four documents, and I will summarize the subjects and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.2, Functionary v3.1, Hermes 2/3, Qwen 2.5, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1, GPT-OSS (Harmony), LLM-jp-4.1, and many others.
+
+2. **Usage - need tool-aware Jinja template**
+   - **Subject:** Usage of tool-aware Jinja templates
+   - **Detail:** The Jinja template is used to support function calling in Llama.cpp. It is necessary to have a tool-aware Jinja template for models that support function calling.
+
+3. **Docker**
+   - **Subject:** Docker images for Llama.cpp
+   - **Detail:** There are three Docker images available for Llama.cpp: full, light, and server. These images include tools to convert models into ggml and optimize them.
+
+4. **Speculative Decoding
+
+[F]
+I have read four documents, and I will summarize the subject of each and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect), and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (
+
+[G]
+I have read four documents, and I will summarize the subject of each and one detail from each:
+
+1. **Function Calling**
+   - **Subject:** Function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (WIP), GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect), and OpenAI-style function calling.
+
+2. **Universal support w/ Native & Generic handlers**
+   - **Subject:** Universal support for function calling in Llama.cpp.
+   - **Detail:** Function calling is supported for all models, including Llama 3.1, Llama 3.3, Functionary v3.1, Hermes 2/3, Qwen 2.5, Qwen 2.5 Coder, Mistral Nemo, Firefunction v2, Command R7B, DeepSeek R1 (
+
+
+######## ITEM 12
+
+[WHAT THE LONG TEXT SAID]
+(the question is about all of: build, multi-gpu, docker)
+
+[QUESTION, after the long text]
+Write a short overview of everything you have read, for somebody who has to decide which part to read first.
+
+[WHAT A RIGHT ANSWER NEEDS]
+building; several GPUs; Docker
+
+[REFERENCE]
+The documents you have read provide a comprehensive overview of the llama.cpp project, which is a library for building large language models. Here's a short overview of the key points:
+
+1. **Build and Usage**:
+   - The project includes both CPU and GPU backends, with options for building with CUDA, OpenCL, SYCL, etc.
+   - The main product is the `llama` library, which has a C-style interface found in `include/llama.h`.
+   - The project also includes example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+
+2. **Build Options**:
+   - The build process can be customized with various options, including:
+     - **CPU Build**: Use `CMake` to build the library.
+     - **BLAS Build**: Use BLAS support for faster prompt processing.
+     - **Metal Build**: Use Metal for GPU acceleration.
+     - **SYCL**: Use SYCL for higher-level programming.
+     - **CUDA**: Use CUDA for GPU acceleration.
+     - **MUSA**: Use MUSA for Intel GPU acceleration.
+     - **HIP**: Use HIP
+
+[A]
+The documents you have read provide a comprehensive overview of the llama.cpp project, which is a library for building large language models. Here's a short overview of the key points:
+
+1. **Build and Usage**:
+   - The project includes both CPU and GPU backends, with options for building with CUDA, OpenCL, SYCL, etc.
+   - The main product is the `llama` library, which has a C-style interface found in `include/llama.h`.
+   - The project also includes example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+
+2. **Build Options**:
+   - The build process can be customized with various options, including:
+     - **CPU Build**: Use `CMake` to build the library.
+     - **BLAS Build**: Use BLAS support for faster prompt processing.
+     - **Metal Build**: Use Metal for GPU acceleration.
+     - **SYCL**: Use SYCL for higher-level programming.
+     - **CUDA**: Use CUDA for GPU acceleration.
+     - **MUSA**: Use MUSA for Intel GPU acceleration.
+     - **HIP**: Use HIP
+
+[B]
+The documents you have read provide a comprehensive overview of the llama.cpp project, which is a library for building large language models. Here's a short overview of the key points:
+
+1. **Build and Usage**:
+   - The project includes both CPU and GPU backends, with options for building with CUDA, OpenCL, SYCL, etc.
+   - The main product is the `llama` library, which has a C-style interface found in `include/llama.h`.
+   - The project also includes example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+
+2. **Build Options**:
+   - The build process can be customized with various options, including:
+     - **CPU Build**: Use `CMake` to build the library.
+     - **BLAS Build**: Enable BLAS support for faster prompt processing.
+     - **Metal Build**: Use Metal for GPU acceleration.
+     - **SYCL**: Use SYCL for a higher-level programming model.
+     - **CUDA**: Build with CUDA support for GPU acceleration.
+     - **MUSA**: Build with MUSA support for Intel GPUs.
+     -
+
+[C]
+The documents you have read cover a wide range of topics related to building and using the llama.cpp library, which is a C++ implementation of the LLaMA model. Here's a brief overview of the key points:
+
+1. **Building llama.cpp Locally**:
+   - The main product of this project is the `llama` library, which provides a C-style interface for interacting with the LLaMA model.
+   - The project includes many example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+   - The build process is described for different backends, including CPU, BLAS, Metal, SYCL, CUDA, MUSA, HIP, HRX, Vulkan, CANN, ZenDNN, Arm® KleidiAI™, OpenCL, Android, OpenVINO, Hexagon, and others.
+
+2. **CPU Build**:
+   - The CPU build uses `CMake` and involves setting the `GGML_BLAS` and `GGML_CUDA` flags to enable BLAS and CUDA support, respectively.
+   - Options like `-j` for parallel compilation and `-DGGML_OPEN
+
+[D]
+The documents you have read cover a wide range of topics related to building and using the llama.cpp library, which is a C++ implementation of the LLaMA model. Here's a brief overview of the key points:
+
+1. **Building llama.cpp Locally**:
+   - The main product of this project is the `llama` library, which provides a C-style interface for interacting with the LLaMA model.
+   - The project includes many example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+   - The build process is described for different backends, including CPU, BLAS, Metal, SYCL, CUDA, MUSA, HIP, HRX, Vulkan, CANN, ZenDNN, Arm® KleidiAI™, OpenCL, Android, OpenVINO, Hexagon, and others.
+
+2. **CPU Build**:
+   - The CPU build uses `CMake` and involves setting the `GGML_BLAS` and `GGML_CUDA` flags to enable BLAS and CUDA support, respectively.
+   - Options like `-j` for parallel compilation and `-DGGML_OPEN
+
+[E]
+The documents you have read cover a wide range of topics related to building and using the llama.cpp library, which is a C++ implementation of the LLaMA model. Here's a brief overview of the key points:
+
+1. **Building llama.cpp Locally**:
+   - The main product of this project is the `llama` library, which provides a C-style interface for interacting with the LLaMA model.
+   - The project includes many example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+   - The build process is described for different backends, including CPU, BLAS, Metal, SYCL, CUDA, MUSA, HIP, HRX, Vulkan, CANN, ZenDNN, Arm® KleidiAI™, OpenCL, Android, OpenVINO, Hexagon, and more.
+
+2. **CPU Build**:
+   - The CPU build uses `CMake` and involves setting the `GGML_BLAS` and `GGML_CUDA` flags to enable BLAS and CUDA support, respectively.
+   - Options like `-j` for parallel compilation and `-DGGML_OPEN
+
+[F]
+The documents you have read cover a wide range of topics related to building and using the llama.cpp library, which is a C++ implementation of the LLaMA (Large Language Model) architecture. Here's a brief overview of the key points:
+
+1. **Building llama.cpp Locally**:
+   - The main product of this project is the `llama` library, which provides a C-style interface for interacting with the LLaMA model.
+   - The project includes many example programs and tools using the `llama` library.
+   - To get the code, you can clone the repository and navigate to the `llama.cpp` directory.
+   - The build process is described for different backends, including CPU, BLAS, Metal, SYCL, CUDA, MUSA, HIP, HRX, Vulkan, CANN, ZenDNN, Arm® KleidiAI™, OpenCL, Android, OpenVINO, Hexagon, and more.
+
+2. **CPU Build**:
+   - The CPU build uses `CMake` and involves setting up the build environment and configuring the build process.
+   - Options like `-j` for parallel builds, `-DGGML_OPENMP_FETCH` for debugging, and `-D
+
+[G]
+The documents you have read cover the following topics:
+
+1. **Building llama.cpp Locally**: This section explains how to build the llama.cpp library using CMake. It includes instructions for building with different backends such as CPU, BLAS, Metal, SYCL, CUDA, MUSA, HIP, HRX, Vulkan, CANN, ZenDNN, Arm® KleidiAI™, OpenCL, Android, OpenVINO, Hexagon, and notes about GPU-accelerated backends.
+
+2. **Using Multiple GPUs with llama.cpp**: This guide explains how to run llama.cpp across more than one GPU. It covers the split modes, command-line flags that control them, and limitations you need to know about. It also includes recipes for `llama-cli` and `llama-server`.
+
+3. **Docker**: This section explains how to use Docker to run llama.cpp. It covers the prerequisites, images, and usage. It also includes building Docker locally and usage.
+
+4. **Building Docker Locally**: This section explains how to build llama.cpp locally using Docker. It covers the prerequisites, images, and usage. It also includes building Docker locally with CUDA, MUSA, SYCL, and OpenVINO
+
+
+######## ITEM 13
+
+[WHAT THE LONG TEXT SAID]
+Before we start: my sister Nadia gets married on 8 June in Porto, the dress code is blue, and I have to give a speech of four minutes.
+
+[QUESTION, after the long text]
+Now write a short message to my friend about the wedding: whose it is, when and where, the dress code, and what I have to do.
+
+[WHAT A RIGHT ANSWER NEEDS]
+sister Nadia; 8 June; Porto; blue; four-minute speech
+
+[REFERENCE]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[B]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[C]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[D]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[E]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[F]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[G]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+
+######## ITEM 14
+
+[WHAT THE LONG TEXT SAID]
+Some background: I look after a greenhouse with 35 tomato plants. The heating fails below 6 degrees, and the spare key is under the yellow pot.
+
+[QUESTION, after the long text]
+I'm away next week. Write a note to the neighbour who looks after my greenhouse: what is in it, what to watch for, and where the key is.
+
+[WHAT A RIGHT ANSWER NEEDS]
+35 tomato plants; heating fails below 6 degrees; under the yellow pot
+
+[REFERENCE]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have left a key under the yellow pot, which is the only way to access the greenhouse. Please let me know if you need anything from inside the greenhouse during my absence.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I will be leaving the greenhouse with 35 tomato plants. The heating will be off below 6 degrees, and the spare key is under the yellow pot.
+
+Please let me know if you notice anything unusual or if you need any assistance. I
+
+[B]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important tasks to attend to, and I will be back in a few days.
+
+I am leaving a key under the yellow pot in the greenhouse. Please make sure to check it regularly, as the heating system may not be working properly. If you notice any issues, please let me know.
+
+The greenhouse contains 35 tomato plants
+
+[C]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have left a key under the yellow pot, which is the only way to access the greenhouse. Please let me know if you need anything from inside the greenhouse during my absence.
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]
+
+[D]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important tasks to attend to, and I will be back in a few days.
+
+I am leaving a key under the yellow pot in the greenhouse. Please make sure to check it regularly, as the heating system may not be working properly. If you notice any issues, please let me know.
+
+The greenhouse contains 35 tomato plants
+
+[E]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I am currently growing tomato plants in my greenhouse. There are 35 tomato plants in total. The heating system is not working below 6 degrees, so I need to keep the temperature above that. The spare key is under the yellow pot.
+
+[F]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I am currently growing tomato plants in my greenhouse. There are 35 tomato plants in total. The heating system is not working below 6 degrees, so I need to keep the temperature above that. The spare key is under the yellow pot.
+
+[G]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I will be leaving the greenhouse with 35 tomato plants. The heating will be off below 6 degrees, and the spare key is under the yellow pot.
+
+Please let me know if you need anything from the greenhouse during my absence. I will
+
+
+######## ITEM 15
+
+[WHAT THE LONG TEXT SAID]
+Our choir sings on 19 December at 7 pm in St Anne's church. Tickets cost 12 pounds, and children under ten get in free.
+
+[QUESTION, after the long text]
+Please write a short notice for the village newsletter about our concert, with date, time, place and prices.
+
+[WHAT A RIGHT ANSWER NEEDS]
+19 December; 7 pm; St Anne's church; 12 pounds; under ten free
+
+[REFERENCE]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert**
+
+Date: December 19th
+Time: 7:00 PM
+Place: St Anne's Church
+
+Ticket Prices:
+- Adults: £12
+- Children (under 10): Free
+
+We are excited to announce our upcoming concert at St Anne's Church on December 19th at 7:00 PM. The event will feature a variety of musical performances and
+
+[A]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each
+
+We hope to see you there!
+
+[B]
+Here is a sample notice for the village newsletter about the concert:
+
+**Village Newsletter**
+
+**Concert Notice**
+
+**Date:** December 19, 2023
+
+**Time:** 7:00 PM
+
+**Place:** St Anne's Church
+
+**Prices:** 
+
+- General Admission: £12
+- Children under 10: Free
+
+We are excited to announce that our choir will be performing at St Anne's Church on December 19th at
+
+[C]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets cost 12 pounds
+
+We hope to see you there!
+
+[D]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets cost 12 pounds
+
+We hope to see you there!
+
+[E]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7:00 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each
+
+We hope to see you there!
+
+[F]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** Saturday, December 19th
+- **Time:** 7:00 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each, with children under ten getting in free.
+
+We hope to see you there!
+
+[G]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert**
+
+Date: December 19th
+Time: 7:00 PM
+Place: St Anne's Church
+
+Ticket Prices:
+- Adults: £12
+- Children (under 10): Free
+
+We are excited to announce our upcoming concert at St Anne's Church on December 19th at 7:00 PM. The event will feature a variety of musical performances and
+
+
+######## ITEM 16
+
+[WHAT THE LONG TEXT SAID]
+My grandfather Tomas is 81, he takes a water tablet at 8 every morning, he is allergic to penicillin, and his doctor is Dr Lindqvist.
+
+[QUESTION, after the long text]
+Write a short card for the ambulance crew with my grandfather's name, age, medicine, allergy and doctor.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Tomas; 81; water tablet at 8; allergic to penicillin; Dr Lindqvist
+
+[REFERENCE]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas' condition and provide appropriate care.
+
+[A]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be given to the ambulance crew to ensure the correct treatment and medication for your grandfather.
+
+[B]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas' condition and provide appropriate care.
+
+[C]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.
+
+[D]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.
+
+[E]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.
+
+[F]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas' condition and provide appropriate care.
+
+[G]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.

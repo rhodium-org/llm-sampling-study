@@ -1,0 +1,386 @@
+[
+ {
+  "set": "longe",
+  "chat": 0,
+  "order": [
+   [
+    "batch",
+    "far1024",
+    "again",
+    "word1024",
+    "lim1024",
+    "all",
+    "word4096"
+   ],
+   [
+    "far1024",
+    "batch",
+    "all",
+    "word4096",
+    "again",
+    "word1024",
+    "lim1024"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 1,
+  "order": [
+   [
+    "batch",
+    "all",
+    "lim1024",
+    "word1024",
+    "again",
+    "far1024",
+    "word4096"
+   ],
+   [
+    "batch",
+    "word1024",
+    "lim1024",
+    "word4096",
+    "far1024",
+    "all",
+    "again"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 2,
+  "order": [
+   [
+    "word1024",
+    "all",
+    "again",
+    "far1024",
+    "word4096",
+    "batch",
+    "lim1024"
+   ],
+   [
+    "batch",
+    "lim1024",
+    "word4096",
+    "far1024",
+    "all",
+    "again",
+    "word1024"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 3,
+  "order": [
+   [
+    "far1024",
+    "word4096",
+    "lim1024",
+    "again",
+    "all",
+    "word1024",
+    "batch"
+   ],
+   [
+    "far1024",
+    "all",
+    "word4096",
+    "again",
+    "batch",
+    "word1024",
+    "lim1024"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 4,
+  "order": [
+   [
+    "lim1024",
+    "word4096",
+    "far1024",
+    "all",
+    "again",
+    "batch",
+    "word1024"
+   ],
+   [
+    "far1024",
+    "word1024",
+    "all",
+    "word4096",
+    "batch",
+    "lim1024",
+    "again"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 5,
+  "order": [
+   [
+    "all",
+    "far1024",
+    "word4096",
+    "again",
+    "batch",
+    "lim1024",
+    "word1024"
+   ],
+   [
+    "all",
+    "word1024",
+    "word4096",
+    "far1024",
+    "again",
+    "lim1024",
+    "batch"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 6,
+  "order": [
+   [
+    "batch",
+    "all",
+    "lim1024",
+    "again",
+    "word1024",
+    "far1024",
+    "word4096"
+   ],
+   [
+    "batch",
+    "far1024",
+    "word1024",
+    "lim1024",
+    "again",
+    "word4096",
+    "all"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 7,
+  "order": [
+   [
+    "all",
+    "word4096",
+    "batch",
+    "lim1024",
+    "again",
+    "far1024",
+    "word1024"
+   ],
+   [
+    "all",
+    "batch",
+    "word1024",
+    "far1024",
+    "word4096",
+    "again",
+    "lim1024"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 0,
+  "order": [
+   [
+    "lim1024",
+    "word4096",
+    "again",
+    "batch",
+    "all",
+    "word1024",
+    "far1024"
+   ],
+   [
+    "far1024",
+    "word4096",
+    "all",
+    "again",
+    "word1024",
+    "lim1024",
+    "batch"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 1,
+  "order": [
+   [
+    "far1024",
+    "word4096",
+    "lim1024",
+    "again",
+    "all",
+    "word1024",
+    "batch"
+   ],
+   [
+    "far1024",
+    "lim1024",
+    "word1024",
+    "batch",
+    "all",
+    "again",
+    "word4096"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 2,
+  "order": [
+   [
+    "far1024",
+    "lim1024",
+    "word4096",
+    "word1024",
+    "again",
+    "all",
+    "batch"
+   ],
+   [
+    "word1024",
+    "lim1024",
+    "all",
+    "again",
+    "far1024",
+    "batch",
+    "word4096"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 3,
+  "order": [
+   [
+    "all",
+    "batch",
+    "again",
+    "word1024",
+    "lim1024",
+    "far1024",
+    "word4096"
+   ],
+   [
+    "word4096",
+    "again",
+    "lim1024",
+    "far1024",
+    "batch",
+    "all",
+    "word1024"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 0,
+  "order": [
+   [
+    "word4096",
+    "far1024",
+    "lim1024",
+    "all",
+    "again",
+    "word1024",
+    "batch"
+   ],
+   [
+    "again",
+    "word4096",
+    "lim1024",
+    "far1024",
+    "batch",
+    "all",
+    "word1024"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 1,
+  "order": [
+   [
+    "word4096",
+    "word1024",
+    "all",
+    "again",
+    "lim1024",
+    "batch",
+    "far1024"
+   ],
+   [
+    "again",
+    "lim1024",
+    "far1024",
+    "batch",
+    "word4096",
+    "all",
+    "word1024"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 2,
+  "order": [
+   [
+    "word4096",
+    "batch",
+    "word1024",
+    "again",
+    "lim1024",
+    "far1024",
+    "all"
+   ],
+   [
+    "word4096",
+    "word1024",
+    "all",
+    "lim1024",
+    "batch",
+    "again",
+    "far1024"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 3,
+  "order": [
+   [
+    "far1024",
+    "word4096",
+    "lim1024",
+    "batch",
+    "word1024",
+    "all",
+    "again"
+   ],
+   [
+    "all",
+    "far1024",
+    "word1024",
+    "lim1024",
+    "again",
+    "batch",
+    "word4096"
+   ]
+  ]
+ }
+]

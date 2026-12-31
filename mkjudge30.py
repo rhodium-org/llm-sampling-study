@@ -2,7 +2,7 @@
 with other rounding and with 1024 far tokens at random are those of the first reading test (reading/replies.txt), the new ones are in long/replies.txt (t30 ...).
 Two readers, two different models, each with a sheet in an order of its own: long/t30_sheet1.txt, long/t30_sheet2.txt; the keys are in long/t30_key.json."""
 import json, os, random, re; from transformers import AutoTokenizer
-tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "Qwen/Qwen2.5-1.5B-Instruct")); R = {}; W = ["batch", "far1024", "lim1024", "word1024"]
+tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "Qwen/Qwen2.5-1.5B-Instruct")); R = {}; W = ["batch", "far1024", "lim1024", "word1024", "word4096"]
 for f, head in (("reading/replies.txt", ""), ("long/replies.txt", "t30 ")):
     for l in open(f):
         m = re.match(head + r"(long[efc]) (\w+) exact (\d+) .*\|(.*)", l)
@@ -16,6 +16,6 @@ for reader in (1, 2):
     for n, (s, i, m) in enumerate(chats):
         o = W + ["all", "again"]; rng.shuffle(o); key[n]["order"].append(o); g = lambda w: R[s, "word1024" if w == "again" else w, i]
         out += f"\n\n######## ITEM {n + 1}\n\n[WHAT THE LONG TEXT SAID]\n{m['fact']}\n\n[QUESTION, after the long text]\n{m['q']}\n\n[WHAT A RIGHT ANSWER NEEDS]\n{'; '.join(m['need'])}\n\n[REFERENCE]\n{g('all')}\n"
-        for l, w in zip("ABCDEF", o): out += f"\n[{l}]\n{g(w)}\n"
+        for l, w in zip("ABCDEFG", o): out += f"\n[{l}]\n{g(w)}\n"
     open(f"long/t30_sheet{reader}.txt", "w").write(out)
 json.dump(key, open("long/t30_key.json", "w"), indent=1); print(len(key), "items,", len(out), "characters")
