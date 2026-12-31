@@ -1,0 +1,65 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 111/290 [00:00<00:00, 1104.20it/s]Loading weights:  77%|███████▋  | 222/290 [00:00<00:00, 931.81it/s] Loading weights: 100%|██████████| 290/290 [00:00<00:00, 957.67it/s]
+
+layer 3 down_proj n=4864  mean |cos| of merged pairs, first levels: 0.19 0.19 0.19 0.19
+columns      2432    1216     608     304      64      14
+level       0.611   0.777   0.867   0.916   0.975   0.988
+adaptive    0.312   0.550   0.689   0.774   0.896   0.962
+topk        0.141   0.328   0.487   0.611   0.774   0.849
+rankk       0.000   0.000   0.310   0.535   0.794   0.929
+
+layer 3 down_proj paired by MAGNITUDE n=4864  mean |cos| of merged pairs, first levels: 0.03 0.03 0.03 0.04
+columns      2432    1216     608     304      64      14
+level       0.678   0.844   0.922   0.959   0.994   0.998
+adaptive    0.348   0.601   0.737   0.813   0.920   0.982
+topk        0.141   0.328   0.487   0.611   0.774   0.849
+rankk       0.000   0.000   0.310   0.535   0.794   0.929
+own grouping per output, by value: 2 values 0.614  4 values 0.395  16 values 0.195  64 values 0.123  256 values 0.086  
+
+layer 3 down_proj RANDOM weights, same column sizes n=4864  mean |cos| of merged pairs, first levels: 0.12 0.11 0.11 0.10
+columns      2432    1216     608     304      64      14
+level       0.666   0.825   0.905   0.947   0.992   0.997
+adaptive    0.331   0.568   0.703   0.788   0.907   0.982
+topk        0.147   0.334   0.490   0.601   0.746   0.829
+rankk       0.000   0.000   0.353   0.575   0.817   0.947
+
+layer 12 down_proj n=4864  mean |cos| of merged pairs, first levels: 0.25 0.24 0.24 0.23
+columns      2432    1216     608     304      64      14
+level       0.567   0.731   0.826   0.876   0.956   0.969
+adaptive    0.283   0.518   0.672   0.785   0.913   0.963
+topk        0.133   0.315   0.480   0.612   0.795   0.891
+rankk       0.000   0.000   0.220   0.421   0.682   0.852
+
+layer 12 down_proj paired by MAGNITUDE n=4864  mean |cos| of merged pairs, first levels: 0.03 0.04 0.04 0.05
+columns      2432    1216     608     304      64      14
+level       0.673   0.837   0.915   0.946   0.977   0.978
+adaptive    0.337   0.589   0.745   0.841   0.946   0.976
+topk        0.133   0.315   0.480   0.612   0.795   0.891
+rankk       0.000   0.000   0.220   0.421   0.682   0.852
+own grouping per output, by value: 2 values 0.630  4 values 0.420  16 values 0.211  64 values 0.122  256 values 0.065  
+
+layer 12 gate_proj n=896  mean |cos| of merged pairs, first levels: 0.10 0.10 0.10 0.10
+columns       448     224     112      56      64      11
+level       0.398   0.524   0.597   0.656   0.656   0.831
+adaptive    0.259   0.419   0.510   0.570   0.560   0.652
+topk        0.132   0.274   0.386   0.466   0.452   0.587
+rankk       0.186   0.271   0.338   0.406   0.393   0.527
+own grouping per output, by value: 2 values 0.564  4 values 0.372  16 values 0.188  64 values 0.102  256 values 0.045  
+
+layer 20 down_proj n=4864  mean |cos| of merged pairs, first levels: 0.23 0.22 0.20 0.16
+columns      2432    1216     608     304      64      14
+level       0.587   0.753   0.842   0.909   0.989   0.996
+adaptive    0.214   0.392   0.532   0.651   0.847   0.980
+topk        0.102   0.234   0.350   0.448   0.623   0.767
+rankk       0.000   0.000   0.199   0.364   0.600   0.782
+
+layer 20 down_proj paired by MAGNITUDE n=4864  mean |cos| of merged pairs, first levels: 0.03 0.03 0.03 0.03
+columns      2432    1216     608     304      64      14
+level       0.654   0.827   0.908   0.952   0.990   0.985
+adaptive    0.242   0.421   0.557   0.679   0.874   0.975
+topk        0.102   0.234   0.350   0.448   0.623   0.767
+rankk       0.000   0.000   0.199   0.364   0.600   0.782
+own grouping per output, by value: 2 values 0.636  4 values 0.420  16 values 0.233  64 values 0.153  256 values 0.096  
+
+real	1m31.506s
+user	4m25.012s
+sys	0m7.286s

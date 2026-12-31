@@ -1,0 +1,12 @@
+uid: TEST-0013
+type: test
+status: proposed
+title: Random corrections are a control in residual.py
+text: The same bits with random corrections must do worse.
+normative: false
+links:
+- target: REQ-0011
+  type: verifies
+  stamp: sha256:b967717d7ad0ee842635e2a91b3a8b1a13d424c146802bb7e68c2fdcd0300be3
+attrs:
+  origin: ai

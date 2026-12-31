@@ -1,0 +1,13 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+B(0, uint, L) B(1, vec4, A) B(2, vec4, Y) B(3, vec4, RC)
+layout(push_constant) uniform P { uint n_in, n_out; };
+layout(local_size_x = 64) in;
+void main() {
+    uint i = gl_GlobalInvocationID.x, n = (L[0] + 31)/32, st = n_out/4; vec4 a = vec4(0); if (i >= st) { return; }
+    for (uint q = 0; q < n; ++q) { a += A[q*st + i]; }
+    Y[i] += a*RC[i];
+}

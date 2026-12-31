@@ -1,0 +1,12 @@
+uid: REQ-0017
+type: requirement
+status: proposed
+title: Compare guided blocks with Quest's rule at an equal share read
+text: Quest picks blocks by an upper bound on the score; its summaries count as reads.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

@@ -1,0 +1,14 @@
+uid: REQ-0008
+type: requirement
+status: proposed
+title: Put the engine's own speed beside every gain
+text: A gain over this benchmark's exact kernels says nothing about llama.cpp; the
+  README also gives whole-token times of the stock engine on the same card and what
+  the sampled kernels would need for all layers.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

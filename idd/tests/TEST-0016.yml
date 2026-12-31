@@ -1,0 +1,12 @@
+uid: TEST-0016
+type: test
+status: proposed
+title: At all layers the vote is the model's own choice
+text: witness.py reports agreement 1 at the last layer.
+normative: false
+links:
+- target: REQ-0014
+  type: verifies
+  stamp: sha256:3a19a7ea55b204086cca315cad6dbf33bc52e6bad1785337d3da26d9884fac6c
+attrs:
+  origin: ai

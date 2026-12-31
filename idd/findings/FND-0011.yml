@@ -1,0 +1,19 @@
+uid: FND-0011
+type: finding
+status: proposed
+title: A quarter of the past in guided random blocks holds 99.4% of what matters
+text: Blocks of 16, read once for all heads that share them. The weights 1/probability
+  nearly halve the error against dropping what was not drawn. Purely random blocks
+  find only 74%.
+normative: true
+links:
+- target: REQ-0009
+  type: answers
+  stamp: sha256:1fd92380d2609a941e774bef9f448083906136fb94b72b4b2e2ac4c37ad8a4db
+- target: SRC-0005
+  type: rests_on
+  stamp: sha256:52bab60a7b7a7fb52e72e0246240fd0221d76e615dc9539cf182ac370f7b970e
+attrs:
+  outcome: holds
+  evidence: blocks/README.md, blocks/out/
+  origin: ai

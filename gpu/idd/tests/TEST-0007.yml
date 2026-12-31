@@ -1,0 +1,12 @@
+uid: TEST-0007
+type: test
+status: proposed
+title: Errors and shares of values read match those of bench.py attn
+text: gpu/cudabench.py
+normative: false
+links:
+- target: REQ-0007
+  type: verifies
+  stamp: sha256:c556e4fd3301ca104f683134a36e049fcb7fa49859a1c0674ff53f4c982ac519
+attrs:
+  origin: ai

@@ -1,0 +1,14 @@
+{
+ "part": "hadamard",
+ "response": [],
+ "search": [
+  {
+   "m": 16,
+   "q": 0.01,
+   "agree": 0.0,
+   "rel_prob": 6.54017526358075e-07,
+   "cost": 0.1627647578716278,
+   "converged": 0.0
+  }
+ ]
+}

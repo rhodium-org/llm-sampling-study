@@ -1,0 +1,15 @@
+uid: TEST-0012
+type: test
+status: proposed
+title: Every exact variant matches a double precision reference
+text: shared/bench stops with an error if the worst head of the engine differs by
+  0.5% or more, or that of the new kernels by 0.01% or more. For Q8_0 the engine
+  is checked against a reference with the query rounded to 8 bits, as the engine
+  does. Run at 5, 517 and 6833 cells, F16 and Q8_0.
+normative: false
+links:
+- target: REQ-0010
+  type: verifies
+  stamp: sha256:754b9bae1aedc1c5b35fd1483aa639f53311844e98ee5e9f04b0172612f529b7
+attrs:
+  origin: ai

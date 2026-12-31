@@ -1,0 +1,14 @@
+uid: REQ-0006
+type: requirement
+status: proposed
+title: Judge complete replies on meaning, blind, beside a 4-bit yardstick
+text: Next-token agreement is only a filter. The test of a method is whether complete
+  replies to varied prompts keep their meaning, beside replies of the exact method
+  that differ in nothing but rounding.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

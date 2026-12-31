@@ -1,0 +1,22 @@
+uid: FND-0009
+type: finding
+status: proposed
+title: Reading shared keys and values once is a gain without any loss
+text: 'Attention of all layers for one token at 5000 to 7000 past tokens: 3.5 to
+  4 times faster than the stock engine on the CPU, with matching results. Already
+  known and built in two forks.'
+normative: true
+links:
+- target: REQ-0010
+  type: answers
+  stamp: sha256:754b9bae1aedc1c5b35fd1483aa639f53311844e98ee5e9f04b0172612f529b7
+- target: SRC-0006
+  type: rests_on
+  stamp: sha256:1b65893aaf58527bf54f24db777c43c71d282b7b528146119debd921a21814bd
+- target: SRC-0007
+  type: rests_on
+  stamp: sha256:9fd8ee7d63c7c2d7066e45135c859a5232406db4e33cba6f65163b8732bc5a18
+attrs:
+  outcome: holds
+  evidence: shared/README.md, gpu/README.md
+  origin: ai

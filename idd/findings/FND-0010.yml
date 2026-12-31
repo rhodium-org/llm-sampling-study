@@ -1,0 +1,28 @@
+uid: FND-0010
+type: finding
+status: proposed
+title: Attention moves slowly, but searching for it reads too much memory
+text: Looking within 4 places of what mattered to the last 8 tokens covers 4.9% of
+  the past and misses 0.7% of the important tokens. A stochastic search that follows
+  it does the least arithmetic, but elimination finds more for the same memory read.
+normative: true
+links:
+- target: REQ-0007
+  type: answers
+  stamp: sha256:cea8ad0bce1de0108dc0c4c0422df8c9c5f5c7b2c818d85327f2bd96d48ec531
+- target: REQ-0008
+  type: answers
+  stamp: sha256:cce60d4e66bb337b180d4972de447413f336c8efb763471ab8c779421026b6e1
+- target: SRC-0001
+  type: rests_on
+  stamp: sha256:b35711b7a00486934a39aa9d75247d6d97e96e2bef3d8be924447419330b8362
+- target: SRC-0002
+  type: rests_on
+  stamp: sha256:8e5fb8f89c47d41eca9e133f1d620a7c1617018e292965c902db0cdafa386f05
+- target: SRC-0003
+  type: rests_on
+  stamp: sha256:ad2fe1770c05c198137c4d0f5c91f467eb984f8163f3a3e1127ce29085009ef2
+attrs:
+  outcome: mixed
+  evidence: track/README.md
+  origin: ai

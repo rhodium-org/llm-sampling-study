@@ -1,0 +1,9 @@
+uid: SRC-0009
+type: source
+status: proposed
+title: Documentation of llama.cpp
+text: The public text behind the passages and the long conversations.
+normative: false
+attrs:
+  where: https://github.com/rhodium-org/llama.cpp, docs/
+  origin: ai

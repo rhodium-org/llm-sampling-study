@@ -1,0 +1,734 @@
+
+
+######## ITEM 1
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'docker')
+
+[QUESTION, after a long document]
+Summarise the whole document in one paragraph for somebody who has never used it.
+
+[POINTS A COMPLETE ANSWER COVERS]
+images for llama.cpp; variants such as full, light and server; how to run them; GPU support; building locally
+
+[REFERENCE]
+This document provides instructions on how to use Docker to run the LLaMA model on a GPU. It includes three Docker images available for this project, each with different levels of functionality. The easiest way to download and run the models is with the --all-in-one command, which includes the full Docker image. The --all-in-one command can be used to convert the models to ggml and optimize them. The models can then be run with the --run command, which can be used to run the model in a web browser. The --run command can also be used with the --run-legacy option to run the model in a text-based interface. The --run command can also be used with the --no-cnv option to run the model without converting it to 4-bit quantization. The --run command can also be used with the --p option to pass in a prompt to the model. The --run command can also be used with the --n option to set the number of layers in the model. The --run command can also be used with the --n-gpu-layers option to set the number of layers in the model to run on a GPU. The --run command can also be used with the --port and --host options to specify the port and host to run the model on. The --run command can also be used with the --n-gpu-layers option to set the number of layers in the model to run on a GPU. The --
+
+[A]
+This document provides instructions on how to use Docker to run LLaMA models on a local machine. It includes a list of Docker images available for this project, along with instructions on how to download and convert models into ggml format, and how to run the models using the Docker images. The Docker images include both the `llama-cli` and `llama-completion` executables and the tools to convert LLaMA models into ggml and convert into 4-bit quantization. Additionally, there are three Docker images available for GPU support: `full`, `light`, and `server`. The `full` image includes both the `llama-cli` and `llama-completion` executables and the tools to convert LLaMA models into ggml and convert into 4-bit quantization. The `light` image only includes the `llama-cli` and `llama-completion` executables. The `server` image only includes the `llama-server` executable. The `full` and `light` images are available for both `CUDA` and `M60` architectures, while the `server` image is available for `CUDA` and `M60` architectures. The `full` and `light` images are available for both `CUDA` and `M60` architectures, while the `server` image is available for `CUDA` and `M60` architectures. The `full` and `light` images are
+
+[B]
+This document provides instructions on how to use Docker to run the LLaMA model on a GPU. It includes three Docker images available for this project, each with different levels of functionality. The easiest way to download and run the models is with the --all-in-one command, which includes the full Docker image. The --all-in-one command can be used to convert the models to ggml and optimize them. The models can then be run with the --run command, which can be used to run the model in a web browser. The --run command can also be used with the --run-legacy option to run the model in a text-based interface. The --run command can also be used with the --no-cnv option to run the model without converting it to 4-bit quantization. The --run command can also be used with the --p option to pass in a prompt to the model. The --run command can also be used with the --n option to set the number of layers in the model. The --run command can also be used with the --n-gpu-layers option to set the number of layers in the model to run on a GPU. The --run command can also be used with the --port and --host options to specify the port and host to run the model on. The --run command can also be used with the --n-gpu-layers option to set the number of layers in the model to run on a GPU. The --
+
+[C]
+This document provides instructions on how to use Docker to run LLaMA models on a variety of platforms, including Linux, ARM64, and S390x. It includes three Docker images, each with different levels of functionality, and provides examples of how to use them. The images include both the `llama-cli` and `llama-completion` executables, as well as tools to convert LLaMA models into ggml and 4-bit quantization. The images also include a `llama-server` executable for running the model in a server environment. The document also provides instructions on how to build the Docker images locally.
+
+[D]
+This document provides instructions on how to use Docker to run the LLaMA model on a GPU. It includes three Docker images, each with different levels of functionality and performance. The full image includes both the `llama-cli` and `llama-completion` executables and tools for converting LLaMA models into ggml and 4-bit quantization. The light image only includes the `llama-cli` and `llama-completion` executables. The server image only includes the `llama-server` executable. The document also provides instructions on how to build the Docker images locally. Additionally, it includes instructions on how to use the Docker images with CUDA, MUSA, and SYCL support. The document also includes instructions on how to use the Docker images with different levels of functionality and performance.
+
+[E]
+This document provides instructions on how to use Docker to run the LLaMA model on a GPU. It includes three Docker images, each with different levels of functionality, and a guide on how to build the images locally. The images include both the full and light versions of the LLaMA model, as well as the server version. The document also provides instructions on how to use the images, including how to convert the models to ggml and optimize them. Additionally, it includes information on how to build the images locally and how to use them with different CUDA, ROCm, and SYCL environments.
+
+[F]
+This document provides instructions on how to use Docker to run the LLaMA model on a GPU. It includes three Docker images, each with different levels of functionality, and a guide on how to build the images locally. The images include both the full and light versions of the LLaMA model, as well as the server version. The document also provides instructions on how to use the images, including how to convert the models to ggml and optimize them. Additionally, it includes information on how to build the images locally and how to use them with different CUDA, ROCm, and SYCL environments.
+
+
+######## ITEM 2
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'multi-gpu')
+
+[QUESTION, after a long document]
+Give me the main points of this document as a list, from beginning to end.
+
+[POINTS A COMPLETE ANSWER COVERS]
+ways to split a model; layer split; row or tensor split; options to choose devices; limits or advice
+
+[REFERENCE]
+Sure, here are the main points of the document as a list:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism, each GPU holds a contiguous slice of layers.
+   - `row`: Deprecated, splits only dense weights across GPUs.
+   - `tensor`: Tensor parallelism, splits both weights and KV across GPUs via a "meta device" abstraction.
+
+3. **Command-Line Arguments Reference**:
+   - `--split-mode`: Set with `--sm`.
+   - `--tensor-split`: How much of the model goes to each GPU.
+   - `--main-gpu`: The single GPU used in `--split-mode none`.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print the available devices and their memory.
+
+4. **Recipes**:
+   - Default - pipeline parallel across all visible GPUs.
+   - Pipeline parallel with a custom split ratio.
+   - Single-GPU mode, picking a specific GPU.
+   - Tensor parallelism (experimental).
+   - With NCCL.
+   - With CUDA peer-to-peer access (`GGML_CUDA_P2P`).
+
+[A]
+Sure, here are the main points of the document as a list:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism, each GPU holds a contiguous slice of layers.
+   - `row`: Deprecated, splits only dense weights across GPUs.
+   - `tensor`: Tensor parallelism, splits both weights and KV across GPUs via a "meta device" abstraction.
+
+3. **Command-Line Arguments Reference**:
+   - `--split-mode`: Set with `--sm`.
+   - `--tensor-split`: How much of the model goes to each GPU.
+   - `--main-gpu`: The single GPU used in `--split-mode none`.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print the available devices and their memory.
+
+4. **Recipes**:
+   - Default - pipeline parallel across all visible GPUs.
+   - Pipeline parallel with a custom split ratio.
+   - Single-GPU mode, picking a specific GPU.
+   - Tensor parallelism (experimental).
+   - With NCCL.
+   - With CUDA peer-to-peer access (`GGML_CUDA_P2P`).
+
+[B]
+Sure, here are the main points from the document, listed from beginning to end:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism, each GPU holds a contiguous slice of layers.
+   - `row`: Deprecated, splits only dense weights across GPUs.
+   - `tensor`: Tensor parallelism, splits both weights and KV across GPUs via a "meta device" abstraction.
+
+3. **Command-Line Arguments Reference**:
+   - `--split-mode`: Set with `--sm`.
+   - `--tensor-split`: How much of the model goes to each GPU.
+   - `--main-gpu`: The single GPU used in `--split-mode none`.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print the available devices and their memory.
+
+4. **Recipes**:
+   - Default - pipeline parallel across all visible GPUs.
+   - Pipeline parallel with a custom split ratio.
+   - Single-GPU mode, picking a specific GPU.
+   - Tensor parallelism (experimental).
+   - With NCCL.
+   - With CUDA peer-to-peer access (`GGML_CUDA_P2
+
+[C]
+Sure, here are the main points from the document as a list:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism.
+   - `row`: Deprecated, splits only dense weights.
+   - `tensor`: Tensor parallelism.
+
+3. **Command-Line Arguments**:
+   - `--split-mode`: `none`, `layer`, `tensor`.
+   - `--tensor-split`: Comma-separated proportions.
+   - `--main-gpu`: Integer device index.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print available devices and their memory.
+   - `--cache-type`: KV cache type for K and V.
+   - `--fit`: Auto-fit unset args to device memory.
+
+3. **Multi-GPU Recipes**:
+   - **Default**: Pipeline parallel across all visible GPUs.
+   - **Custom Split Ratio**: `--ts 3,1`.
+   - **Single-GPU Mode**: `--list-devices`, `--dev CUDA1`.
+   - **Tensor Parallelism**: `--list-devices`, `--ts`, `--ctk f
+
+[D]
+Sure, here are the main points of the document as a list:
+
+1. **Introduction**: This guide explains how to run [llama.cpp](https://github.com/ggml-org/llama.cpp) across more than one GPU.
+2. **When you need multi-GPU**: The guide explains when you should use multi-GPU, such as when the model doesn't fit in a single GPU's VRAM or when you want more throughput.
+3. **The split modes**: The guide explains the three split modes available: `none`, `layer`, and `tensor`.
+4. **The split modes (continued)**: The guide explains the default `layer` mode, which is the most compatible with multi-GPU setups.
+5. **The split modes (continued)**: The guide explains the `tensor` mode, which is experimental and splits both weights and KV cache across GPUs.
+6. **Command-line flags**: The guide provides the command-line flags that control the split mode, including `--split-mode`, `--main-gpu`, `--device`, `--tensor-split`, and `--n-gpus`.
+7. **Flash and quantize**: The guide explains how to flash and quantize the model using llama.cpp.
+8. **Using llama-cli**: The guide provides recipes for using llama-cli with multiple GPUs.
+9. **Using llama-server**: The guide provides recipes for using llama-server with multiple GPUs.
+10. **Conclusion**: The guide concludes by
+
+[E]
+Sure, here are the main points from the document as a list:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism.
+   - `row`: Deprecated, splits only dense weights.
+   - `tensor`: Tensor parallelism.
+
+3. **Command-Line Arguments**:
+   - `--split-mode`: `none`, `layer`, `tensor`.
+   - `--tensor-split`: Comma-separated proportions.
+   - `--main-gpu`: Integer device index.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print available devices and their memory.
+   - `--cache-type`: KV cache type for K and V.
+   - `--fit`: Auto-fit unset args to device memory.
+
+3. **Multi-GPU Recipes**:
+   - **Default**: Pipeline parallel across all visible GPUs.
+   - **Custom Split Ratio**: `--ts 3,1`.
+   - **Single-GPU Mode**: `--list-devices`, `--dev CUDA1`.
+   - **Tensor Parallelism**: `--list-devices`, `--ts`, `--ctk f
+
+[F]
+Sure, here are the main points of the document as a list:
+
+1. **When to Use Multi-GPU**:
+   - The model doesn't fit in a single GPU's VRAM.
+   - You want more throughput.
+
+2. **Split Modes**:
+   - `none`: Use a single GPU only.
+   - `layer`: Pipeline parallelism, each GPU holds a contiguous slice of layers.
+   - `row`: Deprecated, splits only dense weights across GPUs.
+   - `tensor`: Tensor parallelism, splits both weights and KV across GPUs via a "meta device" abstraction.
+
+3. **Command-Line Arguments Reference**:
+   - `--split-mode`: Set with `--sm`.
+   - `--tensor-split`: How much of the model goes to each GPU.
+   - `--main-gpu`: The single GPU used in `--split-mode none`.
+   - `--n-gpu-layers`: Maximum number of layers to keep in VRAM.
+   - `--device`: Restrict which devices llama.cpp may use.
+   - `--list-devices`: Print the available devices and their memory.
+
+4. **Recipes**:
+   - Default - pipeline parallel across all visible GPUs.
+   - Pipeline parallel with a custom split ratio.
+   - Single-GPU mode, picking a specific GPU.
+   - Tensor parallelism (experimental).
+   - With NCCL.
+   - With CUDA peer-to-peer access (`GGML_CUDA_P2P`).
+
+
+######## ITEM 3
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'moe-cache')
+
+[QUESTION, after a long document]
+Explain to a colleague what this document is about and when they should use what it describes.
+
+[POINTS A COMPLETE ANSWER COVERS]
+mixture of experts; cache of experts; memory saved on the GPU; settings; when it helps
+
+[REFERENCE]
+This document is about the MoE (Multi-Headed Embedding) cache system used in the LLaMA model. It explains how the cache works, what arguments are used to configure it, and how it affects the performance of the model. The cache is used to store the most frequently used experts in device memory for small batches of tokens, while larger batches are uploaded from host memory. The cache is also used to store experts that are read on demand, and it can be configured to use either host memory or a CPU buffer. The cache can also be configured to use direct I/O instead of mmap for certain models that do not fit in RAM.
+
+When to use this document:
+
+1. When configuring the MoE cache for a new model or when the model size changes.
+2. When tuning the MoE cache for a specific machine or when the model size is larger than the available RAM.
+3. When optimizing the performance of a model by adjusting the MoE cache size and configuration.
+
+The document provides a detailed explanation of the MoE cache system, including how it works, what arguments are used to configure it, and how it affects the performance of the model. It also provides a script that can be used to tune the MoE cache for a specific machine, and it includes information about environment variables that can be used to configure the MoE cache.
+
+[A]
+This document is about the MoE (Multi-Headed Embedding) cache system used in the llama2 model. It explains how the cache works, what it does, and how it interacts with the MoE layers. The cache is used to store the most frequently used experts in device memory for small batches of decoding, while larger batches are uploaded from host memory. The cache also stores the experts that are not in host memory, but are read from a CPU buffer. The cache is divided into groups of layers, and each group has a cache size and a cache group size. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache also helps to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded, which can improve performance. The cache is used to reduce the number of experts that need to be uploaded
+
+[B]
+This document is about the MoE (Multi-Head Embedding) cache system used in the LLaMA models, specifically in the context of the LLaMA server. It explains how the cache works, what it does, and how it interacts with the MoE layers. The MoE cache is designed to optimize the performance of the LLaMA models by caching the most frequently used experts in device memory, which can significantly speed up decoding and other operations.
+
+The key points covered in the document are:
+
+1. **MoE Cache Functionality**: When the experts of MoE layers are kept in host memory (`-cmoe`, `-ncmoe`, `-ot`), the MoE cache keeps the most used ones in device memory for small batches (decode, speculative decoding). Large batches still upload the experts they use.
+
+2. **Cache Usage**: The cache reads experts from host memory using `ggml_backend_tensor_get`. The scheduler cannot read them, so every ubatch must go through the cache. The cache has a size above 0, and it can be configured with various parameters like `--moe-cache-mib`, `--moe-cache-host-mib`, `--moe-cache-cpu-share`, and `--moe-cache-fit`.
+
+- **Cache Misses**: When the cache is full, the context creation fails. The cache can be configured to pick arguments that are not given, see `--moe-cache-fit`.
+
+- **Buffer Types**: The
+
+[C]
+This document is about the MoE (Multi-Headed Embedding) cache system used in the LLaMA model. It explains how the cache works, what it does, and how it affects the performance of the model. The MoE cache is used to store the most frequently used experts in device memory, which can speed up the decoding process. The cache is divided into different tiers, with the host memory tier being used for models that do not fit in RAM. The cache also has a CPU share that can be used to help with the decoding process. The document also explains how to tune the cache size and share based on the machine's performance.
+
+[D]
+This document is about the MoE (Multi-Headed Embedding) cache system used in the LLaMA model. It explains how the cache works, what arguments can be set, and how to pick the best arguments for a given machine and model. The cache is used to store the most frequently used experts in device memory for small batches of tokens, while larger batches are uploaded from host memory. The cache can be in host memory, pinned memory, or a CPU buffer, and it can be shared between the CPU and the GPU. The document also describes how to tune the cache size and share to optimize performance, and it includes information on how to use the cache with different models and devices.
+
+[E]
+This document is about the MoE (Multi-Headed Embedding) cache system used in the LLaMA model. It explains how the cache works, what arguments are used to configure it, and how it affects the performance of the model. The cache is used to store the most frequently used experts in device memory for small batches of tokens, while larger batches are uploaded from host memory. The cache is also used to store experts that are read on demand, and it can be configured to use either host memory or a CPU buffer. The cache can also be configured to use direct I/O instead of mmap for certain models that do not fit in RAM.
+
+When to use this document:
+
+1. When configuring the MoE cache for a new model or when the model size changes.
+2. When tuning the MoE cache for a specific machine or when the model size is larger than the available RAM.
+3. When optimizing the performance of a model by adjusting the MoE cache size and configuration.
+
+The document provides a detailed explanation of the MoE cache system, including how it works, what arguments are used to configure it, and how it affects the performance of the model. It also provides a script that can be used to tune the MoE cache for a specific machine, and it includes information about environment variables that can be used to configure the MoE cache.
+
+[F]
+This document is about the MoE (Multi-Head Embedding) cache system used in the LLaMA models, specifically in the context of the LLaMA server. It explains how the cache works, what it does, and how it interacts with the MoE layers. The MoE cache is designed to optimize the performance of the LLaMA models by caching the most frequently used experts in device memory, which can significantly speed up decoding and other operations.
+
+The key points covered in the document are:
+
+1. **MoE Cache Functionality**: When the experts of MoE layers are kept in host memory (`-cmoe`, `-ncmoe`, `-ot`), the MoE cache keeps the most used ones in device memory for small batches (decode, speculative decoding). Large batches still upload the experts they use.
+
+2. **Cache Usage**: The cache reads experts from host memory using `ggml_backend_tensor_get`. The scheduler cannot read them, so every ubatch must go through the cache. The cache has a size above 0, and it can be configured with various parameters like `--moe-cache-mib`, `--moe-cache-host-mib`, `--moe-cache-cpu-share`, and `--moe-cache-fit`.
+
+- **Cache Misses**: When the cache is full, the context creation fails. The cache can be configured to pick arguments that are not given, see `--moe-cache-fit`.
+
+- **Buffer Types**: The
+
+
+######## ITEM 4
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'function-calling')
+
+[QUESTION, after a long document]
+Which models and formats does this document name? List as many as you can.
+
+[POINTS A COMPLETE ANSWER COVERS]
+Llama 3; Functionary; Hermes; Mistral; Command R; DeepSeek R1
+
+[REFERENCE]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+Additionally, the document mentions that:
+
+- **Native tool call formats supported**:
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - GPT-OSS (Harmony), LLM
+
+[A]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+These models and formats are supported for function calling.
+
+[B]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+Additionally, the document mentions that the support is universal for all models, including:
+
+- **Native tool call formats supported:**
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - G
+
+[C]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+Additionally, the document mentions that the support is universal for all models, including:
+
+- **Native tool call formats supported:**
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - G
+
+[D]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+The document also mentions that function calling is supported for all models listed, including:
+
+- **Native tool call formats supported:**
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - G
+
+[E]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+Additionally, the document mentions that:
+
+- **Native tool call formats supported**:
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - GPT-OSS (Harmony), LLM
+
+[F]
+The document mentions the following models and formats:
+
+1. **Llama 3.1 / 3.3 (including builtin tools support - tool names for `wolfram_alpha`, `web_search` / `brave_search`, `code_interpreter`), Llama 3.2**
+2. **Functionary v3.1 / v3.2**
+3. **Hermes 2/3, Qwen 2.5**
+4. **Qwen 2.5 Coder**
+5. **Mistral Nemo**
+6. **Firefunction v2**
+7. **Command R7B**
+8. **DeepSeek R1 (WIP / seems reluctant to call any tools?)**
+9. **GPT-OSS (Harmony), LLM-jp-4.1 (Harmony dialect)**
+
+Additionally, the document mentions that the support is universal for all models, including:
+
+- **Native tool call formats supported:**
+  - Llama 3.1 / 3.3 (including builtin tools support)
+  - Functionary v3.1 / v3.2
+  - Hermes 2/3, Qwen 2.5
+  - Qwen 2.5 Coder
+  - Mistral Nemo
+  - Firefunction v2
+  - Command R7B
+  - DeepSeek R1 (WIP / seems reluctant to call any tools)
+  - G
+
+
+######## ITEM 5
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'speculative')
+
+[QUESTION, after a long document]
+Write a summary of this document with one sentence for every method it describes.
+
+[POINTS A COMPLETE ANSWER COVERS]
+draft model; n-gram methods; lookup in the text; options; statistics or how to judge it
+
+[REFERENCE]
+The document describes several methods for speculative decoding in LLaMA, including draft models, EAGLE-3, DFlash, DFlash2, DSpark, LiliCorr, n-gram cache, n-gram map, and n-gram mod.
+
+[A]
+The document describes various speculative decoding methods for the llama.cpp model, including draft models, EAGLE-3, DFlash, DSpark, ngram-cache, ngram-map, ngram-mod, and more. Each method leverages different techniques to accelerate token generation by predicting and verifying tokens in batches.
+
+[B]
+The document describes several methods for speculative decoding in LLaMA, including draft models, EAGLE-3, DFlash, DFlash2, DSpark, LiliCorr, n-gram cache, n-gram map, and n-gram mod.
+
+[C]
+The document describes several methods for speculative decoding in LLaMA, including draft models, EAGLE-3, HY4 Flash DFly2, DFlash, DFlash2, DSpark, LiliCorr, n-gram cache, n-gram map, and n-gram mod.
+
+[D]
+The document describes various speculative decoding methods for the llama.cpp application, including draft models, EAGLE-3, DFLY2, DFLASH, DFLASH2, NGRAM, and MOE.
+
+[E]
+The document describes various speculative decoding methods for the llama.cpp model, including draft models, EAGLE-3, DFlash, DSpark, ngram-cache, ngram-map, ngram-mod, and more. Each method leverages different techniques to accelerate token generation by predicting and verifying tokens in batches.
+
+[F]
+The document describes various speculative decoding methods for the llama.cpp model, including draft models, EAGLE-3, HY4 Flash DFly2, DFlash, DFlash2, LiliCorr, n-gram cache, n-gram map, and n-gram mod.
+
+
+######## ITEM 6
+
+[SAID AT THE START]
+(no fact: the question is about the whole document 'build')
+
+[QUESTION, after a long document]
+Write a guide in your own words for a beginner: which ways of building are described and for which hardware is each?
+
+[POINTS A COMPLETE ANSWER COVERS]
+CPU; CUDA; Vulkan; Metal; BLAS or others
+
+[REFERENCE]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is recommended:
+
+### 1. **CPU Build**
+The CPU build is the simplest and most straightforward way to start with llama.cpp. It's ideal for those who want to get a basic understanding of the library without dealing with complex hardware requirements.
+
+**Hardware Requirements:**
+- **Recommended:** Any modern CPU with a decent amount of RAM.
+- **Optional:** A fast SSD for faster compilation and faster runtime.
+
+**Steps:**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ggml-org/llama.cpp
+   cd llama.cpp
+   ```
+2. Configure and build:
+   ```bash
+   cmake -B build
+   cmake --build build --config Release
+   ```
+
+### 2. **BLAS Build**
+The BLAS build is useful for performance improvements, especially when dealing with larger batch sizes. It leverages BLAS libraries to accelerate matrix operations, which can significantly speed up prompt processing.
+
+**Hardware Requirements:**
+- **Recommended:** A machine with a GPU, preferably a CUDA-capable one.
+- **Optional:** A fast SSD for faster compilation and faster runtime.
+
+**Steps:**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ggml-org/llama.cpp
+   cd llama.cpp
+   ```
+2. Configure and build:
+   ```bash
+   cmake
+
+[A]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is recommended:
+
+### 1. **CPU Build**
+The CPU build is the simplest and most straightforward way to start with llama.cpp. It's ideal for those who want to get a basic understanding of the library without dealing with complex hardware requirements.
+
+**Hardware Requirements:**
+- **Recommended:** Any modern CPU with a decent amount of RAM.
+- **Optional:** A fast SSD for faster compilation and faster runtime.
+
+**Steps:**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ggml-org/llama.cpp
+   cd llama.cpp
+   ```
+2. Configure and build:
+   ```bash
+   cmake -B build
+   cmake --build build --config Release
+   ```
+
+### 2. **BLAS Build**
+The BLAS build is useful for performance improvements, especially when dealing with larger batch sizes. It leverages BLAS libraries to accelerate matrix operations, which can significantly speed up prompt processing.
+
+**Hardware Requirements:**
+- **Recommended:** A machine with a GPU, preferably a CUDA-capable one.
+- **Optional:** A fast SSD for faster compilation and faster runtime.
+
+**Steps:**
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ggml-org/llama.cpp
+   cd llama.cpp
+   ```
+2. Configure and build:
+   ```bash
+   cmake
+
+[B]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is best suited:
+
+### Building llama.cpp Locally
+
+**1. CPU Build:**
+- **Description:** This is the most straightforward way to build llama.cpp. It's ideal for developers who want to quickly test the library without needing a GPU.
+- **Hardware:** This method is suitable for any CPU-based system, including desktops, laptops, and even some ARM-based devices.
+
+**2. BLAS Build:**
+- **Description:** This build uses BLAS libraries to accelerate matrix operations, which can significantly improve performance, especially for large batches.
+- **Hardware:** This method is best for systems with a CPU that supports BLAS, such as Intel or AMD CPUs.
+
+**3. Metal Build:**
+- **Description:** This build is optimized for Apple's Metal framework, which is great for developers working on macOS or iOS projects.
+- **Hardware:** This method is ideal for macOS or iOS systems, as it leverages Metal for GPU acceleration.
+
+**4. SYCL Build:**
+- **Description:** SYCL is a high-level programming model that allows developers to write code that can run on multiple hardware accelerators, including GPUs.
+- **Hardware:** This method is best for systems with a GPU, as it can take advantage of GPU acceleration.
+
+**5. CUDA Build:**
+- **Description:** This build uses NVIDIA's CUDA toolkit to accelerate GPU-based operations.
+-
+
+[C]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is best suited:
+
+### Building llama.cpp Locally
+
+**1. CPU Build:**
+- **Description:** This is the most straightforward way to build llama.cpp. It's ideal for developers who want to quickly test the library without needing a GPU.
+- **Hardware:** This method is suitable for any CPU-based system, including desktops, laptops, and even some ARM-based devices.
+
+**2. BLAS Build:**
+- **Description:** This build uses BLAS libraries to accelerate matrix operations, which can significantly improve performance, especially for large batches.
+- **Hardware:** This method is best for systems with a CPU that supports BLAS, such as Intel or AMD CPUs.
+
+**3. Metal Build:**
+- **Description:** This build is optimized for Apple's Metal framework, which is great for developers working on macOS or iOS projects.
+- **Hardware:** This method is ideal for macOS or iOS systems, as it leverages Metal for GPU acceleration.
+
+**4. SYCL Build:**
+- **Description:** SYCL is a high-level programming model that allows developers to write code that can run on multiple hardware accelerators, including GPUs.
+- **Hardware:** This method is best for systems with a GPU, as it can take advantage of GPU acceleration.
+
+**5. CUDA Build:**
+- **Description:** This build uses NVIDIA's CUDA toolkit to accelerate GPU-based operations.
+-
+
+[D]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is recommended:
+
+### Building llama.cpp Locally
+
+**CPU Build:**
+- **Description:** This is the simplest way to build llama.cpp. It's suitable for users who don't need GPU acceleration and want to focus on optimizing CPU performance.
+- **Hardware:** This method is ideal for CPUs with good CPU performance and doesn't require any GPU acceleration.
+
+**BLAS Build:**
+- **Description:** This method leverages BLAS (Basic Linear Algebra Subprograms) for faster matrix operations, which can significantly improve performance, especially for large batch sizes.
+- **Hardware:** This is best for users who need GPU acceleration but don't want to use a GPU for CPU-bound tasks like prompt generation.
+
+**SYCL Build:**
+- **Description:** SYCL (System-You-See-Loops) is a higher-level programming model that allows for more efficient parallelism and better performance on modern GPUs.
+- **Hardware:** This method is ideal for users who want to take advantage of modern GPU architectures and can benefit from SYCL's features.
+
+**Metal Build:**
+- **Description:** Metal is a GPU-accelerated programming model that can be used for both CPU and GPU tasks. It's great for users who want to take advantage of GPU acceleration but don't need to use the CPU for prompt generation.
+- **Hardware:** This method is suitable for users who want to
+
+[E]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is recommended:
+
+### Building llama.cpp
+
+**1. CPU Build:**
+- **Description:** This is the most straightforward way to build llama.cpp. It's ideal for users who want a minimal setup and don't need GPU acceleration.
+- **Hardware:** This build is suitable for any CPU, including those with integrated graphics.
+- **Steps:**
+  - Clone the repository: `git clone https://github.com/ggml-org/llama.cpp`
+  - Navigate to the directory: `cd llama.cpp`
+  - Run `cmake` to configure the build: `cmake -B build`
+  - Build the project: `cmake --build build --config Release`
+
+**2. BLAS Build:**
+- **Description:** This build uses BLAS libraries for better performance, especially with larger batch sizes.
+- **Hardware:** This build is recommended for users who want to take advantage of BLAS acceleration, especially on CPUs with multiple cores.
+- **Steps:**
+  - Clone the repository: `git clone https://github.com/ggml-org/llama.cpp`
+  - Navigate to the directory: `cd llama.cpp`
+  - Run `cmake` to configure the build: `cmake -B build -DGGML_BLAS=ON`
+  - Build the project: `cmake --build build --config Release`
+
+**3
+
+[F]
+Certainly! Here's a beginner-friendly guide on the different ways to build llama.cpp and for which hardware each method is recommended:
+
+### Building llama.cpp
+
+**1. CPU Build:**
+   - **Description:** This is the most straightforward way to build llama.cpp. It's ideal for users who want a lightweight, CPU-only version of the library.
+   - **Hardware:** This build is suitable for any CPU, including older or less powerful machines.
+   - **Steps:**
+     ```bash
+     git clone https://github.com/ggml-org/llama.cpp
+     cd llama.cpp
+     cmake -B build
+     cmake --build build --config Release
+     ```
+
+**2. BLAS Build:**
+   - **Description:** This build uses BLAS libraries to accelerate certain operations, which can lead to performance improvements for larger batch sizes.
+   - **Hardware:** This build is recommended for users who want to take advantage of BLAS acceleration, especially for larger batch sizes.
+   - **Steps:**
+     ```bash
+     git clone https://github.com/ggml-org/llama.cpp
+     cd llama.cpp
+     cmake -B build -DGGML_BLAS=ON
+     cmake --build build --config Release
+     ```
+
+**3. Metal Build:**
+   - **Description:** This build is optimized for Metal, which is a GPU-accelerated rendering API. It's ideal for users who want to take advantage of GPU

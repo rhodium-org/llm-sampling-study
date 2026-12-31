@@ -1,0 +1,17 @@
+uid: FND-0015
+type: finding
+status: proposed
+title: Rounding alone changes one word in twenty
+text: The stock engine's exact attention gives other replies with 3 threads than
+  with 4. Exact variants that differ by one part in 100000 agree on 95.6% of the
+  next words. Changes below that level say nothing about an approximation, which
+  earlier comparisons here did not take into account.
+normative: true
+links:
+- target: REQ-0006
+  type: answers
+  stamp: sha256:b7330be1df8f487efa58ec438c3c22f5b1fd8862dbd2097384ee029a80d30eca
+attrs:
+  outcome: holds
+  evidence: attn/, replies/
+  origin: ai

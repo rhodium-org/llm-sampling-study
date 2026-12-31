@@ -1,0 +1,14 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+B(0, f16vec4, K) B(1, vec4, Q) B(2, float, S)
+layout(push_constant) uniform P { uint n, heads, kvh, d4; };
+layout(local_size_x = 64) in;
+void main() {
+    uint i = gl_GlobalInvocationID.x, h = gl_GlobalInvocationID.y; if (i >= n) { return; }
+    uint o = (h/(heads/kvh)*((n + 15)/16) + i/16)*d4*16 + i%16; float s = 0;
+    for (uint c = 0; c < d4; ++c) { s += dot(vec4(K[o + c*16]), Q[h*d4 + c]); }
+    S[h*n + i] = s*inversesqrt(4.0*d4);
+}

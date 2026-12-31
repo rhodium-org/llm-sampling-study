@@ -1,0 +1,13 @@
+uid: REQ-0001
+type: requirement
+status: proposed
+title: Measure the response of the winning token against the critical response
+text: The study reports how often the full model's chosen token passes a sampled
+  test, beside r_c = 1/(2 - r_b) from Grech-Cini 1995, equation 5.34.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

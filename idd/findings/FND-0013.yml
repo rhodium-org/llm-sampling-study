@@ -1,0 +1,20 @@
+uid: FND-0013
+type: finding
+status: proposed
+title: Remembering where attention was beats a bound from block summaries here
+text: 'At a quarter read in blocks of 32: 99.5% of the important tokens and an error
+  of 0.032, against 97.6% and 0.093 for Quest''s rule as written for this study.
+  Quest does not depend on the past, which should help when attention jumps; that
+  was not tested.'
+normative: true
+links:
+- target: REQ-0017
+  type: answers
+  stamp: sha256:69944b4abe8191f5cc0e15e552393662dccd6fc407afa92442a31c7827781ef1
+- target: SRC-0004
+  type: rests_on
+  stamp: sha256:d41240a77eccd13575c31f3700328e195f5a957abbf78ca76d26637384c9decd
+attrs:
+  outcome: holds
+  evidence: blocks/quest/
+  origin: ai

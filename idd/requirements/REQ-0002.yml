@@ -1,0 +1,13 @@
+uid: REQ-0002
+type: requirement
+status: proposed
+title: Run stochastic search over the vocabulary
+text: The study runs the thesis search with tokens as locations and reports agreement
+  with the full model and the share of the multiply-adds used.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

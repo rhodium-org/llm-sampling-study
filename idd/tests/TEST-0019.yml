@@ -1,0 +1,12 @@
+uid: TEST-0019
+type: test
+status: proposed
+title: The bound is never below the best score in the block
+text: blocks/blocks.py --test.
+normative: false
+links:
+- target: REQ-0017
+  type: verifies
+  stamp: sha256:69944b4abe8191f5cc0e15e552393662dccd6fc407afa92442a31c7827781ef1
+attrs:
+  origin: ai

@@ -1,0 +1,10 @@
+uid: SRC-0006
+type: source
+status: proposed
+title: Grouped-query attention (2023)
+text: Several query heads share one set of keys and values, which is what makes shared
+  reading possible.
+normative: false
+attrs:
+  where: https://arxiv.org/abs/2305.13245
+  origin: ai

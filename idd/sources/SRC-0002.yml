@@ -1,0 +1,9 @@
+uid: SRC-0002
+type: source
+status: proposed
+title: Scissorhands (2023)
+text: Tokens that mattered at one step keep mattering at later steps.
+normative: false
+attrs:
+  where: https://arxiv.org/abs/2305.17118
+  origin: ai

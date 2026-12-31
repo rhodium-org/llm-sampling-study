@@ -1,0 +1,9 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Find out which approximations also pay off on a GPU
+text: The CPU kernels are written as compute shaders and timed on real weights and
+  activations against the standard method in the same style.
+normative: false
+attrs:
+  origin: ai

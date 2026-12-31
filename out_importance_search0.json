@@ -1,0 +1,14 @@
+{
+ "part": "importance",
+ "response": [],
+ "search": [
+  {
+   "m": 16,
+   "q": 0.01,
+   "agree": 0.0,
+   "rel_prob": 0.0005636187270283699,
+   "cost": 0.1627647578716278,
+   "converged": 0.0
+  }
+ ]
+}

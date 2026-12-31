@@ -1,0 +1,10 @@
+uid: SRC-0001
+type: source
+status: proposed
+title: Grech-Cini, Locating Facial Features (1995)
+text: Stochastic search with the base response r_b and the critical response r_c,
+  and the secret optimist variant.
+normative: false
+attrs:
+  where: PhD thesis, University of Reading
+  origin: ai

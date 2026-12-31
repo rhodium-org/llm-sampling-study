@@ -1,0 +1,16 @@
+uid: REQ-0008
+type: requirement
+status: proposed
+title: Compare attention searches at equal cost, with elimination as the rival
+text: Cold, warm and neighbour-following stochastic search, plain following, random
+  choice, elimination and the perfect choice get the same budget of multiply-adds.
+  Report the attention, the needles and the keys inside the planted fact that each
+  finds, and the bytes read. Following is worth building only if it beats elimination
+  at an equal budget on both sets of conversations.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

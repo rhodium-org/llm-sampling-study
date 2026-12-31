@@ -1,0 +1,12 @@
+uid: TEST-0005
+type: test
+status: proposed
+title: A wrong VKRUN_DEVICE stops with an error; the right one is printed
+text: gpu/vkrun.cpp
+normative: false
+links:
+- target: REQ-0005
+  type: verifies
+  stamp: sha256:9b4b2630703dc0b04e4495f618826e8e020101e4adcfb9c2dcdf82deedac6cc8
+attrs:
+  origin: ai

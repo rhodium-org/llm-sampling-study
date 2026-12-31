@@ -1,0 +1,28 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+B(0, float, X) B(1, float, XS) B(2, float, CN) B(3, float, CS) B(4, uint, L) B(5, float, C)
+layout(push_constant) uniform P { uint n_in, want; };
+layout(local_size_x = 256) in;
+shared uint hist[256]; shared uint cnt, lim;
+uint bin(uint j) { return uint(clamp(int(floatBitsToUint(abs(X[j])*CN[j]) >> 21) - 316, 0, 255)); }
+void main() {
+    uint id = gl_LocalInvocationID.x;
+    for (uint b = id; b < n_in/32; b += 256) { float s = 0; for (uint c = 0; c < 32; ++c) { s += X[b*32 + c]; } XS[b] = s; }
+    hist[id] = 0;
+    if (id == 0) { cnt = 0; }
+    barrier();
+    for (uint j = id; j < n_in; j += 256) { atomicAdd(hist[bin(j)], 1); }
+    barrier();
+    if (id == 0) { uint n = 0; int b = 255; while (b > 0 && n + hist[b] <= want) { n += hist[b]; --b; } lim = b; hist[b] = want - n; }   // the last bin is taken in part
+    barrier();
+    for (uint j = id; j < n_in; j += 256) {
+        uint b = bin(j); bool take = b > lim;
+        if (b == lim && atomicAdd(hist[b], 0xffffffffu) - 1 < 0x7fffffff) { take = true; }
+        if (take) { uint k = atomicAdd(cnt, 1); if (k < n_in) { L[k + 1] = j; C[k] = X[j]*CS[j]; } }
+    }
+    barrier();
+    if (id == 0) { L[0] = cnt; }
+}

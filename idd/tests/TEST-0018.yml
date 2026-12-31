@@ -1,0 +1,12 @@
+uid: TEST-0018
+type: test
+status: proposed
+title: The passages come from the engine's documentation
+text: common.py reads docs/ of the llama.cpp checkout and no other text.
+normative: false
+links:
+- target: REQ-0016
+  type: verifies
+  stamp: sha256:d1833b0235eb340ad1abcc27f5198c09517df1158e1a18e21631cd1433c229c6
+attrs:
+  origin: ai

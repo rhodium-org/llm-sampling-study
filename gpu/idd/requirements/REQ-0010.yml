@@ -1,0 +1,15 @@
+uid: REQ-0010
+type: requirement
+status: proposed
+title: Time whole tokens and write whole replies with everything on the card
+text: 'The engine with guided blocks beside the engine without them: ms per token
+  at 6000 to 120000 tokens, alone on the card and with rests between the runs, and
+  complete replies of the 26 long chats beside a version that differs in rounding
+  only.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

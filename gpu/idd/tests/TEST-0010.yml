@@ -1,0 +1,13 @@
+uid: TEST-0010
+type: test
+status: proposed
+title: The normal attention is timed first and last in every run
+text: gpu/card_timing.sh and gpu/card_replies.sh; a run whose two normal timings
+  differ does not count, which shows another program on the card or heat
+normative: false
+links:
+- target: REQ-0010
+  type: verifies
+  stamp: sha256:765e7a2eaedef234469de7f7262304a2280a1ccf79b52b365959978097d91407
+attrs:
+  origin: ai

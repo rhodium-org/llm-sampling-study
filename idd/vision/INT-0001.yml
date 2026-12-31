@@ -1,0 +1,11 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Find out whether sampling part of a language model's arithmetic can replace
+  computing all of it
+text: The study measures how often a sampled computation picks the same next token
+  as the full model, and what it costs, so the choice of engine to fork rests on
+  evidence.
+normative: false
+attrs:
+  origin: ai

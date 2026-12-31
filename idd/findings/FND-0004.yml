@@ -1,0 +1,15 @@
+uid: FND-0004
+type: finding
+status: proposed
+title: Neurons do not merge into a coarser tree
+text: Merged neurons have a similarity of 0.19 to 0.25, random ones 0.12 and pairs
+  of equal size 0.03. At equal cost the largest terms always win.
+normative: true
+links:
+- target: REQ-0013
+  type: answers
+  stamp: sha256:4194a3dd89d48feccc9fd5a2238447b1e31e5460f46254126cb7993f797fbbe0
+attrs:
+  outcome: fails
+  evidence: tree_mlp.txt
+  origin: ai

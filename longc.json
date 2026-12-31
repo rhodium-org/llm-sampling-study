@@ -1,0 +1,48 @@
+[
+ {
+  "fact": "Before we start: my sister Nadia gets married on 8 June in Porto, the dress code is blue, and I have to give a speech of four minutes.",
+  "q": "Now write a short message to my friend about the wedding: whose it is, when and where, the dress code, and what I have to do.",
+  "need": [
+   "sister Nadia",
+   "8 June",
+   "Porto",
+   "blue",
+   "four-minute speech"
+  ],
+  "tokens": 24212
+ },
+ {
+  "fact": "Some background: I look after a greenhouse with 35 tomato plants. The heating fails below 6 degrees, and the spare key is under the yellow pot.",
+  "q": "I'm away next week. Write a note to the neighbour who looks after my greenhouse: what is in it, what to watch for, and where the key is.",
+  "need": [
+   "35 tomato plants",
+   "heating fails below 6 degrees",
+   "under the yellow pot"
+  ],
+  "tokens": 29983
+ },
+ {
+  "fact": "Our choir sings on 19 December at 7 pm in St Anne's church. Tickets cost 12 pounds, and children under ten get in free.",
+  "q": "Please write a short notice for the village newsletter about our concert, with date, time, place and prices.",
+  "need": [
+   "19 December",
+   "7 pm",
+   "St Anne's church",
+   "12 pounds",
+   "under ten free"
+  ],
+  "tokens": 26789
+ },
+ {
+  "fact": "My grandfather Tomas is 81, he takes a water tablet at 8 every morning, he is allergic to penicillin, and his doctor is Dr Lindqvist.",
+  "q": "Write a short card for the ambulance crew with my grandfather's name, age, medicine, allergy and doctor.",
+  "need": [
+   "Tomas",
+   "81",
+   "water tablet at 8",
+   "allergic to penicillin",
+   "Dr Lindqvist"
+  ],
+  "tokens": 26084
+ }
+]

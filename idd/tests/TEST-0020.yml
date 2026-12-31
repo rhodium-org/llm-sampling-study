@@ -1,0 +1,12 @@
+uid: TEST-0020
+type: test
+status: proposed
+title: Cost includes the predictor
+text: mlp_patch.py, cost().
+normative: false
+links:
+- target: REQ-0018
+  type: verifies
+  stamp: sha256:cb60cbd0a31bbe34b89988f48496b4c9f7be56124cc9d3e13897f8f11a81ebbe
+attrs:
+  origin: ai

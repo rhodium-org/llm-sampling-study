@@ -1,0 +1,16 @@
+uid: FND-0026
+type: finding
+status: proposed
+title: Every table rests on public documentation and invented prompts
+text: Passages and long chats are built from the documentation of llama.cpp, with
+  invented facts and questions; the short prompts are invented. The models are public.
+  The scripts that build the texts are here, and so are the texts.
+normative: true
+links:
+- target: REQ-0016
+  type: answers
+  stamp: sha256:d1833b0235eb340ad1abcc27f5198c09517df1158e1a18e21631cd1433c229c6
+attrs:
+  outcome: holds
+  evidence: mktext.py, mklong.py, mklong30.py, mktasks.py, prompts.json
+  origin: ai

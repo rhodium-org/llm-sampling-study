@@ -1,0 +1,15 @@
+uid: REQ-0005
+type: requirement
+status: proposed
+title: Time the named card, in its own memory
+text: VKRUN_DEVICE picks the device by name and the runner stops if there is none;
+  without it a discrete GPU goes before an integrated one. Data lies in device-local
+  memory, so that no transfer over the bus is timed, and every run warms the card
+  up first.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

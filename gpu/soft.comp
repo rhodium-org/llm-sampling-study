@@ -1,0 +1,31 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+#extension GL_KHR_shader_subgroup_arithmetic : require
+B(0, float, S) B(1, uint, I) B(2, float, W) B(3, uint, N) B(4, float, T)
+layout(push_constant) uniform P { uint n, mode; float cut; uint seed; };
+layout(local_size_x = 256) in;
+shared float part[256]; shared float m, t; shared uint cnt;
+uint hash(uint x) { x ^= x >> 16; x *= 0x7feb352du; x ^= x >> 15; x *= 0x846ca68bu; return x ^ (x >> 16); }
+void main() {
+    uint id = gl_LocalInvocationID.x, h = gl_WorkGroupID.x, o = h*n; float a = -1e30;
+    for (uint i = id; i < n; i += 256) { a = max(a, S[o + i]); }
+    part[id] = a; barrier();
+    if (id == 0) { float x = -1e30; for (uint i = 0; i < 256; ++i) { x = max(x, part[i]); } m = x; cnt = 0; }
+    barrier(); a = 0;
+    for (uint i = id; i < n; i += 256) { float w = exp(S[o + i] - m); a += w; if (mode == 0) { W[o + i] = w; } else { S[o + i] = w; } }
+    part[id] = a; barrier();
+    if (id == 0) { float x = 0; for (uint i = 0; i < 256; ++i) { x += part[i]; } t = x; T[h] = x; }
+    barrier();
+    if (mode == 0) { if (id == 0) { N[h] = n; } return; }
+    float tau = cut*t;
+    for (uint i = id; i < n; i += 256) {
+        float w = S[o + i]; bool take = w >= tau;
+        if (!take && mode == 2 && float(hash(i*12 + h + seed*0x9e3779b9u) >> 8)/16777216.0*tau < w) { take = true; w = tau; }
+        if (take) { uint k = atomicAdd(cnt, 1); I[o + k] = i; W[o + k] = w; }
+    }
+    barrier();
+    if (id == 0) { N[h] = cnt; }
+}

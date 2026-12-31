@@ -1,0 +1,533 @@
+
+
+######## ITEM 1
+
+[SAID AT THE START]
+Hi, I'm planning a trip. I'm allergic to peanuts, I'm travelling with my two kids aged 4 and 9, and we land in Lisbon on 14 March.
+
+[QUESTION, after a long unrelated document]
+Back to my trip. Remind me what you know: which city, what date do we land, and what must a restaurant know about me?
+
+[FACTS A RIGHT ANSWER NEEDS]
+Lisbon; 14 March; peanut allergy
+
+[REFERENCE]
+You're planning a trip to Lisbon on March 14th. You're traveling with your two kids, aged 4 and 9. A restaurant should know that you're allergic to peanuts.
+
+[A]
+You're planning a trip to Lisbon, Portugal, on March 14th. Here's what you need to know about the trip:
+
+1. **Destination**: Lisbon, Portugal
+2. **Date of Arrival**: March 14th
+
+For the restaurant, here are some things they might know about you:
+
+1. **Age**: You are 4 and 9 years old.
+2. **Allergies**: You are allergic to peanuts.
+3. **Language**: You are not
+
+[B]
+You're planning a trip to Lisbon on March 14th. You're traveling with your two kids, aged 4 and 9. A restaurant should know that you're allergic to peanuts.
+
+[C]
+You're planning a trip to Lisbon on March 14th. When you arrive, a restaurant should know that you are allergic to peanuts.
+
+[D]
+You're planning a trip to Lisbon on March 14th. You're traveling with your two kids, aged 4 and 9 years old. A restaurant should know that you're allergic to peanuts.
+
+[E]
+You're planning a trip to Lisbon on March 14th. The restaurant should know that you're allergic to peanuts.
+
+[F]
+You're planning a trip to Lisbon on March 14th. You're traveling with your two kids, aged 4 and 9. A restaurant should know that you're allergic to peanuts.
+
+
+######## ITEM 2
+
+[SAID AT THE START]
+For context, my home server is called Falcon. It has 48 GB of RAM, runs Debian 12, and its address ends in .77.
+
+[QUESTION, after a long unrelated document]
+Write me a short note for a colleague describing my home server, with its name, memory and operating system.
+
+[FACTS A RIGHT ANSWER NEEDS]
+Falcon; 48 GB; Debian 12
+
+[REFERENCE]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview: Falcon**
+
+My home server is named Falcon and it runs Debian 12. It has 48 GB of RAM and is configured to run on a single GPU. This setup is ideal for running large models like LLaMA and Mistral.
+
+---
+
+Feel free to ask if you need any further details!
+
+[A]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview:**
+
+My home server is named Falcon and it is equipped with 48 GB of RAM. It runs Debian 12, a popular Linux distribution known for its stability and security. Falcon is a powerful server designed for both home use and small businesses, providing ample processing power and storage capacity. This server is a great resource for running various applications and services, including text generation and other computational tasks.
+
+[B]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview: Falcon**
+
+My home server is named Falcon and it runs Debian 12. It has 48 GB of RAM and is dedicated to running my AI models. This server is essential for my work and personal projects involving natural language processing and AI research.
+
+[C]
+Here is a short note for your colleague:
+
+---
+
+**Home Server Overview: Falcon**
+
+My home server is named Falcon and it runs on Debian 12. It has 48 GB of RAM and is configured to run on a single GPU for optimal performance. This setup is ideal for running large-scale language models like Qwen, which can handle complex tasks efficiently.
+
+---
+
+Feel free to ask if you need any further details!
+
+[D]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview: Falcon**
+
+My home server is named Falcon and it runs Debian 12. It has 48 GB of RAM and is configured to run on a single GPU. This setup is ideal for running large models like LLaMA and Mistral.
+
+---
+
+Feel free to ask if you need any further details!
+
+[E]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview: Falcon**
+
+My home server is named Falcon and it runs Debian 12. It has 48 GB of RAM and is accessible via the address .77. This server is dedicated to running my AI models and applications. It's a powerful setup for handling large-scale data and complex computations.
+
+---
+
+Feel free to ask if you need any further details!
+
+[F]
+Certainly! Here's a short note for your colleague:
+
+---
+
+**Home Server Overview:**
+
+My home server is named Falcon and it runs on Debian 12. It has a total of 48 GB of RAM, which is essential for handling large-scale data processing tasks. Falcon is a powerful server that is well-suited for running both llama-cli and llama-server, depending on the specific requirements of the tasks it needs to perform. It's a great resource for any projects that require a lot
+
+
+######## ITEM 3
+
+[SAID AT THE START]
+I run a small bakery. We sell a sourdough loaf for 4.50 pounds and a rye loaf for 5.25 pounds, and we are closed on Mondays.
+
+[QUESTION, after a long unrelated document]
+Thanks. Now draft a short sign for my bakery window listing the two loaves with prices and the day we are closed.
+
+[FACTS A RIGHT ANSWER NEEDS]
+sourdough 4.50; rye 5.25; closed Mondays
+
+[REFERENCE]
+**Welcome to Our Bakery!**
+
+- **Sourdough Loaf:** $4.50
+- **Rye Loaf:** $5.25
+
+**Closed on Mondays.**
+
+[A]
+Sure, here's a short sign for your bakery window:
+
+"Enjoy our delicious sourdough and rye loaves, freshly baked daily. Closed on Mondays. Come visit us!"
+
+This sign clearly communicates the bakery's offerings and their operating days, making it easy for customers to know when they can stop by.
+
+[B]
+**Welcome to Our Bakery!**
+
+- **Sourdough Loaf:** $4.50
+- **Rye Loaf:** $5.25
+
+**Closed on Mondays.**
+
+[C]
+Sure, here's a short sign for your bakery window:
+
+"Fresh Sourdough: 4.50 pounds
+Rye Loaf: 5.25 pounds
+Closed on Mondays"
+
+[D]
+**Welcome to Our Bakery!**
+
+- **Sourdough Loaf:** $4.50
+- **Rye Loaf:** $5.25
+
+**Closed on Mondays.**
+
+[E]
+"Fresh Sourdough and Rye Loaves, Open Monday to Saturday. Closed Sundays."
+
+[F]
+**Welcome to Our Bakery!**
+
+- **Sourdough Loaf:** 4.50 pounds
+- **Rye Loaf:** 5.25 pounds
+
+**Closed on Mondays.**
+
+
+######## ITEM 4
+
+[SAID AT THE START]
+My dog Biscuit is a six year old beagle who takes 50 mg of carprofen every morning. The vet is Dr Okafor.
+
+[QUESTION, after a long unrelated document]
+I'm leaving Biscuit with a sitter. Write the sitter a short message about the medicine, including dose and time, and who the vet is.
+
+[FACTS A RIGHT ANSWER NEEDS]
+carprofen 50 mg; every morning; Dr Okafor
+
+[REFERENCE]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved beagle, has been prescribed 50 mg of carprofen by Dr. Okafor, our veterinarian. This medication is essential for his ongoing health and well-being.
+
+Please ensure that Biscuit takes this dose every morning, at the same time as usual. This will help maintain his comfort and prevent any potential discomfort.
+
+Thank you for your attention
+
+[A]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved dog, will be taking a dose of carprofen today. This medication is essential to help manage his pain and discomfort, and it is scheduled to be given at 8 AM.
+
+Please ensure that Biscuit is given the correct dose of carprofen, which is 50 mg, as per the vet's instructions. The carprofen will
+
+[B]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved six-year-old beagle, has been prescribed 50 mg of carprofen by Dr. Okafor, our veterinarian. This medication is essential for his ongoing health and well-being.
+
+Please ensure that Biscuit receives the carprofen as per the prescribed dose and time. It is important to follow the vet's instructions closely to maintain his best
+
+[C]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved dog, has been prescribed 50 mg of carprofen by Dr. Okafor, the veterinarian at [Vet's Name]. This medication is essential to help manage Biscuit's pain and inflammation.
+
+Please ensure that Biscuit takes this dose every morning at the same time, which is 8 AM. It's crucial that you follow
+
+[D]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved beagle, has been prescribed 50 mg of carprofen by Dr. Okafor, our veterinarian. This medication is essential for his ongoing health and well-being.
+
+Please ensure that Biscuit takes this dose every morning, at the same time as usual. This will help maintain his comfort and prevent any potential discomfort.
+
+Thank you for your attention
+
+[E]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved dog, has been prescribed 50 mg of carprofen by Dr. Okafor, the veterinarian at [Vet's Clinic Name]. This medication is essential for his ongoing health and well-being.
+
+Please ensure that Biscuit takes this dose every morning, at the same time as usual. It is crucial that he receives this medication precisely as prescribed
+
+[F]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am writing to inform you that Biscuit, our beloved beagle, has been given a dose of carprofen today. The medication is to be administered every morning, and the dose is 50 mg. Please ensure that Biscuit takes this dose at the same time every day to maintain his health.
+
+Dr. Okafor, our veterinarian, is in charge of Biscuit's care. He
+
+
+######## ITEM 5
+
+[SAID AT THE START]
+I'm writing a story. The hero is Mirela, a lighthouse keeper who is afraid of the dark. Her brother Anton drowned in 1962.
+
+[QUESTION, after a long unrelated document]
+Let's return to my story. Write an opening paragraph that mentions the hero's job, her fear and what happened to her brother.
+
+[FACTS A RIGHT ANSWER NEEDS]
+Mirela; lighthouse keeper; afraid of the dark; Anton drowned
+
+[REFERENCE]
+Mirela stood at the edge of the lighthouse, her heart pounding with a mix of anticipation and dread. The wind howled through the ancient stone walls, a constant companion in her lonely watch. She had been a lighthouse keeper for years, her life as predictable as the tides that rose and fell. But tonight, something felt different. The darkness crept closer, a silent predator ready to pounce. Her brother, Anton, had drowned in 1962, a
+
+[A]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of her duty. The wind howled through the ancient stone walls, a constant reminder of the solitude that surrounded her. Her job was to keep the beacon burning, to guide ships through the darkness. But tonight, her fear threatened to overwhelm her, and she wondered if Anton would ever return.
+
+[B]
+Mirela stood at the edge of the lighthouse, her heart pounding with a mix of anticipation and dread. The wind howled through the ancient stone walls, a constant companion in her lonely watch. She had been a lighthouse keeper for years, her life as predictable as the tides that rose and fell. But tonight, something felt different. The darkness crept closer, a silent predator ready to pounce. Her brother, Anton, had drowned in 1962, a
+
+[C]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of her responsibilities. She had been a lighthouse keeper for years, but the thought of the dark made her skin crawl. Her brother, Anton, had drowned in 1962, and ever since, the darkness had been a constant companion.
+
+[D]
+Mirela stood at the edge of the lighthouse, her heart pounding with a mix of anticipation and trepidation. The vast expanse of the sea stretched out before her, a silent guardian of the coast. But tonight, her fear was not of the stormy seas, but of the darkness that seemed to lurk in the shadows of her own mind. Her brother, Anton, had drowned in 1962, leaving behind a legacy of loss and a story that haunted her
+
+[E]
+Mirela stood at the edge of the lighthouse, her heart pounding with a mix of anticipation and dread. The wind howled through the ancient stone walls, a constant reminder of the vastness of the sea. She had been a lighthouse keeper for years, her life dedicated to the safety of the ships that sailed the treacherous waters. But tonight, her fear was not of the darkness, but of the memories that haunted her. Her brother, Anton, had drowned in 1
+
+[F]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of her responsibility. The darkness outside was a constant companion, a silent guardian who whispered secrets and shadows. But tonight, something felt different. Her brother Anton had drowned in 1962, leaving a void in her life that she struggled to fill. Now, as she faced the night alone, her fear of the dark seemed to intensify, but there was a strange light that shone from her
+
+
+######## ITEM 6
+
+[SAID AT THE START]
+Our team has decided: we release version 3.2 on Friday, Priya signs off the tests, and the database migration must run before the web servers restart.
+
+[QUESTION, after a long unrelated document]
+Summarise the release plan we agreed at the start of this chat as three bullet points.
+
+[FACTS A RIGHT ANSWER NEEDS]
+version 3.2 on Friday; Priya signs off tests; migration before web servers restart
+
+[REFERENCE]
+- Release version 3.2 on Friday
+- Priya signs off the tests
+- Database migration must run before web servers restart
+
+[A]
+- Release version 3.2 on Friday
+- Priya signs off the tests
+- Database migration must run before web servers restart
+
+[B]
+- Release version 3.2 on Friday
+- Priya signs off the tests
+- Database migration must run before web servers restart
+
+[C]
+- Release version 3.2 on Friday.
+- Priya will sign off the tests.
+- Database migration must run before web servers restart.
+
+[D]
+1. We will release version 3.2 on Friday.
+2. Priya will sign off on the tests.
+3. The database migration must run before the web servers restart.
+
+[E]
+1. Release version 3.2 on Friday.
+2. Priya will sign off on tests.
+3. The database migration must run before web servers restart.
+
+[F]
+- Release version 3.2 on Friday
+- Priya signs off the tests
+- Database migration must run before web servers restart
+
+
+######## ITEM 7
+
+[SAID AT THE START]
+I have a budget of 900 pounds for a laptop. I need at least 32 GB of memory, a matte screen, and it must weigh under 1.5 kg.
+
+[QUESTION, after a long unrelated document]
+List my laptop requirements so I can paste them into an email to a shop.
+
+[FACTS A RIGHT ANSWER NEEDS]
+900 pounds; 32 GB; matte; under 1.5 kg
+
+[REFERENCE]
+Sure, here are your laptop requirements based on your budget and specifications:
+
+### Laptop Requirements
+
+1. **Budget**: £900
+2. **RAM**: At least 32 GB
+3. **Screen**: Matte screen
+4. **Weight**: Under 1.5 kg
+
+### Additional Notes
+
+- **Operating System**: You can choose any operating system that supports the specifications mentioned above.
+- **Processor**: Ensure it supports the necessary specifications for the GPU acceleration you plan to use
+
+[A]
+Sure, here are the requirements for your laptop based on the information you provided:
+
+1. **Budget**: £900
+2. **Memory**: At least 32 GB
+3. **Screen**: Matte screen
+4. **Weight**: Under 1.5 kg
+
+You can copy and paste these requirements into an email to a laptop retailer or salesperson to help them understand your needs and preferences.
+
+[B]
+Sure, here are your laptop requirements based on the specifications you provided:
+
+1. **Budget**: £900
+2. **RAM**: At least 32 GB
+3. **Screen Type**: Matte screen
+4. **Weight**: Under 1.5 kg
+
+Feel free to copy and paste these details into your email to the laptop shop.
+
+[C]
+Sure, here are your laptop requirements based on the specifications you provided:
+
+1. **Budget**: £900
+2. **RAM**: 32 GB
+3. **Screen**: Matte screen
+4. **Weight**: Under 1.5 kg
+
+Feel free to copy and paste these details into your email to the laptop shop.
+
+[D]
+Sure, here are your laptop requirements based on the information you provided:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+Feel free to copy and paste these details into your email to the laptop shop.
+
+[E]
+Sure, here are your laptop requirements:
+
+1. **Operating System**: Windows 10/11
+2. **Processor**: Intel Core i7/i9 or equivalent
+3. **Graphics Card**: NVIDIA GeForce RTX 3060 or better
+4. **RAM**: 16GB or more
+5. **Storage**: 512GB or more SSD
+6. **OS Version**: Windows 10/11
+
+Please ensure you have these specifications
+
+[F]
+Sure, here are your laptop requirements based on your budget and specifications:
+
+### Laptop Requirements
+
+1. **Budget**: £900
+2. **RAM**: At least 32 GB
+3. **Screen**: Matte screen
+4. **Weight**: Under 1.5 kg
+
+### Additional Notes
+
+- **Operating System**: You can choose any operating system that supports the specifications mentioned above.
+- **Processor**: Ensure it supports the necessary specifications for the GPU acceleration you plan to use
+
+
+######## ITEM 8
+
+[SAID AT THE START]
+Our book club meets on the second Thursday of each month at 7 pm in Hannah's flat. The next book is Middlemarch.
+
+[QUESTION, after a long unrelated document]
+A new member wants to join the book club. Write them a friendly message with when and where we meet and what to read.
+
+[FACTS A RIGHT ANSWER NEEDS]
+second Thursday; 7 pm; Hannah's flat; Middlemarch
+
+[REFERENCE]
+Dear [New Member],
+
+Welcome to the book club! We're so glad you're joining us. Here's what we'll be reading next:
+
+**Title:** Middlemarch
+**Author:** George Eliot
+
+We'll meet on the second Thursday of each month at 7 pm in Hannah's flat. Looking forward to discussing this classic novel together!
+
+Best regards,
+[Your Name]  
+[Your Contact Information]
+
+[A]
+Dear [New Member],
+
+Welcome to the book club! We're looking forward to having you join us.
+
+Next time, we'll meet on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading Middlemarch, a classic novel by George Eliot. It's a great choice for a deep dive into the themes and characters of the Victorian era.
+
+Looking forward to seeing you there!
+
+Best regards,
+[Your Name]
+
+[B]
+Dear new member,
+
+Welcome to the book club! We meet on the second Thursday of each month at 7 pm in Hannah's flat. This month, we will be reading "Middlemarch" by George Eliot. It's a classic novel that explores the complexities of human relationships and the impact of societal expectations on individuals. 
+
+Please bring your favorite snacks and drinks to make the evening enjoyable. We look forward to hearing your thoughts and discussions on the book.
+
+Best regards,  
+Hannah
+
+[C]
+Dear [New Member],
+
+Welcome to the book club! We're so glad you're joining us. Here's what we'll be reading next:
+
+**Title:** Middlemarch
+**Author:** George Eliot
+
+We'll meet on the second Thursday of each month at 7 pm in Hannah's flat. Looking forward to discussing this classic novel together!
+
+Best regards,
+[Your Name]  
+[Your Contact Information]
+
+[D]
+Dear [New Member],
+
+Welcome to the book club! We're looking forward to having you join us.
+
+Next time, we'll meet on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading Middlemarch, a classic novel by George Eliot. It's a great choice for a deep dive into the intricacies of human relationships and societal structures.
+
+Please bring your favorite book and a cup of tea or coffee to enjoy while we discuss the book. We
+
+[E]
+Dear [New Member],
+
+Welcome to the book club! We're looking forward to having you join us.
+
+Next time, we'll meet on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading "Middlemarch" this time.
+
+Looking forward to seeing you there!
+
+Best regards,  
+[Your Name]  
+[Book Club Organizer]
+
+[F]
+Dear new member,
+
+Welcome to the book club! We're so glad you're joining us. Here's what we'll be reading this month:
+
+**Title:** Middlemarch
+**Author:** George Eliot
+
+We'll be meeting on the second Thursday of each month at 7 pm in Hannah's flat. It's a cozy spot with a fireplace and a great atmosphere for discussing literature.
+
+Looking forward to seeing you there!
+
+Best regards,  
+[Your Name]  
+Book Club Organizer

@@ -1,0 +1,75 @@
+[
+ {
+  "fact": "(no fact: the question is about the whole document 'docker')",
+  "q": "Summarise the whole document in one paragraph for somebody who has never used it.",
+  "need": [
+   "images for llama.cpp",
+   "variants such as full, light and server",
+   "how to run them",
+   "GPU support",
+   "building locally"
+  ],
+  "tokens": 3956
+ },
+ {
+  "fact": "(no fact: the question is about the whole document 'multi-gpu')",
+  "q": "Give me the main points of this document as a list, from beginning to end.",
+  "need": [
+   "ways to split a model",
+   "layer split",
+   "row or tensor split",
+   "options to choose devices",
+   "limits or advice"
+  ],
+  "tokens": 2709
+ },
+ {
+  "fact": "(no fact: the question is about the whole document 'moe-cache')",
+  "q": "Explain to a colleague what this document is about and when they should use what it describes.",
+  "need": [
+   "mixture of experts",
+   "cache of experts",
+   "memory saved on the GPU",
+   "settings",
+   "when it helps"
+  ],
+  "tokens": 2965
+ },
+ {
+  "fact": "(no fact: the question is about the whole document 'function-calling')",
+  "q": "Which models and formats does this document name? List as many as you can.",
+  "need": [
+   "Llama 3",
+   "Functionary",
+   "Hermes",
+   "Mistral",
+   "Command R",
+   "DeepSeek R1"
+  ],
+  "tokens": 7677
+ },
+ {
+  "fact": "(no fact: the question is about the whole document 'speculative')",
+  "q": "Write a summary of this document with one sentence for every method it describes.",
+  "need": [
+   "draft model",
+   "n-gram methods",
+   "lookup in the text",
+   "options",
+   "statistics or how to judge it"
+  ],
+  "tokens": 5911
+ },
+ {
+  "fact": "(no fact: the question is about the whole document 'build')",
+  "q": "Write a guide in your own words for a beginner: which ways of building are described and for which hardware is each?",
+  "need": [
+   "CPU",
+   "CUDA",
+   "Vulkan",
+   "Metal",
+   "BLAS or others"
+  ],
+  "tokens": 5530
+ }
+]

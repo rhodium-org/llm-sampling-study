@@ -1,0 +1,13 @@
+uid: TEST-0009
+type: test
+status: proposed
+title: Following finds a walking target and loses a jumping one
+text: test_track.py, test_following_needs_a_target_that_moves_slowly, and elimination
+  finds both.
+normative: false
+links:
+- target: REQ-0008
+  type: verifies
+  stamp: sha256:cce60d4e66bb337b180d4972de447413f336c8efb763471ab8c779421026b6e1
+attrs:
+  origin: ai

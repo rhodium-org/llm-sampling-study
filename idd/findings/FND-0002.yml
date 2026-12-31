@@ -1,0 +1,19 @@
+uid: FND-0002
+type: finding
+status: proposed
+title: Skipping feed-forward neurons costs about as much meaning as strong rounding
+text: 'Choosing neurons by their gate and keeping 70% of them: 20 replies of 32 the
+  same in meaning, for 80% of the arithmetic. The 4-bit yardstick kept 21. Cheaper
+  predictors were worse. Rounding alone was not used as a yardstick here.'
+normative: true
+links:
+- target: REQ-0018
+  type: answers
+  stamp: sha256:cb60cbd0a31bbe34b89988f48496b4c9f7be56124cc9d3e13897f8f11a81ebbe
+- target: REQ-0006
+  type: answers
+  stamp: sha256:b7330be1df8f487efa58ec438c3c22f5b1fd8862dbd2097384ee029a80d30eca
+attrs:
+  outcome: mixed
+  evidence: judge/, filter.txt
+  origin: ai

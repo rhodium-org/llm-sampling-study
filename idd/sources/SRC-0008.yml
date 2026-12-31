@@ -1,0 +1,9 @@
+uid: SRC-0008
+type: source
+status: proposed
+title: Qwen2.5 0.5B, 0.5B-Instruct and 1.5B-Instruct
+text: The only models used. Trained for 32768 tokens.
+normative: false
+attrs:
+  where: https://huggingface.co/Qwen
+  origin: ai

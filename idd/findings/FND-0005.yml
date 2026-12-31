@@ -1,0 +1,16 @@
+uid: FND-0005
+type: finding
+status: proposed
+title: Layers do not agree early, and searching for text to copy does not beat looking
+  it up
+text: The final token settles at layer 21.4 of 24. The search gave 1.14 to 2.02 tokens
+  per pass, exact lookup 1.21 to 2.19.
+normative: true
+links:
+- target: REQ-0014
+  type: answers
+  stamp: sha256:3a19a7ea55b204086cca315cad6dbf33bc52e6bad1785337d3da26d9884fac6c
+attrs:
+  outcome: fails
+  evidence: witness.py, copysearch.py
+  origin: ai

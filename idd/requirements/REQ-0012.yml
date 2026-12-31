@@ -1,0 +1,14 @@
+uid: REQ-0012
+type: requirement
+status: proposed
+title: Judge sampled attention on what long conversations still know
+text: The last question of each conversation needs facts from its first message;
+  replies are read blind and the facts are counted, dropping against sampling at
+  the same cut.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

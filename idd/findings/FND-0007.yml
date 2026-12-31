@@ -1,0 +1,15 @@
+uid: FND-0007
+type: finding
+status: proposed
+title: Sampling small weights looks better than dropping them
+text: It was ahead at every cut, but the difference in quality, 0.31, has a 95% interval
+  from -0.06 to 0.69.
+normative: true
+links:
+- target: REQ-0012
+  type: answers
+  stamp: sha256:46cd0e6a76fda8623b07fa6e5e82775097a048526b39a09aa02c8503fe4f81e3
+attrs:
+  outcome: open
+  evidence: judge16/
+  origin: ai

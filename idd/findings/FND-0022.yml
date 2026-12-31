@@ -1,0 +1,20 @@
+uid: FND-0022
+type: finding
+status: proposed
+title: On the laptop the gain grows with the chat, up to eleven times for a whole
+  token
+text: 'Whole tokens, 4 threads, F16, two rounds. Main project, exact shared reads
+  in blocks, and guided blocks with a quarter read: 116, 71-73 and 56-57 ms at 6833
+  tokens; 463-467, 156 and 76-77 ms at 30000; 1865-1869, 496-498 and 169-171 ms at
+  120000. Of the eleven times at 120000, reading shared keys once accounts for 3.8
+  and is exact, sampling for 2.9. About 50 ms per token are not attention. Reading
+  a prompt does not get faster. Beyond 32768 tokens only the speed means something.'
+normative: true
+links:
+- target: REQ-0015
+  type: answers
+  stamp: sha256:af637c421dda62c8b543957fafb814edebbaf294c2db3bc44dad892620ce6fbe
+attrs:
+  outcome: holds
+  evidence: attn/time_blocks.A, attn/time_blocks.B
+  origin: ai

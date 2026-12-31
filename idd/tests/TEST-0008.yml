@@ -1,0 +1,13 @@
+uid: TEST-0008
+type: test
+status: proposed
+title: Novelty tells a target that stays, walks and jumps apart
+text: 'test_track.py, test_novelty_tells_the_three_apart: none missed when it stays,
+  all found within one place when it walks, most missed when it jumps.'
+normative: false
+links:
+- target: REQ-0007
+  type: verifies
+  stamp: sha256:cea8ad0bce1de0108dc0c4c0422df8c9c5f5c7b2c818d85327f2bd96d48ec531
+attrs:
+  origin: ai

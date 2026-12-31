@@ -1,0 +1,17 @@
+uid: FND-0018
+type: finding
+status: proposed
+title: Keeping the largest terms beats every way of sampling them
+text: 'With half the terms of the last feed-forward matrix in all 24 layers: largest
+  terms 92% agreement, sampled by importance 84%, uniform 2%, after a Hadamard rotation
+  1%. With 30%: 84%, 48%, 0% and 0%. Attention is different, there sampling keeps
+  more than dropping.'
+normative: true
+links:
+- target: REQ-0003
+  type: answers
+  stamp: sha256:5ece4c6cbf1e024035f8d3f13b2b08635f8a89bda67f79dd1deb4f78f70c7707
+attrs:
+  outcome: holds
+  evidence: part1.txt
+  origin: ai

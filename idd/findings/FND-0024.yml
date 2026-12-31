@@ -1,0 +1,19 @@
+uid: FND-0024
+type: finding
+status: proposed
+title: On a card guided blocks beat the engine's own attention from 6000 tokens on
+text: 'RTX 2060, the whole model on the card, two rounds. A quarter read: 7.3-7.4
+  instead of 8.3-8.5 ms per token at 30000 tokens, 8.5 instead of 11.4 at 60000,
+  11.1-11.4 instead of 17.2 at 120000; with a Q8_0 memory 16.7 instead of 40.3-40.5
+  at 120000. The attention alone is 2.9 times faster at 120000, but choosing on the
+  processor (0.9 ms) and the 6 ms that are not attention stay. Beyond 32768 tokens
+  only the speed means something. Sampling single tokens on a card still gains nothing.'
+normative: true
+links:
+- target: REQ-0015
+  type: answers
+  stamp: sha256:af637c421dda62c8b543957fafb814edebbaf294c2db3bc44dad892620ce6fbe
+attrs:
+  outcome: holds
+  evidence: gpu/results/timing.txt, gpu/results/rows_bench.txt
+  origin: ai

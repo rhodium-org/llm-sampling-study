@@ -1,0 +1,12 @@
+uid: TEST-0002
+type: test
+status: proposed
+title: Exact attention has an error below 0.0001 against double precision
+text: gpu/bench.py attn
+normative: false
+links:
+- target: REQ-0002
+  type: verifies
+  stamp: sha256:8f9a7027cdad539bca1b12d088dfc240937cce94e2f797c586fec64fa6ae3de9
+attrs:
+  origin: ai

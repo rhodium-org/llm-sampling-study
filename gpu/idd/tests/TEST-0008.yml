@@ -1,0 +1,12 @@
+uid: TEST-0008
+type: test
+status: proposed
+title: The README has the stock engine's times for every discrete card
+text: gpu/README.md, from llama-bench
+normative: false
+links:
+- target: REQ-0008
+  type: verifies
+  stamp: sha256:b64280689839262e7d61f9cea0ae3989fe1ccd0843ffbd3bab4a3923ca8c7ba5
+attrs:
+  origin: ai

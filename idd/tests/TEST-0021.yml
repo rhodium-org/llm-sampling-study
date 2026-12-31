@@ -1,0 +1,13 @@
+uid: TEST-0021
+type: test
+status: proposed
+title: The speed at 6832 tokens lies on the line through the other two
+text: 'attn/read_speed.txt: 24.6 ms measured against 24.8 ms from the line, so the
+  time per token grows evenly with what is in memory.'
+normative: false
+links:
+- target: REQ-0019
+  type: verifies
+  stamp: sha256:50b11a40e27827df339f639e1415cc93bf4ffa9726e35c18c09db4c372bb5dec
+attrs:
+  origin: ai

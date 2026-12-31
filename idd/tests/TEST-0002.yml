@@ -1,0 +1,13 @@
+uid: TEST-0002
+type: test
+status: proposed
+title: Search results are read from the output files
+text: Run output_layer.py and check that each search row carries agree, cost and
+  converged.
+normative: false
+links:
+- target: REQ-0002
+  type: verifies
+  stamp: sha256:038857565915d251bf49c40e0710cf7c4624766eda9d2ce6227af62940a91e2e
+attrs:
+  origin: ai

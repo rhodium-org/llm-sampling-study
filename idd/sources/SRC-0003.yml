@@ -1,0 +1,9 @@
+uid: SRC-0003
+type: source
+status: proposed
+title: SparQ Attention (2023)
+text: Scores with part of each key first, then reads the best keys and values.
+normative: false
+attrs:
+  where: https://arxiv.org/abs/2312.04985
+  origin: ai

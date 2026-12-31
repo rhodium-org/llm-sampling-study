@@ -1,0 +1,12 @@
+uid: TEST-0015
+type: test
+status: proposed
+title: The tree finds the winner more often as the beam grows
+text: tree_out.txt, rising with the beam.
+normative: false
+links:
+- target: REQ-0013
+  type: verifies
+  stamp: sha256:4194a3dd89d48feccc9fd5a2238447b1e31e5460f46254126cb7993f797fbbe0
+attrs:
+  origin: ai

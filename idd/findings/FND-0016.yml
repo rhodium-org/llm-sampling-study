@@ -1,0 +1,18 @@
+uid: FND-0016
+type: finding
+status: proposed
+title: The critical response tells when a search can grow, and is a poor cut-off
+text: With 64 importance-weighted values per test and r_b = 0.01, the full model's
+  token has a mean response of 0.65 and lies above r_c = 0.503 in 88% of the positions;
+  with 16 values never, with 256 always. As a cut-off with 8 tests of 16 values it
+  leaves 2.5% of the tokens and loses the right one in 11% of 960 positions; as many
+  tokens taken by their mean score lose none.
+normative: true
+links:
+- target: REQ-0001
+  type: answers
+  stamp: sha256:3a0a1a75b3827b0838e292aa87046833a9449b3dfa63ca51db103c58d806b973
+attrs:
+  outcome: mixed
+  evidence: part1.txt, rc_report.txt
+  origin: ai

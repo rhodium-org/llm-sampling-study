@@ -1,0 +1,19 @@
+uid: FND-0006
+type: finding
+status: proposed
+title: Past tokens can be sampled, because attention is positive and adds up to one
+text: 'All keys scored, values below 0.1% of the attention sampled: 13 of 16 long
+  replies keep their meaning and 52 of 57 facts are recalled, exact attention 53.
+  An 8-bit memory alone changed 2 of 8 replies.'
+normative: true
+links:
+- target: REQ-0012
+  type: answers
+  stamp: sha256:46cd0e6a76fda8623b07fa6e5e82775097a048526b39a09aa02c8503fe4f81e3
+- target: SRC-0005
+  type: rests_on
+  stamp: sha256:52bab60a7b7a7fb52e72e0246240fd0221d76e615dc9539cf182ac370f7b970e
+attrs:
+  outcome: holds
+  evidence: judge16/, attn/f16.txt, attn/longb.txt
+  origin: ai

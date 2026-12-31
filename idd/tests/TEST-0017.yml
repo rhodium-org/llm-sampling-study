@@ -1,0 +1,12 @@
+uid: TEST-0017
+type: test
+status: proposed
+title: Each length and variant appears in both rounds
+text: attn/time_blocks.A and .B have the same lines.
+normative: false
+links:
+- target: REQ-0015
+  type: verifies
+  stamp: sha256:af637c421dda62c8b543957fafb814edebbaf294c2db3bc44dad892620ce6fbe
+attrs:
+  origin: ai

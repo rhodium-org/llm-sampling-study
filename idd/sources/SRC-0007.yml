@@ -1,0 +1,9 @@
+uid: SRC-0007
+type: source
+status: proposed
+title: Shared reads in two llama.cpp forks (2026)
+text: Query heads that share keys and values are computed in one pass on the CPU.
+normative: false
+attrs:
+  where: https://github.com/xerootg/llama.cpp/pull/12 and https://github.com/knyckk/llama.cpp/pull/1
+  origin: ai

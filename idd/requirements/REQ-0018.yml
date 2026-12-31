@@ -1,0 +1,13 @@
+uid: REQ-0018
+type: requirement
+status: proposed
+title: Predict the important feed-forward neurons at an honest cost
+text: Predictors are compared with the perfect choice, and their own arithmetic is
+  counted.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

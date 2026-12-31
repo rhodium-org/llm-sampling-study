@@ -1,0 +1,17 @@
+__pycache__/
+*.gguf
+*.pt
+model*/
+states/
+text/
+track/rec/
+shared/d/
+shared/bench
+blocks/read
+blocks/sweep
+gpu/*.spv
+gpu/vkrun
+gpu/d*/
+gpu/o/
+*.err
+.venv/

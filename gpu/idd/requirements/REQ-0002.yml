@@ -1,0 +1,12 @@
+uid: REQ-0002
+type: requirement
+status: proposed
+title: Check every result against the exact answer
+text: A time is only worth reading if the shader computes the right thing.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

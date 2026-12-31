@@ -1,0 +1,13 @@
+uid: REQ-0011
+type: requirement
+status: proposed
+title: Compare a coarse pass plus corrections with plain rounding at equal bits
+text: Weights read at few bits everywhere and corrected for the largest inputs are
+  compared with the same number of bits spent evenly and with random corrections.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

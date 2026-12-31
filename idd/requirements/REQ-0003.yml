@@ -1,0 +1,13 @@
+uid: REQ-0003
+type: requirement
+status: proposed
+title: Compare ways of choosing which terms to sum
+text: Uniform, importance-weighted and Hadamard-rotated sampling, and keeping the
+  largest terms, are compared at the same number of terms.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

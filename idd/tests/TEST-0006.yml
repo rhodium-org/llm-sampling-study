@@ -1,0 +1,12 @@
+uid: TEST-0006
+type: test
+status: proposed
+title: No timing appears in the results
+text: 'Read the output files: only multiply-add shares appear.'
+normative: false
+links:
+- target: REQ-0005
+  type: verifies
+  stamp: sha256:911d17a156b5f3c571dc3cce34be77628b72b928c8df989ded27293352766abf
+attrs:
+  origin: ai

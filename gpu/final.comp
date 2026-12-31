@@ -1,0 +1,16 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+B(0, vec4, A) B(1, float, W) B(2, uint, N) B(3, float, T) B(4, vec4, O)
+layout(push_constant) uniform P { uint n, heads, kvh, d4, mode, cs; };
+layout(local_size_x = 32) in;
+shared float part[32];
+void main() {
+    uint c = gl_LocalInvocationID.x, h = gl_WorkGroupID.x, e = (N[h] + cs - 1)/cs; vec4 a = vec4(0);
+    for (uint k = 0; k < e; ++k) { a += A[(h*((n + cs - 1)/cs) + k)*d4 + c]; }
+    float t = T[h];
+    if (mode != 0) { float s = 0; for (uint j = c; j < N[h]; j += 32) { s += W[h*n + j]; } part[c] = s; barrier(); s = 0; for (uint j = 0; j < 32; ++j) { s += part[j]; } t = s; }
+    O[h*d4 + c] = a/t;
+}

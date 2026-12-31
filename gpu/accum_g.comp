@@ -1,0 +1,15 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+// exact accum.comp for all heads that share a set of values at once: every value is read once, cs tokens per group
+B(0, f16vec4, V) B(1, float, W) B(2, vec4, A)
+layout(push_constant) uniform P { uint n, heads, kvh, d4, cs; };
+layout(local_size_x = 32) in;
+void main() {
+    uint c = gl_LocalInvocationID.x, k = gl_WorkGroupID.x, g = gl_WorkGroupID.y, r = heads/kvh, end = min(n, k*cs + cs); if (k*cs >= end) { return; }
+    vec4 a[8]; for (uint h = 0; h < r; ++h) { a[h] = vec4(0); }
+    for (uint j = k*cs; j < end; ++j) { vec4 v = vec4(V[(g*n + j)*d4 + c]); for (uint h = 0; h < r; ++h) { a[h] += W[(g*r + h)*n + j]*v; } }
+    for (uint h = 0; h < r; ++h) { A[((g*r + h)*((n + cs - 1)/cs) + k)*d4 + c] = a[h]; }
+}

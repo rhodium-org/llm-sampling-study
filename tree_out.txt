@@ -1,0 +1,21 @@
+level 1 groups 2
+level 2 groups 4
+level 3 groups 8
+level 4 groups 16
+level 5 groups 32
+level 6 groups 64
+level 7 groups 128
+level 8 groups 256
+level 9 groups 512
+level 10 groups 1024
+level 11 groups 2048
+level 12 groups 4096
+level 13 groups 8192
+level 14 groups 16384
+beam     4  dot products      142 =   0.1% of full  winner found 330/960
+beam    16  dot products      510 =   0.3% of full  winner found 542/960
+beam    64  dot products     1790 =   1.2% of full  winner found 696/960
+beam   256  dot products     6142 =   4.0% of full  winner found 819/960
+beam  1024  dot products    20478 =  13.5% of full  winner found 913/960
+beam  2048  dot products    36862 =  24.3% of full  winner found 950/960
+exact with bounds: at least 98.0% of the smallest groups cannot be ruled out

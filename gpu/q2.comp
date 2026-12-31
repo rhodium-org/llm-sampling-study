@@ -1,0 +1,22 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+B(0, uint, W) B(1, uint8_t, S) B(2, vec4, X) B(3, float, Y) B(4, float, RS) B(5, float, XS)
+layout(push_constant) uniform P { uint n_in, n_out; };
+layout(local_size_x = 64) in;
+void main() {
+    uint r = gl_GlobalInvocationID.x, nb = n_in/32, g = r/16*nb, l = r%16; float y = 0;
+    for (uint b = 0; b < nb; ++b) {
+        float t = -1.5*XS[b];
+        for (uint k = 0; k < 2; ++k) {
+            uint v = W[((g + b)*2 + k)*16 + l];
+            mat4 x = transpose(mat4(X[b*8 + 4*k], X[b*8 + 4*k + 1], X[b*8 + 4*k + 2], X[b*8 + 4*k + 3]));
+            t += dot(vec4(unpack8( v       & 0x03030303u)), x[0]) + dot(vec4(unpack8((v >> 2) & 0x03030303u)), x[1]) +
+                 dot(vec4(unpack8((v >> 4) & 0x03030303u)), x[2]) + dot(vec4(unpack8((v >> 6) & 0x03030303u)), x[3]);
+        }
+        y += t*float(uint(S[(g + b)*16 + l]));
+    }
+    Y[r] = y*RS[r];
+}

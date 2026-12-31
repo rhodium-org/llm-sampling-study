@@ -1,0 +1,15 @@
+uid: REQ-0007
+type: requirement
+status: proposed
+title: Measure how much attention lands where the previous tokens did not look
+text: On recorded queries and keys, report the share of attention, and of single
+  keys with at least 5% of a head's attention, that falls outside the neighbourhood
+  of the important keys of the previous 1 and 8 tokens, beside the share of keys
+  that neighbourhood covers. The first 4 and last 32 keys are left out.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

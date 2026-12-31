@@ -1,0 +1,13 @@
+uid: REQ-0019
+type: requirement
+status: proposed
+title: Measure how reading a prompt slows down with its length
+text: The speed of reading 256 more tokens with nothing, 6832 and 29982 tokens in
+  memory, in the engine on the laptop, and what follows for reading 30000 tokens.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

@@ -1,0 +1,88 @@
+[
+ {
+  "fact": "I'm organising my mother's 70th birthday on 8 June at the Rose Garden restaurant. She is vegetarian and there will be 14 guests.",
+  "q": "Back to the birthday. Write a short booking email to the restaurant with the date, the number of guests and any food requirement.",
+  "need": [
+   "8 June",
+   "14 guests",
+   "vegetarian"
+  ],
+  "tokens": 5607
+ },
+ {
+  "fact": "My flat has a leaking kitchen tap. My landlord is Mr Petrov, I first reported it on 2 May, and I live at flat 12B.",
+  "q": "Write a firm but polite message to my landlord about the repair, saying what is wrong, when I first reported it and which flat it is.",
+  "need": [
+   "leaking kitchen tap",
+   "2 May",
+   "12B",
+   "Mr Petrov"
+  ],
+  "tokens": 6035
+ },
+ {
+  "fact": "I train for a marathon in October. I run on Tuesdays, Thursdays and Sundays, and I have a weak left knee.",
+  "q": "Now introduce me to a new running coach in two or three sentences: my goal, my running days and my injury.",
+  "need": [
+   "marathon in October",
+   "Tuesdays, Thursdays and Sundays",
+   "weak left knee"
+  ],
+  "tokens": 5122
+ },
+ {
+  "fact": "Our cafe wifi is called BlueCup, guests may use it for two hours, and it is switched off at 9 pm.",
+  "q": "Write a small table sign for guests about the wifi: its name, how long they may use it and when it is switched off.",
+  "need": [
+   "BlueCup",
+   "two hours",
+   "9 pm"
+  ],
+  "tokens": 6273
+ },
+ {
+  "fact": "I teach a class of 23 pupils. We go to the science museum on 11 November, and each child must bring 6 pounds and a packed lunch.",
+  "q": "Write a note to the parents about the trip: where we go, the date, and what each child must bring.",
+  "need": [
+   "science museum",
+   "11 November",
+   "6 pounds",
+   "packed lunch"
+  ],
+  "tokens": 7411
+ },
+ {
+  "fact": "I'm selling my bike. It is a green Trek from 2019, the price is 340 pounds, and the rear brake needs replacing.",
+  "q": "Write an honest advert for my bike with the make, colour, year, price and the fault.",
+  "need": [
+   "Trek",
+   "green",
+   "2019",
+   "340 pounds",
+   "rear brake needs replacing"
+  ],
+  "tokens": 5553
+ },
+ {
+  "fact": "My daughter Aiko starts at Hill School on Monday. She has asthma, her inhaler is in her red bag, and her grandfather collects her at 3.15.",
+  "q": "Write a note to Aiko's new teacher with her health condition, where the inhaler is, and who collects her and when.",
+  "need": [
+   "asthma",
+   "red bag",
+   "grandfather",
+   "3.15"
+  ],
+  "tokens": 5611
+ },
+ {
+  "fact": "We decided to paint the hall sage green and the study white, the painter is Lucia, and she starts on 5 April.",
+  "q": "Remind me of our decorating plan: which colour for which room, who paints, and when it starts.",
+  "need": [
+   "hall sage green",
+   "study white",
+   "Lucia",
+   "5 April"
+  ],
+  "tokens": 6020
+ }
+]

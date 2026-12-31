@@ -1,0 +1,14 @@
+0.5 oracle    cost 0.50 agree 0.925 n 1641
+0.5 gate      cost 0.67 agree 0.764 n 1641
+0.5 trained   cost 0.56 agree 0.279 n 1641
+0.5 lowrank   cost 0.60 agree 0.623 n 1641
+0.7 gate      cost 0.80 agree 0.892 n 1641
+0.7 oracle    cost 0.70 agree 0.972 n 1641
+0.7 trained   cost 0.76 agree 0.681 n 1641
+0.7 lowrank   cost 0.80 agree 0.747 n 1641
+0.5 previous  cost 0.50 agree 0.310 n 1641
+0.5 static    cost 0.50 agree 0.431 n 1641
+0.5 partial   cost 0.60 agree 0.752 n 1641
+0.7 previous  cost 0.70 agree 0.644 n 1641
+0.7 static    cost 0.70 agree 0.610 n 1641
+0.7 partial   cost 0.80 agree 0.834 n 1641

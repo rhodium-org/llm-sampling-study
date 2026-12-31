@@ -1,0 +1,12 @@
+uid: TEST-0010
+type: test
+status: proposed
+title: No method exceeds its budget
+text: test_track.py, test_nobody_exceeds_the_budget, at 5000 keys.
+normative: false
+links:
+- target: REQ-0008
+  type: verifies
+  stamp: sha256:cce60d4e66bb337b180d4972de447413f336c8efb763471ab8c779421026b6e1
+attrs:
+  origin: ai

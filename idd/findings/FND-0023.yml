@@ -1,0 +1,18 @@
+uid: FND-0023
+type: finding
+status: proposed
+title: On a card the replies part from the exact ones as they do on a processor
+text: 'The same 26 chats read and written on an RTX 2060 with the engine''s own kernels.
+  Same next word as the normal attention: 98.8% when only the rounding differs, 96.9%
+  with a quarter read, 93.2% with an eighth; on the processor 97.5%, 95.9% and 93.3%.
+  The gap is widest for questions about a whole document. These replies were compared
+  word by word, not read for their meaning.'
+normative: true
+links:
+- target: REQ-0012
+  type: answers
+  stamp: sha256:46cd0e6a76fda8623b07fa6e5e82775097a048526b39a09aa02c8503fe4f81e3
+attrs:
+  outcome: holds
+  evidence: gpu/results/replies.txt
+  origin: ai

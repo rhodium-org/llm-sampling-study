@@ -1,0 +1,12 @@
+uid: TEST-0007
+type: test
+status: proposed
+title: Every version is scored on every prompt from a shuffled sheet
+text: Run mkjudge.py; judge/scores.json holds 32 complete entries.
+normative: false
+links:
+- target: REQ-0006
+  type: verifies
+  stamp: sha256:b7330be1df8f487efa58ec438c3c22f5b1fd8862dbd2097384ee029a80d30eca
+attrs:
+  origin: ai

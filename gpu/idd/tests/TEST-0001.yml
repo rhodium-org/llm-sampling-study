@@ -1,0 +1,12 @@
+uid: TEST-0001
+type: test
+status: proposed
+title: Without a GPU device the runner stops with an error
+text: gpu/vkrun.cpp in a sandbox without /dev/dri
+normative: false
+links:
+- target: REQ-0001
+  type: verifies
+  stamp: sha256:a0812a6876e8906954ede45ba784b9f61d40fdc072a8be5640b1e94e83cd837b
+attrs:
+  origin: ai

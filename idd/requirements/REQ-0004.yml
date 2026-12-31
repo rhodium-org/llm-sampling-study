@@ -1,0 +1,12 @@
+uid: REQ-0004
+type: requirement
+status: proposed
+title: Tune confidence on one half of the positions and judge it on the other
+text: The confidence threshold is never judged on the positions that set it.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

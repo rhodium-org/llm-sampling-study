@@ -1,0 +1,9 @@
+uid: SRC-0005
+type: source
+status: proposed
+title: MagicPIG (2024)
+text: Samples past tokens by hashing and corrects for the probability of being drawn.
+normative: false
+attrs:
+  where: https://arxiv.org/abs/2410.16179
+  origin: ai

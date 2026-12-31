@@ -1,0 +1,18 @@
+uid: FND-0019
+type: finding
+status: proposed
+title: A confidence set on one half of the positions holds on the other only when
+  enough is read
+text: 'Aimed at 99%: with half the largest terms 75% of the positions are accepted
+  and 98.6% of them are right, with 30% it is 54% and 100%. With little read it promises
+  too much: 91% instead of 95% right with a tenth of the largest terms, 85% instead
+  of 95% with 30% sampled by importance.'
+normative: true
+links:
+- target: REQ-0004
+  type: answers
+  stamp: sha256:b3417b6940292db432eba3f23911b2eeb755894cb79699149881224476fe4118
+attrs:
+  outcome: mixed
+  evidence: out_layers_topk_*.json, out_layers_importance_*.json
+  origin: ai

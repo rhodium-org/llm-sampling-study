@@ -1,0 +1,15 @@
+#version 450
+#extension GL_EXT_shader_16bit_storage : require
+#extension GL_EXT_shader_8bit_storage : require
+#extension GL_EXT_shader_explicit_arithmetic_types : require
+#define B(i, t, n) layout(std430, binding = i) buffer B##i { t n[]; };
+// score.comp for all heads that share a set of keys at once: every key is read once
+B(0, f16vec4, K) B(1, vec4, Q) B(2, float, S)
+layout(push_constant) uniform P { uint n, heads, kvh, d4; };
+layout(local_size_x = 64) in;
+void main() {
+    uint i = gl_GlobalInvocationID.x, g = gl_GlobalInvocationID.y, r = heads/kvh; if (i >= n) { return; }
+    uint o = (g*((n + 15)/16) + i/16)*d4*16 + i%16; float s[8]; for (uint h = 0; h < r; ++h) { s[h] = 0; }
+    for (uint c = 0; c < d4; ++c) { vec4 k = vec4(K[o + c*16]); for (uint h = 0; h < r; ++h) { s[h] += dot(k, Q[(g*r + h)*d4 + c]); } }
+    for (uint h = 0; h < r; ++h) { S[(g*r + h)*n + i] = s[h]*inversesqrt(4.0*d4); }
+}

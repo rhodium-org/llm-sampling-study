@@ -1,0 +1,14 @@
+uid: REQ-0015
+type: requirement
+status: proposed
+title: Time whole tokens in the engine at lengths up to 120000
+text: Whole generated tokens, stock engine beside every variant, quiet machine, two
+  rounds. Lengths beyond what the model was trained for are for speed only and are
+  marked so.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

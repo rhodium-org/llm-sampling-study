@@ -1,0 +1,78 @@
+Agreement with the full model's token when only a share of the terms of the last MLP matrix is summed, all 24 layers at once
+| Terms | Largest | Random, by importance | Random, uniform | Hadamard, then uniform |
+|---|---|---|---|---|
+| 10% | 52% | 1% | 0% | 0% |
+| 20% | 77% | 4% | 0% | 0% |
+| 30% | 84% | 48% | 0% | 0% |
+| 50% | 92% | 84% | 2% | 1% |
+| 70% | 98% | 93% | 31% | 3% |
+| 90% | 100% | 98% | 74% | 13% |
+positions: [960]
+
+Choosing the output token
+| Method | Agreement | Multiply-adds of the output layer |
+|---|---|---|
+| elimination in rounds, first 32 values | 858/960 | 3.8% |
+| elimination in rounds, first 64 values | 957/960 | 7.7% |
+| stochastic search, importance, 16 values per test, r_b = 0.01 | 0%, converged 0% | 16% |
+| stochastic search, importance, 64 values per test, r_b = 0.01 | 12%, converged 17% | 56% |
+| stochastic search, importance, 256 values per test, r_b = 0.01 | 15%, converged 100% | 21% |
+| stochastic search, importance, 64 values per test, r_b = 0.1 | 17%, converged 98% | 18% |
+| stochastic search, hadamard, 16 values per test, r_b = 0.01 | 0%, converged 0% | 16% |
+| stochastic search, hadamard, 64 values per test, r_b = 0.01 | 0%, converged 0% | 65% |
+| stochastic search, hadamard, 256 values per test, r_b = 0.01 | 8%, converged 12% | 239% |
+| stochastic search, hadamard, 64 values per test, r_b = 0.1 | 0%, converged 0% | 65% |
+| stochastic search, uniform, 16 values per test, r_b = 0.01 | 0%, converged 0% | 16% |
+| stochastic search, uniform, 64 values per test, r_b = 0.01 | 0%, converged 0% | 65% |
+| stochastic search, uniform, 256 values per test, r_b = 0.01 | 17%, converged 22% | 224% |
+| stochastic search, uniform, 64 values per test, r_b = 0.1 | 0%, converged 5% | 63% |
+
+Response of the full model's token to a sampled test
+importance
+   {"m": 1, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.6080468893051147, "winner_above_rc": 0.20000000298023224, "winner_is_max_r": 0.05999999865889549}
+   {"m": 1, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.25914061069488525, "winner_above_rc": 0.0, "winner_is_max_r": 0.14000000059604645}
+   {"m": 1, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.08421874791383743, "winner_above_rc": 0.0, "winner_is_max_r": 0.09000000357627869}
+   {"m": 4, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.7064062356948853, "winner_above_rc": 0.6499999761581421, "winner_is_max_r": 0.20999999344348907}
+   {"m": 4, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.35054686665534973, "winner_above_rc": 0.0, "winner_is_max_r": 0.3100000023841858}
+   {"m": 4, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.126953125, "winner_above_rc": 0.0, "winner_is_max_r": 0.11999999731779099}
+   {"m": 16, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.8610156178474426, "winner_above_rc": 1.0, "winner_is_max_r": 0.36000001430511475}
+   {"m": 16, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.5785937309265137, "winner_above_rc": 0.699999988079071, "winner_is_max_r": 0.5799999833106995}
+   {"m": 16, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.2713281214237213, "winner_above_rc": 0.0, "winner_is_max_r": 0.3799999952316284}
+   {"m": 64, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.9764843583106995, "winner_above_rc": 1.0, "winner_is_max_r": 0.4300000071525574}
+   {"m": 64, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.8771093487739563, "winner_above_rc": 1.0, "winner_is_max_r": 0.44999998807907104}
+   {"m": 64, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.6495312452316284, "winner_above_rc": 0.8799999952316284, "winner_is_max_r": 0.7699999809265137}
+   {"m": 256, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.9994531273841858, "winner_above_rc": 1.0, "winner_is_max_r": 0.9300000071525574}
+   {"m": 256, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.995312511920929, "winner_above_rc": 1.0, "winner_is_max_r": 0.7200000286102295}
+   {"m": 256, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.9650781154632568, "winner_above_rc": 1.0, "winner_is_max_r": 0.6499999761581421}
+hadamard
+   {"m": 1, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.5375781059265137, "winner_above_rc": 0.0, "winner_is_max_r": 0.019999999552965164}
+   {"m": 1, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.17000000178813934, "winner_above_rc": 0.0, "winner_is_max_r": 0.05999999865889549}
+   {"m": 1, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.03281249850988388, "winner_above_rc": 0.0, "winner_is_max_r": 0.05999999865889549}
+   {"m": 4, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.6114843487739563, "winner_above_rc": 0.10999999940395355, "winner_is_max_r": 0.05999999865889549}
+   {"m": 4, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.21226562559604645, "winner_above_rc": 0.0, "winner_is_max_r": 0.12999999523162842}
+   {"m": 4, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.04648437350988388, "winner_above_rc": 0.0, "winner_is_max_r": 0.10000000149011612}
+   {"m": 16, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.70703125, "winner_above_rc": 0.7300000190734863, "winner_is_max_r": 0.2199999988079071}
+   {"m": 16, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.3024218678474426, "winner_above_rc": 0.0, "winner_is_max_r": 0.3700000047683716}
+   {"m": 16, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.08046875149011612, "winner_above_rc": 0.0, "winner_is_max_r": 0.2199999988079071}
+   {"m": 64, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.8686718940734863, "winner_above_rc": 1.0, "winner_is_max_r": 0.3799999952316284}
+   {"m": 64, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.5284374952316284, "winner_above_rc": 0.4399999976158142, "winner_is_max_r": 0.6299999952316284}
+   {"m": 64, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.19945313036441803, "winner_above_rc": 0.0, "winner_is_max_r": 0.46000000834465027}
+   {"m": 256, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.9825000166893005, "winner_above_rc": 1.0, "winner_is_max_r": 0.44999998807907104}
+   {"m": 256, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.8486718535423279, "winner_above_rc": 1.0, "winner_is_max_r": 0.6399999856948853}
+   {"m": 256, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.5520312786102295, "winner_above_rc": 0.5600000023841858, "winner_is_max_r": 0.7699999809265137}
+uniform
+   {"m": 1, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.5696094036102295, "winner_above_rc": 0.07000000029802322, "winner_is_max_r": 0.10000000149011612}
+   {"m": 1, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.18726561963558197, "winner_above_rc": 0.0, "winner_is_max_r": 0.15000000596046448}
+   {"m": 1, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.03382812440395355, "winner_above_rc": 0.0, "winner_is_max_r": 0.09000000357627869}
+   {"m": 4, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.6338281035423279, "winner_above_rc": 0.28999999165534973, "winner_is_max_r": 0.1599999964237213}
+   {"m": 4, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.2453906238079071, "winner_above_rc": 0.0, "winner_is_max_r": 0.23000000417232513}
+   {"m": 4, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.06257812678813934, "winner_above_rc": 0.0, "winner_is_max_r": 0.17000000178813934}
+   {"m": 16, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.7260156273841858, "winner_above_rc": 0.7200000286102295, "winner_is_max_r": 0.20000000298023224}
+   {"m": 16, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.3810156285762787, "winner_above_rc": 0.03999999910593033, "winner_is_max_r": 0.4099999964237213}
+   {"m": 16, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.14296874403953552, "winner_above_rc": 0.0, "winner_is_max_r": 0.3100000023841858}
+   {"m": 64, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.8256250023841858, "winner_above_rc": 0.8799999952316284, "winner_is_max_r": 0.23000000417232513}
+   {"m": 64, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.5921875238418579, "winner_above_rc": 0.6100000143051147, "winner_is_max_r": 0.47999998927116394}
+   {"m": 64, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.3295312523841858, "winner_above_rc": 0.07999999821186066, "winner_is_max_r": 0.5099999904632568}
+   {"m": 256, "q": 0.5, "r_c": 0.6666666666666666, "winner_r": 0.9350781440734863, "winner_above_rc": 1.0, "winner_is_max_r": 0.33000001311302185}
+   {"m": 256, "q": 0.1, "r_c": 0.5263157894736842, "winner_r": 0.8346874713897705, "winner_above_rc": 1.0, "winner_is_max_r": 0.3499999940395355}
+   {"m": 256, "q": 0.01, "r_c": 0.5025125628140703, "winner_r": 0.65625, "winner_above_rc": 0.8299999833106995, "winner_is_max_r": 0.7200000286102295}

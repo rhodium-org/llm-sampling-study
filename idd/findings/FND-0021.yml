@@ -1,0 +1,22 @@
+uid: FND-0021
+type: finding
+status: proposed
+title: With a quarter read, long chats answer as well as with other rounding
+text: '26 chats of 2700 to 30000 tokens, two blind readers who agree on 152 of 156
+  meanings. Guided blocks with 25% read: 92.5 of 106 points, the exact attention
+  with another thread count 88; same or no significantly different meaning and quality
+  in all three groups. With 12.5% read it is as good on questions about single facts,
+  but worse on questions about a whole document, quality 0.58 against 1.33, and probably
+  on chats of 24000 to 30000 tokens.'
+normative: true
+links:
+- target: REQ-0012
+  type: answers
+  stamp: sha256:46cd0e6a76fda8623b07fa6e5e82775097a048526b39a09aa02c8503fe4f81e3
+- target: REQ-0006
+  type: answers
+  stamp: sha256:b7330be1df8f487efa58ec438c3c22f5b1fd8862dbd2097384ee029a80d30eca
+attrs:
+  outcome: holds
+  evidence: judgeblocks_tally.txt, judgeblocks/, replies/
+  origin: ai

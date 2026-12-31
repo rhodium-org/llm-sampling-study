@@ -1,0 +1,16 @@
+uid: FND-0014
+type: finding
+status: proposed
+title: Without a safety net a head loses its target
+text: When attention stepped into a block that was not drawn, the head did not find
+  it again in a synthetic test. Reading every block that lately held 5% of a head's
+  attention, and the next one, cures it at no cost on real conversations.
+normative: true
+links:
+- target: REQ-0009
+  type: answers
+  stamp: sha256:1fd92380d2609a941e774bef9f448083906136fb94b72b4b2e2ac4c37ad8a4db
+attrs:
+  outcome: fails
+  evidence: blocks/tune/, tests/test-attn-blocks.cpp of the engine
+  origin: ai

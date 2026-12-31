@@ -1,0 +1,16 @@
+uid: FND-0017
+type: finding
+status: proposed
+title: Stochastic search does not find the next token
+text: In 40 positions at best 17% agreement with the full model, for 18% of the multiply-adds
+  of the output layer; the search settles on a token that merely scores well. Elimination
+  in rounds agrees in 957 of 960 positions for 7.7%.
+normative: true
+links:
+- target: REQ-0002
+  type: answers
+  stamp: sha256:038857565915d251bf49c40e0710cf7c4624766eda9d2ce6227af62940a91e2e
+attrs:
+  outcome: fails
+  evidence: part1.txt
+  origin: ai

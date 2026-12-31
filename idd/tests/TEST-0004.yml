@@ -1,0 +1,12 @@
+uid: TEST-0004
+type: test
+status: proposed
+title: At full budget every arm matches the full model closely
+text: 'Read out_layers files: agreement rises with the share kept.'
+normative: false
+links:
+- target: REQ-0003
+  type: verifies
+  stamp: sha256:5ece4c6cbf1e024035f8d3f13b2b08635f8a89bda67f79dd1deb4f78f70c7707
+attrs:
+  origin: ai

@@ -1,0 +1,16 @@
+uid: FND-0020
+type: finding
+status: proposed
+title: Fewer multiply-adds are not less time
+text: 'The tables of the first part count multiply-adds only: 7.7% of the output
+  layer for elimination. What that saves was timed in the engine, and is less, because
+  memory and the rest of a token do not shrink with it.'
+normative: true
+links:
+- target: REQ-0005
+  type: answers
+  stamp: sha256:911d17a156b5f3c571dc3cce34be77628b72b928c8df989ded27293352766abf
+attrs:
+  outcome: holds
+  evidence: part1.txt
+  origin: ai

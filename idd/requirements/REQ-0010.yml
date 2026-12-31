@@ -1,0 +1,16 @@
+uid: REQ-0010
+type: requirement
+status: proposed
+title: Time exact attention with shared reads against the engine and a head-by-head
+  control
+text: On recorded keys and queries, time one new token through all layers with the
+  engine's own attention, with new code that works head by head, and with the same
+  code reading keys and values once for the heads that share them. Cost here is measured
+  time, on a quiet machine.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

@@ -1,0 +1,12 @@
+uid: TEST-0005
+type: test
+status: proposed
+title: Threshold and judgement use different positions
+text: 'Read layers.py: even positions set the threshold, odd ones judge it.'
+normative: false
+links:
+- target: REQ-0004
+  type: verifies
+  stamp: sha256:b3417b6940292db432eba3f23911b2eeb755894cb79699149881224476fe4118
+attrs:
+  origin: ai

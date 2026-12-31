@@ -1,0 +1,13 @@
+uid: REQ-0013
+type: requirement
+status: proposed
+title: Give a refinement tree the same number of multiply-adds as its rivals
+text: Merged neurons, grouped values and a tree of tokens are compared with taking
+  the largest terms and with elimination at equal cost.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

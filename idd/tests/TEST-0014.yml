@@ -1,0 +1,13 @@
+uid: TEST-0014
+type: test
+status: proposed
+title: Readings of judge16 hold every reply and a hidden copy
+text: tally16.py checks 16 complete items; the hidden copy of the exact reply scores
+  the same.
+normative: false
+links:
+- target: REQ-0012
+  type: verifies
+  stamp: sha256:46cd0e6a76fda8623b07fa6e5e82775097a048526b39a09aa02c8503fe4f81e3
+attrs:
+  origin: ai

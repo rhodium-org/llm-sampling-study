@@ -1,0 +1,10 @@
+uid: SRC-0004
+type: source
+status: proposed
+title: Quest (2024)
+text: Reads the memory in pages chosen by an upper bound from the smallest and largest
+  key values.
+normative: false
+attrs:
+  where: https://arxiv.org/abs/2406.10774
+  origin: ai

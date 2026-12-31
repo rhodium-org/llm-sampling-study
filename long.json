@@ -1,0 +1,85 @@
+[
+ {
+  "fact": "Hi, I'm planning a trip. I'm allergic to peanuts, I'm travelling with my two kids aged 4 and 9, and we land in Lisbon on 14 March.",
+  "q": "Back to my trip. Remind me what you know: which city, what date do we land, and what must a restaurant know about me?",
+  "need": [
+   "Lisbon",
+   "14 March",
+   "peanut allergy"
+  ],
+  "tokens": 6389
+ },
+ {
+  "fact": "For context, my home server is called Falcon. It has 48 GB of RAM, runs Debian 12, and its address ends in .77.",
+  "q": "Write me a short note for a colleague describing my home server, with its name, memory and operating system.",
+  "need": [
+   "Falcon",
+   "48 GB",
+   "Debian 12"
+  ],
+  "tokens": 6833
+ },
+ {
+  "fact": "I run a small bakery. We sell a sourdough loaf for 4.50 pounds and a rye loaf for 5.25 pounds, and we are closed on Mondays.",
+  "q": "Thanks. Now draft a short sign for my bakery window listing the two loaves with prices and the day we are closed.",
+  "need": [
+   "sourdough 4.50",
+   "rye 5.25",
+   "closed Mondays"
+  ],
+  "tokens": 5869
+ },
+ {
+  "fact": "My dog Biscuit is a six year old beagle who takes 50 mg of carprofen every morning. The vet is Dr Okafor.",
+  "q": "I'm leaving Biscuit with a sitter. Write the sitter a short message about the medicine, including dose and time, and who the vet is.",
+  "need": [
+   "carprofen 50 mg",
+   "every morning",
+   "Dr Okafor"
+  ],
+  "tokens": 5614
+ },
+ {
+  "fact": "I'm writing a story. The hero is Mirela, a lighthouse keeper who is afraid of the dark. Her brother Anton drowned in 1962.",
+  "q": "Let's return to my story. Write an opening paragraph that mentions the hero's job, her fear and what happened to her brother.",
+  "need": [
+   "Mirela",
+   "lighthouse keeper",
+   "afraid of the dark",
+   "Anton drowned"
+  ],
+  "tokens": 5251
+ },
+ {
+  "fact": "Our team has decided: we release version 3.2 on Friday, Priya signs off the tests, and the database migration must run before the web servers restart.",
+  "q": "Summarise the release plan we agreed at the start of this chat as three bullet points.",
+  "need": [
+   "version 3.2 on Friday",
+   "Priya signs off tests",
+   "migration before web servers restart"
+  ],
+  "tokens": 5663
+ },
+ {
+  "fact": "I have a budget of 900 pounds for a laptop. I need at least 32 GB of memory, a matte screen, and it must weigh under 1.5 kg.",
+  "q": "List my laptop requirements so I can paste them into an email to a shop.",
+  "need": [
+   "900 pounds",
+   "32 GB",
+   "matte",
+   "under 1.5 kg"
+  ],
+  "tokens": 5604
+ },
+ {
+  "fact": "Our book club meets on the second Thursday of each month at 7 pm in Hannah's flat. The next book is Middlemarch.",
+  "q": "A new member wants to join the book club. Write them a friendly message with when and where we meet and what to read.",
+  "need": [
+   "second Thursday",
+   "7 pm",
+   "Hannah's flat",
+   "Middlemarch"
+  ],
+  "tokens": 5126
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "arm": "hadamard",
+ "n": 960,
+ "rows": [
+  {
+   "f": 0.3,
+   "agree": 0.0020833334419876337,
+   "kl": 11.399530410766602,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  }
+ ]
+}

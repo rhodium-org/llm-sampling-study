@@ -1,0 +1,12 @@
+uid: TEST-0003
+type: test
+status: proposed
+title: Every arm is timed in two rounds
+text: gpu/bench.py
+normative: false
+links:
+- target: REQ-0003
+  type: verifies
+  stamp: sha256:f427b15dcb51d010a786b0597d31ba01606dbda7253cabe7e43566e8a14b1e16
+attrs:
+  origin: ai

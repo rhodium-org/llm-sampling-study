@@ -1,0 +1,12 @@
+uid: TEST-0003
+type: test
+status: proposed
+title: The Hadamard rotation keeps dot products
+text: test_common.py checks a rotated dot product against the plain one.
+normative: false
+links:
+- target: REQ-0003
+  type: verifies
+  stamp: sha256:5ece4c6cbf1e024035f8d3f13b2b08635f8a89bda67f79dd1deb4f78f70c7707
+attrs:
+  origin: ai

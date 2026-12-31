@@ -1,0 +1,14 @@
+uid: REQ-0009
+type: requirement
+status: proposed
+title: Read keys in whole random blocks shared by heads
+text: Blocks of neighbouring tokens are drawn at random, by where attention was before
+  plus a floor, and weighted by 1/probability; compared with exact attention that
+  reads every key once for the sharing heads.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

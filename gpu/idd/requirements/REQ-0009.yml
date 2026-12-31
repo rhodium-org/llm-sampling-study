@@ -1,0 +1,14 @@
+uid: REQ-0009
+type: requirement
+status: proposed
+title: Time the engine's own kernels on scattered blocks
+text: The attention of llama.cpp for 28 layers, normal and with a half to an eighth
+  of the past read in blocks of 32 that lie anywhere, with and without the report
+  of where the attention went. Made-up data, two rounds.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

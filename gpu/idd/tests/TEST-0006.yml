@@ -1,0 +1,12 @@
+uid: TEST-0006
+type: test
+status: proposed
+title: exact_g has an error below 0.0001 against double precision
+text: gpu/bench.py attn
+normative: false
+links:
+- target: REQ-0006
+  type: verifies
+  stamp: sha256:6c470dca635c97ec8c9779da474b426dbb2b2ecb19d3505785827bede661768b
+attrs:
+  origin: ai

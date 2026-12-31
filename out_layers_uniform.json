@@ -1,0 +1,78 @@
+{
+ "arm": "uniform",
+ "n": 960,
+ "rows": [
+  {
+   "f": 0.02,
+   "agree": 0.0,
+   "kl": 13.973159790039062,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.05,
+   "agree": 0.0,
+   "kl": 13.283636093139648,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.1,
+   "agree": 0.0,
+   "kl": 12.504475593566895,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.2,
+   "agree": 0.0020833334419876337,
+   "kl": 11.277022361755371,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.3,
+   "agree": 0.0052083334885537624,
+   "kl": 10.630926132202148,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.5,
+   "agree": 0.03854166716337204,
+   "kl": 7.287322044372559,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.7,
+   "agree": 0.2958333194255829,
+   "kl": 2.270372152328491,
+   "accept@0.95": 0.0,
+   "agree_accepted@0.95": null,
+   "accept@0.99": 0.0,
+   "agree_accepted@0.99": null
+  },
+  {
+   "f": 0.9,
+   "agree": 0.6729166507720947,
+   "kl": 0.3409532308578491,
+   "accept@0.95": 0.20416666567325592,
+   "agree_accepted@0.95": 0.9591836929321289,
+   "accept@0.99": 0.06041666492819786,
+   "agree_accepted@0.99": 1.0
+  }
+ ]
+}

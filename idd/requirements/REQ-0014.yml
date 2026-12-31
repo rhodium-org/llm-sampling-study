@@ -1,0 +1,13 @@
+uid: REQ-0014
+type: requirement
+status: proposed
+title: Try the layers as witnesses and a search for text to copy
+text: Agreement and layers used when the last layers vote alike, and tokens per model
+  pass of a stochastic copy search beside exact lookup.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

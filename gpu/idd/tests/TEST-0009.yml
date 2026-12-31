@@ -1,0 +1,12 @@
+uid: TEST-0009
+type: test
+status: proposed
+title: The benchmark names the card and repeats itself
+text: 'gpu/rows_bench.cpp, run by node.sh with BENCH=1: two rounds within a few percent'
+normative: false
+links:
+- target: REQ-0009
+  type: verifies
+  stamp: sha256:ce46c8c762e6241a3ba1ee214c8f7d276aae04b68329b5eb1defe3efda1f3f49
+attrs:
+  origin: ai

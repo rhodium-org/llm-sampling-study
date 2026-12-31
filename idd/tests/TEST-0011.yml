@@ -1,0 +1,12 @@
+uid: TEST-0011
+type: test
+status: proposed
+title: Draws are unbiased, a walking target is followed, a jumping one is not
+text: blocks/blocks.py --test
+normative: false
+links:
+- target: REQ-0009
+  type: verifies
+  stamp: sha256:1fd92380d2609a941e774bef9f448083906136fb94b72b4b2e2ac4c37ad8a4db
+attrs:
+  origin: ai

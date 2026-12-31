@@ -1,0 +1,15 @@
+uid: FND-0012
+type: finding
+status: proposed
+title: Blocks of about 32 tokens are the best trade on this processor
+text: Reading gets faster up to 64 tokens (16 KiB) and hardly beyond; the error grows
+  slowly with the size.
+normative: true
+links:
+- target: REQ-0009
+  type: answers
+  stamp: sha256:1fd92380d2609a941e774bef9f448083906136fb94b72b4b2e2ac4c37ad8a4db
+attrs:
+  outcome: holds
+  evidence: blocks/sizes/, blocks/sweep.cpp
+  origin: ai

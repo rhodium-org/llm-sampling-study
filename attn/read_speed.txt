@@ -1,0 +1,6 @@
+m15-ffn-q4_k.gguf      0 tokens before:   89.8 tokens/s,  11.1 ms per token
+m15-ffn-q4_k.gguf   6832 tokens before:   46.3 tokens/s,  21.6 ms per token
+m15-ffn-q4_k.gguf  29982 tokens before:   16.9 tokens/s,  59.2 ms per token
+m15-ffn-q4_k.gguf      0 tokens before:   72.7 tokens/s,  13.7 ms per token
+m15-ffn-q4_k.gguf   6832 tokens before:   36.3 tokens/s,  27.5 ms per token
+m15-ffn-q4_k.gguf  29982 tokens before:   13.4 tokens/s,  74.8 ms per token

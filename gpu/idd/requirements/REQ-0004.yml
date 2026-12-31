@@ -1,0 +1,13 @@
+uid: REQ-0004
+type: requirement
+status: proposed
+title: Decide on the GPU
+text: The columns and past tokens are selected in a shader, without reading back
+  to the CPU.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:e1d3941138fbd80c461de010f7e2fb721612dee22978cabe5c83992e0ca7bcc6
+attrs:
+  origin: ai

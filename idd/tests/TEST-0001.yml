@@ -1,0 +1,12 @@
+uid: TEST-0001
+type: test
+status: proposed
+title: The iteration model grows above r_c and starves below it
+text: test_common.py iterates equation 5.20 just above and just below r_c.
+normative: false
+links:
+- target: REQ-0001
+  type: verifies
+  stamp: sha256:3a0a1a75b3827b0838e292aa87046833a9449b3dfa63ca51db103c58d806b973
+attrs:
+  origin: ai
