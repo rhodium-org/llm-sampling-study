@@ -102,11 +102,7 @@ verified    = ["implemented", "suspect", "deleted"]
 suspect     = ["proposed", "ratified", "implemented", "verified", "rejected", "deleted"]
 rejected    = ["proposed", "deleted"]
 
-# Coverage: every live requirement should be verified by a test.
-[[rules.coverage]]
-filter = "item.type = 'requirement' AND item.status <> 'deleted'"
-needs = "incoming:verifies"
-severity = "warning"
+# No coverage rule: what is asked for here is met in the graphs of single engines, which link to it.
 
 # a way of computing less, described without any engine
 [types.method]
