@@ -1,0 +1,188 @@
+# whole tokens and batches | 19:46:48 | Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz, 4 threads | 75050
+[attn] Long chats are read in another way in 0 layers on the card and 28 on the processor, kernels ready in 0.00 s
+at original 1 50 1 81.68
+batch original 1 50 1 963.6 16
+at normal 1 50 1 80.98
+batch normal 1 50 1 950.4 16
+at b0.25 1 50 1 80.76
+batch b0.25 1 50 1 969.0 16
+at b0.125 1 50 1 80.12
+batch b0.125 1 50 1 963.0 16
+at shared+far1024 1 50 1 79.97
+batch shared+far1024 1 50 1 941.7 16
+at original 1 50 2 81.83
+batch original 1 50 2 988.4 16
+at normal 1 50 2 81.94
+batch normal 1 50 2 987.6 16
+at b0.25 1 50 2 81.73
+batch b0.25 1 50 2 966.6 16
+at b0.125 1 50 2 82.69
+batch b0.125 1 50 2 967.7 16
+at shared+far1024 1 50 2 82.04
+batch shared+far1024 1 50 2 935.1 16
+at original 1 50 3 80.93
+batch original 1 50 3 1008.9 16
+at normal 1 50 3 96.99
+batch normal 1 50 3 982.2 16
+at b0.25 1 50 3 80.37
+batch b0.25 1 50 3 1021.0 16
+at b0.125 1 50 3 82.24
+batch b0.125 1 50 3 1212.9 16
+at shared+far1024 1 50 3 83.46
+batch shared+far1024 1 50 3 1065.5 16
+at original 1 1000 1 95.54
+batch original 1 1000 1 1016.6 16
+at normal 1 1000 1 90.88
+batch normal 1 1000 1 1170.3 16
+at b0.25 1 1000 1 97.93
+batch b0.25 1 1000 1 1027.9 16
+at b0.125 1 1000 1 89.73
+batch b0.125 1 1000 1 1145.0 16
+at shared+far1024 1 1000 1 84.39
+batch shared+far1024 1 1000 1 982.9 16
+at original 1 1000 2 104.43
+batch original 1 1000 2 1066.8 16
+at normal 1 1000 2 85.29
+batch normal 1 1000 2 983.1 16
+at b0.25 1 1000 2 83.38
+batch b0.25 1 1000 2 1051.9 16
+at b0.125 1 1000 2 127.75
+batch b0.125 1 1000 2 991.9 16
+at shared+far1024 1 1000 2 85.94
+batch shared+far1024 1 1000 2 1023.2 16
+at original 1 1000 3 90.25
+batch original 1 1000 3 1058.8 16
+at normal 1 1000 3 121.31
+batch normal 1 1000 3 1479.6 16
+at b0.25 1 1000 3 86.12
+batch b0.25 1 1000 3 1410.3 16
+at b0.125 1 1000 3 83.25
+batch b0.125 1 1000 3 987.0 16
+at shared+far1024 1 1000 3 86.88
+batch shared+far1024 1 1000 3 1275.6 16
+at original 1 6000 1 120.81
+batch original 1 6000 1 1515.2 16
+at normal 1 6000 1 109.48
+batch normal 1 6000 1 1179.2 16
+at b0.25 1 6000 1 128.44
+batch b0.25 1 6000 1 1851.0 16
+at b0.125 1 6000 1 87.36
+batch b0.125 1 6000 1 1293.9 16
+at shared+far1024 1 6000 1 100.57
+batch shared+far1024 1 6000 1 1034.9 16
+at original 1 6000 2 120.17
+batch original 1 6000 2 1521.1 16
+at normal 1 6000 2 101.88
+batch normal 1 6000 2 1168.2 16
+at b0.25 1 6000 2 84.14
+batch b0.25 1 6000 2 1178.7 16
+at b0.125 1 6000 2 81.02
+batch b0.125 1 6000 2 1177.3 16
+at shared+far1024 1 6000 2 104.48
+batch shared+far1024 1 6000 2 1014.1 16
+at original 1 6000 3 119.86
+batch original 1 6000 3 1573.6 16
+at normal 1 6000 3 102.12
+batch normal 1 6000 3 1160.9 16
+at b0.25 1 6000 3 84.77
+batch b0.25 1 6000 3 1170.9 16
+at b0.125 1 6000 3 82.90
+batch b0.125 1 6000 3 1203.9 16
+at shared+far1024 1 6000 3 102.27
+batch shared+far1024 1 6000 3 1022.8 16
+at original 1 12000 1 171.68
+batch original 1 12000 1 2404.5 16
+at normal 1 12000 1 132.09
+batch normal 1 12000 1 1411.1 16
+at b0.25 1 12000 1 89.82
+batch b0.25 1 12000 1 1428.9 16
+at b0.125 1 12000 1 84.04
+batch b0.125 1 12000 1 1414.1 16
+at shared+far1024 1 12000 1 124.70
+batch shared+far1024 1 12000 1 1021.8 16
+at original 1 12000 2 169.25
+batch original 1 12000 2 2376.4 16
+at normal 1 12000 2 124.33
+batch normal 1 12000 2 1405.9 16
+at b0.25 1 12000 2 89.23
+batch b0.25 1 12000 2 1431.4 16
+at b0.125 1 12000 2 84.07
+batch b0.125 1 12000 2 1425.2 16
+at shared+far1024 1 12000 2 124.83
+batch shared+far1024 1 12000 2 1017.7 16
+at original 1 12000 3 168.02
+batch original 1 12000 3 2564.5 16
+at normal 1 12000 3 124.66
+batch normal 1 12000 3 1425.4 16
+at b0.25 1 12000 3 90.63
+batch b0.25 1 12000 3 1450.7 16
+at b0.125 1 12000 3 83.68
+batch b0.125 1 12000 3 1431.3 16
+at shared+far1024 1 12000 3 133.23
+batch shared+far1024 1 12000 3 1032.2 16
+at original 1 20000 1 233.02
+batch original 1 20000 1 3980.9 16
+at normal 1 20000 1 185.38
+batch normal 1 20000 1 1765.8 16
+at b0.25 1 20000 1 96.40
+batch b0.25 1 20000 1 1794.5 16
+at b0.125 1 20000 1 86.61
+batch b0.125 1 20000 1 1753.2 16
+at shared+far1024 1 20000 1 158.26
+batch shared+far1024 1 20000 1 1013.2 16
+at original 1 20000 2 232.90
+batch original 1 20000 2 3402.8 16
+at normal 1 20000 2 188.16
+batch normal 1 20000 2 1749.2 16
+at b0.25 1 20000 2 96.98
+batch b0.25 1 20000 2 1765.9 16
+at b0.125 1 20000 2 92.12
+batch b0.125 1 20000 2 1964.3 16
+at shared+far1024 1 20000 2 163.41
+batch shared+far1024 1 20000 2 1117.3 16
+at original 1 20000 3 243.44
+batch original 1 20000 3 4512.0 16
+at normal 1 20000 3 157.80
+batch normal 1 20000 3 1783.1 16
+at b0.25 1 20000 3 98.22
+batch b0.25 1 20000 3 1792.8 16
+at b0.125 1 20000 3 88.83
+batch b0.125 1 20000 3 1767.4 16
+at shared+far1024 1 20000 3 156.85
+batch shared+far1024 1 20000 3 1016.7 16
+read 1 29982 2623.92 shared+far1024 | 10 12 12 12 12
+work read 1 Attention   : shared reads in 17 of 624 passes | far tokens: 607 of 624 batches read 9.4% of the past
+batch original 1 29982 1 5829.4 16
+original 1 29983 309.34 16 16 
+batch normal 1 29982 1 2192.3 16
+normal 1 29983 198.24 16 16 
+work b0.25 1 Attention   : blocks: 29.7% of the past read for 16 tokens, 1 of them in full, choosing took 0.09 ms per token
+batch b0.25 1 29982 1 2191.7 16
+b0.25 1 29983 108.21 16 16 
+work b0.125 1 Attention   : blocks: 18.0% of the past read for 16 tokens, 1 of them in full, choosing took 0.08 ms per token
+batch b0.125 1 29982 1 2133.7 16
+b0.125 1 29983 98.05 16 16 
+work shared+far1024 1 Attention   : shared reads in 16 of 16 passes | far tokens: 0 of 0 batches read 0.0% of the past
+batch shared+far1024 1 29982 1 1007.0 16
+shared+far1024 1 29983 196.10 16 16 
+batch original 1 29982 2 5876.2 16
+original 1 29983 317.39 15 16 
+batch normal 1 29982 2 2159.9 16
+normal 1 29983 197.34 16 16 
+batch b0.25 1 29982 2 2271.8 16
+b0.25 1 29983 109.32 16 16 
+batch b0.125 1 29982 2 2131.2 16
+b0.125 1 29983 93.33 16 16 
+batch shared+far1024 1 29982 2 1044.6 16
+shared+far1024 1 29983 217.74 16 16 
+batch original 1 29982 3 6012.8 16
+original 1 29983 309.03 15 16 
+batch normal 1 29982 3 2201.1 16
+normal 1 29983 195.34 16 16 
+batch b0.25 1 29982 3 2136.0 16
+b0.25 1 29983 108.52 16 16 
+batch b0.125 1 29982 3 2191.4 16
+b0.125 1 29983 96.00 16 16 
+batch shared+far1024 1 29982 3 1013.2 16
+shared+far1024 1 29983 210.27 16 16 
+# end | 20:56:06 | 91000
