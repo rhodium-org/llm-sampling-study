@@ -1,0 +1,45 @@
+== 19:02:24 48292e1 idd : links confirmed after rewording (ferrous-fork REQ-0012)
+    Finished `release` profile [optimized] target(s) in 20.04s
+test attn::blocks::tests::blocks_are_chosen_as_in_the_llama_cpp_fork ... ok
+test attn::blocks::tests::four_at_once_add_up_like_one_at_a_time ... ok
+test attn::blocks::tests::what_is_certain_is_always_read ... ok
+test attn::blocks::tests::a_drawn_block_counts_one_over_its_probability ... ok
+test attn::card::tests::the_driver_gets_the_kernels_of_one_shape ... ok
+test attn::cpu::tests::shared_reads_on_the_processor_give_the_bits_of_the_original ... ok
+test attn::read::tests::a_long_text_is_read_with_the_same_amount_as_a_short_one ... ok
+test attn::read::tests::far_blocks_are_chosen_as_in_the_llama_cpp_fork ... ok
+test attn::cpu::tests::chosen_blocks_on_the_processor_match_double_precision ... ok
+test attn::tests::a_prompt_can_be_read_with_one_list_per_layer ... ok
+test attn::tests::chosen_blocks_match_double_precision_and_are_reported ... ok
+test attn::tests::model::a_model_split_between_card_and_processor ... ok
+test attn::tests::model::a_model_with_experts ... ok
+test attn::tests::model::a_whole_model_on_the_card ... ok
+test attn::tests::model::a_whole_model_on_the_processor ... ok
+test attn::tests::model::options_say_what_is_wrong_with_them ... ok
+test attn::tests::model::layers_with_a_sliding_window_keep_the_normal_attention ... ok
+test attn::tests::model::several_guesses_at_once_read_everything ... ok
+test direct_io_unix::tests::concurrent_waves_are_byte_exact ... ok
+test direct_io_unix::tests::truncated_file_is_an_error_and_reader_recovers ... ok
+test tests::test_all_quant_cpu_and_cuda_vs_fp32_ref ... ok
+test tests::test_corrupted_truncated_unsupported_and_mmproj_gguf_rejection ... ok
+test tests::test_cpu_gpu_q8_1_quantizer_rounding_parity ... ok
+test tests::test_cpu_vs_gpu_rope_and_f16c_gqa_parity ... ok
+test tests::test_cuda_batched_moe_q2k_q3k_vs_fp32_ref ... ok
+test tests::test_cuda_rmsnorm_rope_gqa_attention_and_sinks ... ok
+test tests::test_cuda_swiglu_oai_shortconv_and_moe_routing ... ok
+test attn::tests::shared_reads_match_double_precision_as_well_as_the_original_does ... ok
+test tests::test_deepseek2_mla_absorbed_vs_unabsorbed_and_routing ... ok
+test tests::test_new_quants_independent_bit_vectors ... ok
+test tests::test_gemma2_gemma3_and_phi4_cuda_primitives ... ok
+test tests::test_qk_norm_rope_kv_update_zero_q_heads_mtp_catchup ... ok
+test tests::test_qwen35_silu_gdn_norm_and_pack_ba ... ok
+test tests::test_qwen4_hc_gdn_ple_shexp_mtp_vs_fp32_ref ... ok
+test tests::test_sampler_unique_repeat_penalty_and_determinism ... ok
+test tests::test_spm_tokenizer_and_malformed_byte_tokens ... ok
+test tests::test_qwen4_fullattn_hd256_q8_0_q5k_and_shexp_vs_fp32_ref ... ok
+test tests::test_tiered_lru_direct_nvme_and_ngram_spec ... ok
+test tests::test_tokenizer_pretokenize_and_chat_templates ... ok
+test tests::test_strict_exact_q8_1_cpu_vs_gpu_parity ... ok
+test tests::test_wave7a_fused_attn_indirect_moe_and_2row_vnni ... ok
+test result: ok. 41 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 38.80s
+== tested 19:03:47

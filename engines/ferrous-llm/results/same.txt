@@ -1,0 +1,2 @@
+long: 4 replies, 290 tokens, all the same
+longd: 6 replies, 552 tokens, all the same

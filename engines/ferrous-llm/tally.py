@@ -17,11 +17,11 @@ def table(title, rows, versions):                           # rows: per item {ve
 for sheet, twice, groups in (("facts", "b0.25", {"long": "16 chats of 5000 to 7400 tokens", "longb": "16 chats of 5000 to 7400 tokens", "longc": "4 chats of 24000 to 30000 tokens"}), ("docs", "b0.25", {"longd": "6 questions about a whole document"}),
                              ("reading", "shared+far1024", {"longe": "8 chats, facts hidden in the text", "longf": "4 questions about everything that was read", "longc": "4 chats, facts at the start"})):
     if not all(os.path.exists(f"{J}/{sheet}_reader{j}.json") for j in (1, 2)): continue
-    K = json.load(open(f"{J}/{sheet}_key.json")); R = [json.load(open(f"{J}/{sheet}_reader{j}.json")) for j in (1, 2)]; rows, same, twin, count = {}, 0, 0, 0
-    for r in R: assert [x["item"] for x in r] == list(range(1, len(K) + 1)), sheet
+    KS, R = [[json.load(open(f"{J}/{sheet}_{x}.json")) for x in y] for y in (("1_key", "2_key"), ("reader1", "reader2"))]; K = KS[0]; rows, same, twin, count = {}, 0, 0, 0
+    for r, k in zip(R, KS): assert [x["item"] for x in r] == list(range(1, len(k) + 1)) and [x[:2] for x in k] == [x[:2] for x in K], sheet
     for i, (s, c, order) in enumerate(K):
         row = dict(n=R[0][i]["n_facts"], ref=[r[i]["ref"] for r in R]); rows.setdefault(groups[s], []).append(row)
-        for letter, v in zip("ABCDEFG", order): row[v] = [r[i][letter] for r in R]; same += R[0][i][letter]["meaning"] == R[1][i][letter]["meaning"]; count += 1
+        for v in order: x = row[v] = [r[i]["ABCDEFG"[k[i][2].index(v)]] for r, k in zip(R, KS)]; same += x[0]["meaning"] == x[1]["meaning"]; count += 1
         twin += sum(a == b for a, b in zip(row[twice], row["again"]))
     versions = ["normal", "shared"] + [v for v in NAME if v in K[0][2] and v not in ("normal", "shared")]
     print(f"\n## {sheet}\n\nThe readers agree on the meaning of {same} of {count} replies. A reply shown twice was scored alike {twin} of {2 * len(K)} times.")
