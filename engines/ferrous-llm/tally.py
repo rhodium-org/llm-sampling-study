@@ -1,0 +1,29 @@
+"""Scores of the blind reading. usage: tally.py > judge/tally.txt. Intervals: 95%, over the chats, for the difference to replies that differ from those of the
+original engine in rounding only (shared)."""
+import json, os, random
+J = os.path.join(os.path.dirname(os.path.abspath(__file__)), "judge"); random.seed(0)
+NAME = {"normal": "original, hidden copy", "shared": "everything, other rounding", "b0.25": "guided blocks, 25%", "b0.125": "guided blocks, 12.5%", "shared+far0": "start and newest only", "shared+far1024": "and 1024 far tokens"}
+def table(title, rows, versions):                           # rows: per item {version: [score of reader 1, of reader 2]}
+    n = len(rows[0]["shared"]); print(f"\n{title}\n\n| Version | Meaning same / differs / broken | Points of {sum(r['n'] for r in rows)} | Quality (0-2) |\n|---|---|---|---|")
+    ref = [s for r in rows for s in r["ref"]]; print(f"| the reference itself | | {sum(s['facts'] for s in ref) / n:g} | {sum(s['quality'] for s in ref) / len(ref):.2f} |")
+    for v in versions:
+        x = [s for r in rows for s in r[v]]; m = [s["meaning"] for s in x]
+        print(f"| {NAME[v]} | " + " / ".join(f"{m.count(i) / n:g}" for i in (2, 1, 0)) + f" | {sum(s['facts'] for s in x) / n:g} | {sum(s['quality'] for s in x) / len(x):.2f} |")
+    print()
+    for v in versions[2:]:
+        for f in ("meaning", "facts", "quality"):
+            d = [sum(a[f] - b[f] for a, b in zip(r[v], r["shared"])) / n for r in rows]; z = sorted(sum(random.choices(d, k=len(d))) / len(d) for _ in range(4000))
+            print(f"- {NAME[v]} against other rounding, {f} per chat: {sum(d) / len(d):+.2f}, {z[100]:+.2f} to {z[3900]:+.2f}")
+for sheet, twice, groups in (("facts", "b0.25", {"long": "16 chats of 5000 to 7400 tokens", "longb": "16 chats of 5000 to 7400 tokens", "longc": "4 chats of 24000 to 30000 tokens"}), ("docs", "b0.25", {"longd": "6 questions about a whole document"}),
+                             ("reading", "shared+far1024", {"longe": "8 chats, facts hidden in the text", "longf": "4 questions about everything that was read", "longc": "4 chats, facts at the start"})):
+    if not all(os.path.exists(f"{J}/{sheet}_reader{j}.json") for j in (1, 2)): continue
+    K = json.load(open(f"{J}/{sheet}_key.json")); R = [json.load(open(f"{J}/{sheet}_reader{j}.json")) for j in (1, 2)]; rows, same, twin, count = {}, 0, 0, 0
+    for r in R: assert [x["item"] for x in r] == list(range(1, len(K) + 1)), sheet
+    for i, (s, c, order) in enumerate(K):
+        row = dict(n=R[0][i]["n_facts"], ref=[r[i]["ref"] for r in R]); rows.setdefault(groups[s], []).append(row)
+        for letter, v in zip("ABCDEFG", order): row[v] = [r[i][letter] for r in R]; same += R[0][i][letter]["meaning"] == R[1][i][letter]["meaning"]; count += 1
+        twin += sum(a == b for a, b in zip(row[twice], row["again"]))
+    versions = ["normal", "shared"] + [v for v in NAME if v in K[0][2] and v not in ("normal", "shared")]
+    print(f"\n## {sheet}\n\nThe readers agree on the meaning of {same} of {count} replies. A reply shown twice was scored alike {twin} of {2 * len(K)} times.")
+    for title, r in rows.items(): table(title, r, versions)
+    if len(rows) > 1: table("All together", [x for r in rows.values() for x in r], versions)
