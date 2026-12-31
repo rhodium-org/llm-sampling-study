@@ -1,0 +1,26 @@
+uid: REQ-0022
+type: requirement
+status: proposed
+title: Judge replies at 60000 and 120000 tokens with a model made for them
+text: Qwen2.5-7B-Instruct-1M (Q4_K_M, keys and values Q8_0) reads four different
+  public texts of 120000 tokens and four of 60000, none of them repeated, with all
+  attention on one card. Every text is read as normal, with other rounding, and with
+  1024 and with 4096 far tokens, then answered with the normal attention and with
+  25% guided blocks. The questions ask for notes hidden at different depths, for
+  what was said at the start, for something the text itself says, and about the whole
+  text. The log of every run shows that the method was at work. The normal reading
+  has to answer well first. Two blind readers judge the replies beside those that
+  differ in rounding only.
+rationale: 'Asked for by the owner: longer tests if a model permits. The model used
+  so far was trained for 32768 tokens. This one has the same design and was trained
+  for a million; the newest small models mix in other kinds of attention, which the
+  methods do not touch. 6 GB on the card hold the keys, values and attention of 120000
+  tokens if the feed-forward weights stay with the processor. A fixed number of far
+  tokens is a smaller share of a longer text, so what held at 30000 may fail here.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: hybrid
