@@ -1,0 +1,48 @@
+the two models give the same meaning score to 94 of 112 replies, the same number of points to 112, the same quality to 89; a reply shown twice scored alike by reader 1 in 16, by reader 2 in 16 of 16 items
+
+all 16 chats
+| Far tokens | Meaning same / differs / broken | Points | Quality (0-2) | reader 1 | reader 2 |
+|---|---|---|---|---|---|
+| everything, hidden copy | 16 / 0 / 0 | 46 of 64 | 0.97 | 46, 1.00 | 46, 0.94 |
+| everything, other rounding | 12.5 / 3.5 / 0 | 49 of 64 | 1.09 | 49, 1.19 | 49, 1.00 |
+| 1024 far tokens at random | 8.5 / 7 / 0.5 | 49 of 64 | 0.94 | 49, 1.00 | 49, 0.88 |
+| the same, weights up to 16 | 6 / 9.5 / 0.5 | 45 of 64 | 0.78 | 45, 0.94 | 45, 0.62 |
+| half of them by rare words | 5.5 / 9 / 1.5 | 45 of 64 | 0.94 | 45, 1.06 | 45, 0.81 |
+| 4096, half of them by rare words | 11 / 5 / 0 | 50 of 64 | 1.12 | 50, 1.19 | 50, 1.06 |
+
+8 chats, hidden facts
+| Far tokens | Meaning same / differs / broken | Points | Quality (0-2) | reader 1 | reader 2 |
+|---|---|---|---|---|---|
+| everything, hidden copy | 8 / 0 / 0 | 23 of 33 | 1.00 | 23, 1.00 | 23, 1.00 |
+| everything, other rounding | 7 / 1 / 0 | 24 of 33 | 1.12 | 24, 1.12 | 24, 1.12 |
+| 1024 far tokens at random | 4 / 3.5 / 0.5 | 25 of 33 | 1.00 | 25, 1.00 | 25, 1.00 |
+| the same, weights up to 16 | 2 / 5.5 / 0.5 | 22 of 33 | 0.62 | 22, 0.75 | 22, 0.50 |
+| half of them by rare words | 2 / 4.5 / 1.5 | 21 of 33 | 0.81 | 21, 0.88 | 21, 0.75 |
+| 4096, half of them by rare words | 7 / 1 / 0 | 24 of 33 | 1.00 | 24, 1.00 | 24, 1.00 |
+
+4 questions about everything that was read
+| Far tokens | Meaning same / differs / broken | Points | Quality (0-2) | reader 1 | reader 2 |
+|---|---|---|---|---|---|
+| everything, hidden copy | 4 / 0 / 0 | 8 of 13 | 0.88 | 8, 0.75 | 8, 1.00 |
+| everything, other rounding | 3.5 / 0.5 / 0 | 8 of 13 | 1.00 | 8, 1.00 | 8, 1.00 |
+| 1024 far tokens at random | 2.5 / 1.5 / 0 | 7 of 13 | 0.75 | 7, 0.75 | 7, 0.75 |
+| the same, weights up to 16 | 2.5 / 1.5 / 0 | 7 of 13 | 0.75 | 7, 0.75 | 7, 0.75 |
+| half of them by rare words | 2 / 2 / 0 | 9 of 13 | 1.12 | 9, 1.25 | 9, 1.00 |
+| 4096, half of them by rare words | 2.5 / 1.5 / 0 | 10 of 13 | 1.50 | 10, 1.50 | 10, 1.50 |
+
+4 chats, facts at the start
+| Far tokens | Meaning same / differs / broken | Points | Quality (0-2) | reader 1 | reader 2 |
+|---|---|---|---|---|---|
+| everything, hidden copy | 4 / 0 / 0 | 15 of 18 | 1.00 | 15, 1.25 | 15, 0.75 |
+| everything, other rounding | 2 / 2 / 0 | 17 of 18 | 1.12 | 17, 1.50 | 17, 0.75 |
+| 1024 far tokens at random | 2 / 2 / 0 | 17 of 18 | 1.00 | 17, 1.25 | 17, 0.75 |
+| the same, weights up to 16 | 1.5 / 2.5 / 0 | 16 of 18 | 1.12 | 16, 1.50 | 16, 0.75 |
+| half of them by rare words | 1.5 / 2.5 / 0 | 15 of 18 | 1.00 | 15, 1.25 | 15, 0.75 |
+| 4096, half of them by rare words | 1.5 / 2.5 / 0 | 16 of 18 | 1.00 | 16, 1.25 | 16, 0.75 |
+
+1024 far tokens at random against everything, other rounding: meaning -0.28 (-0.53 to -0.06), facts +0.00 (-0.44 to +0.50), quality -0.16 (-0.53 to +0.22)
+the same, weights up to 16 against everything, other rounding: meaning -0.44 (-0.69 to -0.19), facts -0.25 (-0.62 to +0.12), quality -0.31 (-0.62 to -0.03)
+half of them by rare words against everything, other rounding: meaning -0.53 (-0.88 to -0.25), facts -0.25 (-0.62 to +0.12), quality -0.16 (-0.34 to +0.03)
+4096, half of them by rare words against everything, other rounding: meaning -0.09 (-0.31 to +0.12), facts +0.06 (-0.25 to +0.44), quality +0.03 (-0.22 to +0.34)
+the same, weights up to 16 against 1024 far tokens at random: meaning -0.16 (-0.34 to +0.00), facts -0.25 (-0.56 to +0.06), quality -0.16 (-0.47 to +0.09)
+half of them by rare words against 1024 far tokens at random: meaning -0.25 (-0.56 to +0.09), facts -0.25 (-0.69 to +0.19), quality +0.00 (-0.38 to +0.34)
