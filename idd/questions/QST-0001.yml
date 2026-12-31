@@ -1,0 +1,13 @@
+uid: QST-0001
+type: question
+status: proposed
+title: Could a stream of tokens be read into a knowledge graph, and the model work
+  from that?
+text: 'The owner''s idea, set aside on purpose while reading in blocks is built:
+  tokens feed a graph as they come, and the model gets the graph instead of an ever
+  longer text, which would make inference more of a pipeline. To find out: what a
+  graph loses that a later question needs, who builds it and at what cost, and in
+  what form a model that was trained on text can use it.'
+normative: false
+attrs:
+  origin: hybrid

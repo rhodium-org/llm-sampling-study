@@ -1,0 +1,43 @@
+[
+ {
+  "fact": "(the question is about all of: docker, speculative, multi-gpu)",
+  "q": "You have read three documents. For each of them, in the order in which they came, say in one or two sentences what it is about.",
+  "need": [
+   "images of llama.cpp for Docker",
+   "speculative decoding",
+   "several GPUs"
+  ],
+  "tokens": 14331
+ },
+ {
+  "fact": "(the question is about all of: moe-cache, function-calling, build)",
+  "q": "You have read three documents. For each of them, in the order in which they came, say in one or two sentences what it is about.",
+  "need": [
+   "cache for the experts of MoE models",
+   "function calling",
+   "building llama.cpp"
+  ],
+  "tokens": 23326
+ },
+ {
+  "fact": "(the question is about all of: function-calling, docker, speculative, moe-cache)",
+  "q": "Name the subject of each of the four documents you have read, in order, and one detail from each.",
+  "need": [
+   "function calling and a detail",
+   "Docker and a detail",
+   "speculative decoding and a detail",
+   "MoE cache and a detail"
+  ],
+  "tokens": 22182
+ },
+ {
+  "fact": "(the question is about all of: build, multi-gpu, docker)",
+  "q": "Write a short overview of everything you have read, for somebody who has to decide which part to read first.",
+  "need": [
+   "building",
+   "several GPUs",
+   "Docker"
+  ],
+  "tokens": 19342
+ }
+]

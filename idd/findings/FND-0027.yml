@@ -1,0 +1,20 @@
+uid: FND-0027
+type: finding
+status: proposed
+title: While a text is read, most attention falls on its start and on the newest
+  tokens
+text: 'In the engine, every 4th layer of one long chat: 86 to 89% of the attention
+  falls on the first 256 and the newest 1024 tokens. The rest is thin and spread
+  out: for 90% of the attention of every token in a group of 64, more than half of
+  all blocks of 32 are needed (61 of 99 at 3000 tokens, 125 of 224 at 7000), and
+  the number grows with the length. So no choice of whole blocks can be both small
+  and complete.'
+normative: true
+links:
+- target: REQ-0020
+  type: answers
+  stamp: sha256:e22b98f3380cd8ec975bb1690c0fc10d84d8fbf94589f530e60b77bd54b64ca7
+attrs:
+  outcome: mixed
+  evidence: reading/need.py, reading/study.txt
+  origin: ai

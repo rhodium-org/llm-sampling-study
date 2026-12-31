@@ -1,0 +1,16 @@
+uid: REQ-0020
+type: requirement
+status: proposed
+title: Find out how to choose blocks when many tokens are read at once
+text: 'On attention recorded in the engine while it reads long documents, at several
+  lengths: how much of the past matters to a group of new tokens, how that grows
+  with the length, and how well it can be told in advance from the groups before,
+  from a few tokens of the group, and from part of the numbers. Every rule is charged
+  for what it reads, beside the best blocks known in advance.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: hybrid

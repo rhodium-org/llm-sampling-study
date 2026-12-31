@@ -1,0 +1,19 @@
+uid: FND-0028
+type: finding
+status: proposed
+title: Random blocks spread over doublings of the distance come close to the best
+  choice
+text: '1024 of the tokens between, for groups of 64, error of a head''s result: nothing
+  read there 0.13, a fixed butterfly 0.10, random blocks from every doubling of the
+  distance counted 1/probability 0.066, the best blocks known in advance 0.063 (7000
+  tokens). With the same 1024 at 14000 and 29000 tokens the random blocks give 0.12
+  and 0.10, nothing 0.16 and 0.12: the error does not run away with the length.'
+normative: true
+links:
+- target: REQ-0020
+  type: answers
+  stamp: sha256:e22b98f3380cd8ec975bb1690c0fc10d84d8fbf94589f530e60b77bd54b64ca7
+attrs:
+  outcome: holds
+  evidence: reading/rules.py, reading/study.txt
+  origin: ai

@@ -1,0 +1,4 @@
+far 1024: read 29982 tokens in 558.8 s
+far 0: read 29982 tokens in 482.3 s
+everything, shared conversion: read 29982 tokens in 1048.1 s
+everything, as llama.cpp: read 29982 tokens in 1259.5 s

@@ -1,0 +1,21 @@
+uid: FND-0030
+type: finding
+status: proposed
+title: Read with 1024 random far tokens, a long text keeps its facts, but more replies
+  differ
+text: '16 chats, points of 64: everything read 46, the same with other rounding 49,
+  the start and the newest 1024 tokens only 47, with 1024 random far tokens 48, with
+  4096 of them 46. Quality 1.06, 1.25, 0.97, 1.06 and 1.12. The meaning of the normal
+  reply is kept by 13 with other rounding, by 4.5 without far tokens, by 9 with 1024
+  and by 10.5 with 4096. So the far tokens matter, no loss of facts was found, and
+  the replies still drift more than rounding makes them. 16 chats and one small model
+  cannot settle small differences.'
+normative: true
+links:
+- target: REQ-0021
+  type: answers
+  stamp: sha256:b7db1526fda86918adac3e4d66908f238b2a7f005eed15b84e916ee91a1dcb1e
+attrs:
+  outcome: mixed
+  evidence: reading/tally.txt, reading/replies.txt, reading/sheet.txt
+  origin: ai

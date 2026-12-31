@@ -6,7 +6,7 @@ their results. What worked is in the engine: [rhodium-org/llama.cpp](https://git
 
 **Short answer:** not for the weights, but yes for the past. In a long chat a model spends most of its time looking back at earlier
 tokens. Reading a quarter of them, in random blocks guided by where it looked before, gives replies as good as the full
-computation, and saves more the longer the chat is.
+computation, and saves more the longer the chat is. Reading a long prompt can be made linear in its length in a similar way, at some cost.
 
 Everything here can be repeated from this repository, public models (Qwen2.5-0.5B-Instruct and Qwen2.5-1.5B-Instruct) and the
 documentation of llama.cpp. All processor times are from one laptop (Intel i5-8265U, 4 threads), all card times from an RTX 2060 and
@@ -17,6 +17,8 @@ an RX 5700 XT. Other machines will differ.
 | Idea | Result | Finding |
 |---|---|---|
 | Guided random blocks: read a quarter of the past | Replies as good as with other rounding; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024 |
+| Random butterfly: read a long prompt with its start, the newest tokens and random blocks from every doubling of the distance | 30000 tokens in 9 minutes instead of 21 on a laptop; no facts lost, but replies differ more often than rounding makes them | FND-0028, FND-0030, FND-0031 |
+| Averages of far blocks, a fixed butterfly | Little or no gain on a finished model | FND-0028, FND-0029 |
 | Read keys and values once for the heads that share them | No loss at all, 1.4 to 3 times faster on the processor | FND-0009 |
 | Sample the values of past tokens, score all keys | Good replies, less time on the processor, nothing on a card | FND-0006, FND-0007, FND-0008 |
 | Compute exact logits only for the likely next tokens | 32 of 32 replies keep their meaning | FND-0001 |
@@ -48,8 +50,8 @@ language models, there are only four chats near the model's limit of 32768 token
 ## How fast?
 
 Milliseconds for one token of a reply, everything included, two rounds. 60000 and 120000 are for speed only: the same chat was put into the
-memory two and four times. Reading a prompt is not faster with any of this: 30000 tokens take the laptop about 20 minutes
-(FND-0025).
+memory two and four times. These times are for replies; reading a prompt is the next
+section.
 
 Laptop. "Main project" is our build with the shared reads switched off (`GGML_CPU_FA_GQA=0`), which is how llama.cpp itself computes; the shared
 reads and "Blocks, all" are exact:
@@ -82,6 +84,30 @@ RTX 2060 with the whole model on the card:
 
 A token after an empty chat takes about 50 ms on the laptop and 5 ms on the card, so short chats gain little.
 
+## Reading a long text
+
+Reading 29982 tokens from beginning to end on the laptop, once each way:
+
+| | Time | |
+|---|---|---|
+| as llama.cpp does | 21.0 min | |
+| keys and values converted once for the heads that share them | 17.5 min | bit for bit the same |
+| `--read-far 1024` | 9.3 min | approximate |
+| `--read-far 0`: start and newest only | 8.0 min | approximate, not recommended |
+
+Normal reading costs the square of the length, 70% of it for looking back at 30000 tokens. With a fixed amount of the past for each token the speed
+stays the same however long the text is.
+
+What that costs, 16 chats of 12000 to 30000 tokens read on a card in different ways and always answered with the normal attention (`reading/tally.txt`):
+
+| How the text was read | Facts and points of 64 | Quality 0-2 | Meaning of the normal reply kept |
+|---|---|---|---|
+| everything | 46 | 1.06 | 16 of 16 |
+| everything, other rounding | 49 | 1.25 | 13 |
+| start and newest only | 47 | 0.97 | 4.5 |
+| and 1024 random far tokens | 48 | 1.06 | 9 |
+| and 4096 random far tokens | 46 | 1.12 | 10.5 |
+
 ## Files
 
 | Where | What |
@@ -92,6 +118,7 @@ A token after an empty chat takes about 50 ms on the laptop and 5 ms on the card
 | `track/`, `blocks/`, `shared/` | Where attention goes, reading in blocks, shared reads: each with its own README |
 | `run_replies.sh`, `replies/`, `judgeblocks/` | The long chats: replies, reading sheets, scores |
 | `time_blocks.sh`, `attn/` | Whole tokens on the processor |
+| `reading/`, `mkhidden.py`, `time_reading.sh` | Reading long texts: recorder, study of the rules, replies, scores, times |
 | `gpu/` | The kernels tried on graphics cards, and the timing on them |
 
 ## Run

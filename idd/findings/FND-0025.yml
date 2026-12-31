@@ -3,16 +3,15 @@ type: finding
 status: proposed
 title: Reading a long prompt is slow because of looking back, too
 text: '73-90 tokens per second with an empty memory, 36-46 after 6832 tokens, 13-17
-  after 29982. Reading 30000 tokens therefore takes 18 to 22 minutes on the laptop,
-  70% of it for attention. None of the methods here changes that: blocks and shared
-  reads are for single new tokens. Whether guided blocks also work for reading has
-  not been tried.'
+  after 29982, as llama.cpp reads. The time per token grows evenly with what is in
+  memory, so reading a whole text costs the square of its length: 30000 tokens take
+  18 to 22 minutes by this measurement (21 when really read), 70% of it for attention.'
 normative: true
 links:
 - target: REQ-0019
   type: answers
   stamp: sha256:50b11a40e27827df339f639e1415cc93bf4ffa9726e35c18c09db4c372bb5dec
 attrs:
-  outcome: open
+  outcome: holds
   evidence: attn/read_speed.cpp, attn/read_speed.txt
   origin: ai

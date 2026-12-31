@@ -1,0 +1,16 @@
+uid: FND-0029
+type: finding
+status: proposed
+title: Averages of far blocks do not help beyond the random blocks
+text: The mean key and value of every far block alone lower the error from 0.13 to
+  0.105 for 1/32 of the reading. Corrected by random blocks they are no better than
+  the random blocks alone (0.070 against 0.071).
+normative: true
+links:
+- target: REQ-0020
+  type: answers
+  stamp: sha256:e22b98f3380cd8ec975bb1690c0fc10d84d8fbf94589f530e60b77bd54b64ca7
+attrs:
+  outcome: fails
+  evidence: reading/summary.py, reading/study.txt
+  origin: ai

@@ -1,0 +1,14 @@
+uid: TEST-0023
+type: test
+status: proposed
+title: The rules are exact when nothing is left out, and the best choice wins
+text: 'reading/study.txt: at 1000 tokens, where nothing lies between start and newest,
+  every rule has error 0; at every longer length the best blocks have the smallest
+  error and reading nothing between the largest.'
+normative: false
+links:
+- target: REQ-0020
+  type: verifies
+  stamp: sha256:e22b98f3380cd8ec975bb1690c0fc10d84d8fbf94589f530e60b77bd54b64ca7
+attrs:
+  origin: ai

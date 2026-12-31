@@ -1,0 +1,15 @@
+uid: REQ-0021
+type: requirement
+status: proposed
+title: Judge what a cheaper reading of a long text costs in the replies
+text: 'Chats of 12000 to 30000 tokens are read in different ways and always answered
+  with the normal attention: four facts hidden at different depths, one of which
+  needs another; questions about everything that was read; facts at the start. Two
+  blind readers, beside a reading that differs in rounding only.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: hybrid

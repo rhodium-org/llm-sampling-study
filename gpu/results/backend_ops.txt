@@ -1,0 +1,9 @@
+test-backend-ops -b CUDA0 -o FLASH_ATTN_EXT on the RTX 2060. The one failure is the same in both: BF16 keys and values with very large numbers and no mask
+
+fork at 746bc53
+[FLASH_ATTN_EXT] inf mismatch: CUDA0=inf CPU=7485.051270   FLASH_ATTN_EXT(hsk=128,hsv=128,nh=4,nr23=[4,1],kv=4096,nb=75,mask=0,sinks=0,max_bias=0.000000,logit_softcap=0.000000,prec=f32,type_K=bf16,type_V=bf16,permute=[0,1,2,3],kv_view=1,v_is_view_of_k=0,n_kv_max=0,q_head_padding=0,mask_heads=1,mask_padded=0,large_values=1): FAIL
+  5021/5022 tests passed
+
+main project at 627e27c, unmodified
+[FLASH_ATTN_EXT] inf mismatch: CUDA0=inf CPU=7492.640625   FLASH_ATTN_EXT(hsk=128,hsv=128,nh=4,nr23=[4,1],kv=4096,nb=75,mask=0,sinks=0,max_bias=0.000000,logit_softcap=0.000000,prec=f32,type_K=bf16,type_V=bf16,permute=[0,1,2,3],kv_view=1,v_is_view_of_k=0,n_kv_max=0,q_head_padding=0,mask_heads=1,mask_padded=0,large_values=1): FAIL
+  5021/5022 tests passed

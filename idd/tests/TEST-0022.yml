@@ -1,0 +1,15 @@
+uid: TEST-0022
+type: test
+status: proposed
+title: The hidden facts lie where they should, and a reply shown twice is scored
+  alike
+text: 'mkhidden.py puts the facts at about 15, 40, 65 and 85% of the text; reading/tally.txt:
+  32 of 32 replies shown twice got the same scores, and the readers agree on 94 of
+  96 meanings.'
+normative: false
+links:
+- target: REQ-0021
+  type: verifies
+  stamp: sha256:b7db1526fda86918adac3e4d66908f238b2a7f005eed15b84e916ee91a1dcb1e
+attrs:
+  origin: ai

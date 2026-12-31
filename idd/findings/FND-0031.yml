@@ -1,0 +1,21 @@
+uid: FND-0031
+type: finding
+status: proposed
+title: 30000 tokens are read in 9 minutes instead of 21
+text: 'The laptop read one chat of 29982 tokens from beginning to end, once each
+  way, a minute of rest before each: as llama.cpp does 1260 s, with keys and values
+  converted once for the heads that share them 1048 s and exact, with 1024 random
+  far tokens 559 s, without far tokens 482 s. The speed with far tokens is the same
+  after 7000 as after 30000 tokens, so the gain grows with the length.'
+normative: true
+links:
+- target: REQ-0021
+  type: answers
+  stamp: sha256:b7db1526fda86918adac3e4d66908f238b2a7f005eed15b84e916ee91a1dcb1e
+- target: REQ-0019
+  type: answers
+  stamp: sha256:50b11a40e27827df339f639e1415cc93bf4ffa9726e35c18c09db4c372bb5dec
+attrs:
+  outcome: holds
+  evidence: reading/time_reading.txt, time_reading.sh
+  origin: ai
