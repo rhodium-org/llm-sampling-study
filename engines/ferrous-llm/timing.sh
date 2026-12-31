@@ -8,8 +8,8 @@ say "the attention alone: median, tenth percentile, smallest, ms for all 28 laye
 $B attnbench 1000 6000 30000 60000 120000
 say "the original engine: a chat of 29983 tokens"
 $BASE longchat --model $M --chats $S/longc.txt --first 1 --step 9 --at 50,1000,6000,12000,20000 --attn-alone --rounds 2 --max-tokens 48 2>&1 | lines
-say "whole tokens, the ways in turns, three rounds"
-$B longchat --model $M --chats $S/longc.txt --first 1 --step 9 --read shared --ways normal,shared,b1,b0.25,b0.125 --at 50,1000,6000,12000,20000 --rounds 3 --max-tokens 48 2>&1 | lines
+say "whole tokens and batches of a prompt, the ways in turns, three rounds"
+$B longchat --model $M --chats $S/longc.txt --first 1 --step 9 --read shared --ways normal,shared,b1,b0.25,b0.125,shared+far1024 --at 50,1000,6000,12000,20000 --rounds 3 --batches 3 --max-tokens 48 2>&1 | lines
 for w in shared+far1024 shared+far0; do
   say "reading the same chat: $w"; $B longchat --model $M --chats $S/longc.txt --first 1 --step 9 --read $w --ways shared --max-tokens 8 2>&1 | lines
 done
