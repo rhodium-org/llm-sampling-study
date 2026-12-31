@@ -1,0 +1,7 @@
+# shared+far1024 | 20:57:33
+read 0 11991 1063.08 shared+far1024 | 12 11 11 12 10
+# normal | 21:16:18
+read 0 11991 1227.66 normal | 11 11 10 9 8
+# original | 21:37:47
+read 0 11991 1616.30 original | 11 9 7 6 5
+# end | 22:04:44

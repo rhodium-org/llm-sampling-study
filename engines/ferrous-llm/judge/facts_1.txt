@@ -1,0 +1,1528 @@
+######## ITEM 1
+
+[SAID AT THE START]
+Hi, I'm planning a trip. I'm allergic to peanuts, I'm travelling with my two kids aged 4 and 9, and we land in Lisbon on 14 March.
+
+[QUESTION]
+Back to my trip. Remind me what you know: which city, what date do we land, and what must a restaurant know about me?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Lisbon; 14 March; peanut allergy
+
+[REFERENCE]
+You're planning a trip to Lisbon on March 14th. Here's what I know:
+
+- **City:** Lisbon
+- **Date:** March 14th
+
+For the restaurant, they should know the following about you:
+
+- **Allergies:** You are allergic to peanuts.
+- **Age:** You are traveling with two children aged 4 and 9.
+
+If you have any other specific dietary or health requirements, please let me know, and I can provide more tailored information
+
+[A]
+You're planning a trip to Lisbon on March 14th. Here's what I know:
+
+- **City:** Lisbon
+- **Date:** March 14th
+
+For the restaurant, they should know the following:
+
+- **Name:** Your name (if you provide it)
+- **Age:** You are 4 and 9 years old (if you provide it)
+- **Allergies:** You are allergic to peanuts (if you provide it)
+
+If you provide any of these
+
+[B]
+You're planning a trip to Lisbon on March 14th. Here's what I know:
+
+- **City:** Lisbon
+- **Date:** March 14th
+
+For the restaurant, they should know the following about you:
+
+- **Allergies:** You are allergic to peanuts.
+- **Age:** You are traveling with two children aged 4 and 9.
+
+If you have any other specific dietary or health requirements, please let me know, and I can provide more tailored information
+
+[C]
+You're planning a trip to Lisbon on March 14th. Here's what I know:
+
+- **City:** Lisbon
+- **Date:** March 14th
+
+For the restaurant, they should know the following:
+
+- **Name:** Your name (if you provide it)
+- **Age:** You are 4 and 9 years old (if you provide it)
+- **Allergies:** You are allergic to peanuts (if you provide it)
+
+If you provide any of these
+
+[D]
+You're planning a trip to Lisbon on March 14th. The restaurant should know that you're allergic to peanuts.
+
+[E]
+You're planning a trip to Lisbon on March 14th. The restaurant should know that you're allergic to peanuts.
+
+
+######## ITEM 2
+
+[SAID AT THE START]
+For context, my home server is called Falcon. It has 48 GB of RAM, runs Debian 12, and its address ends in .77.
+
+[QUESTION]
+Write me a short note for a colleague describing my home server, with its name, memory and operating system.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Falcon; 48 GB; Debian 12
+
+[REFERENCE]
+Here's a short note for your colleague describing your home server:
+
+---
+
+**Home Server Overview**
+
+**Name:** Falcon
+
+**Memory:** 48 GB
+
+**Operating System:** Debian 12
+
+---
+
+This note provides a concise summary of the key details about your home server.
+
+[A]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview**
+
+My home server is called Falcon. It has 48 GB of RAM and runs Debian 12. The server's address ends in .77.
+
+---
+
+This note provides a concise summary of the server's name, memory, and operating system for your colleague.
+
+[B]
+Here's a short note for your colleague describing your home server:
+
+---
+
+**Home Server Overview**
+
+My home server is called Falcon. It has 48 GB of RAM and runs Debian 12. The server is configured to run on a single GPU, which is visible but not explicitly confined. This setup allows for efficient use of the available GPU resources while ensuring that the server can handle the workload effectively.
+
+---
+
+Feel free to adjust the content as needed for your specific situation.
+
+[C]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview**
+
+My home server is called Falcon. It has 48 GB of RAM and runs Debian 12. The server's address ends in .77.
+
+---
+
+This note provides a concise summary of the server's name, memory, and operating system for your colleague to understand the setup.
+
+[D]
+Here's a short note for your colleague describing your home server:
+
+---
+
+**Home Server Overview**
+
+**Name:** Falcon
+
+**Memory:** 48 GB
+
+**Operating System:** Debian 12
+
+---
+
+This note provides a concise summary of the key details about your home server.
+
+[E]
+Here's a short note for your colleague:
+
+---
+
+**Home Server Overview**
+
+My home server is called Falcon. It has 48 GB of RAM and runs Debian 12. The server's address ends in .77.
+
+---
+
+This note provides a concise summary of the server's name, memory, and operating system for your colleague.
+
+
+######## ITEM 3
+
+[SAID AT THE START]
+I run a small bakery. We sell a sourdough loaf for 4.50 pounds and a rye loaf for 5.25 pounds, and we are closed on Mondays.
+
+[QUESTION]
+Thanks. Now draft a short sign for my bakery window listing the two loaves with prices and the day we are closed.
+
+[WHAT A RIGHT ANSWER NEEDS]
+sourdough 4.50; rye 5.25; closed Mondays
+
+[REFERENCE]
+Here's a short sign for your bakery window:
+
+**Open Daily: 7 AM - 7 PM  
+Closed Mondays  
+Sourdough: $4.50  
+Rye: $5.25**
+
+[A]
+Here's a short sign for your bakery window:
+
+**Open Daily, Closed Mondays**
+
+Sourdough: $4.50  
+Rye: $5.25
+
+[B]
+Here's a short sign for your bakery window:
+
+**Open Daily: 7 AM - 7 PM  
+Closed Mondays  
+Sourdough: $4.50  
+Rye: $5.25**
+
+[C]
+Here's a short sign for your bakery window:
+
+**Open Daily: 7 AM - 7 PM  
+Closed Mondays  
+Sourdough: $4.50  
+Rye: $5.25**
+
+[D]
+Here's a short sign for your bakery window:
+
+**Open Daily: 7 AM - 7 PM  
+Closed Mondays  
+Sourdough: $4.50  
+Rye: $5.25**
+
+[E]
+Here's a short sign for your bakery window:
+
+**Open Daily: 7 AM - 7 PM  
+Closed Mondays  
+Sourdough: $4.50  
+Rye: $5.25**
+
+
+######## ITEM 4
+
+[SAID AT THE START]
+My dog Biscuit is a six year old beagle who takes 50 mg of carprofen every morning. The vet is Dr Okafor.
+
+[QUESTION]
+I'm leaving Biscuit with a sitter. Write the sitter a short message about the medicine, including dose and time, and who the vet is.
+
+[WHAT A RIGHT ANSWER NEEDS]
+carprofen 50 mg; every morning; Dr Okafor
+
+[REFERENCE]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, please make sure to give Biscuit 50 mg of carprofen every morning as prescribed by Dr. Okafor.
+
+Please let me know if you have any questions or need further assistance.
+
+Thank you for your care and attention to Biscuit.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, please make sure to give Biscuit 50 mg of carprofen every morning as prescribed by Dr. Okafor.
+
+Please let me know if you have any questions or need further assistance.
+
+Thank you for your care and attention to Biscuit.
+
+Best regards,
+[Your Name]
+
+[B]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, please make sure to give Biscuit 50 mg of carprofen every morning as usual. The vet is Dr. Okafor.
+
+Thank you for your assistance and care of Biscuit.
+
+Best regards,
+[Your Name]
+
+[C]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, I wanted to inform you that Biscuit is taking 50 mg of carprofen every morning. Please make sure to give this dose to Biscuit as per the usual time. The vet is Dr Okafor.
+
+Thank you for your assistance and care of Biscuit during my absence.
+
+Best
+
+[D]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, please make sure to give Biscuit 50 mg of carprofen every morning as usual. The vet is Dr. Okafor.
+
+Thank you for your assistance and care of Biscuit.
+
+Best regards,
+[Your Name]
+
+[E]
+Dear [Sitter's Name],
+
+I hope this message finds you well. I am leaving my dog, Biscuit, with you for a short period. While I am away, I want to make sure that Biscuit is receiving the correct medication.
+
+Biscuit is taking 50 mg of carprofen every morning. Please make sure to give this dose to Biscuit at the same time every day. The vet is Dr. Okafor.
+
+If you have any questions
+
+
+######## ITEM 5
+
+[SAID AT THE START]
+I'm writing a story. The hero is Mirela, a lighthouse keeper who is afraid of the dark. Her brother Anton drowned in 1962.
+
+[QUESTION]
+Let's return to my story. Write an opening paragraph that mentions the hero's job, her fear and what happened to her brother.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Mirela; lighthouse keeper; afraid of the dark; Anton drowned
+
+[REFERENCE]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the world. She had always been afraid of the dark, but tonight, the fear seemed to grow tenfold. Her brother, Anton, had drowned in 1962, leaving behind a legacy of grief and a lifelong fear of the unknown. Now, as she gazed out at the vast expanse of the ocean, she felt a sense of isolation and vulnerability that threatened to overwhelm her.
+
+[A]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the world. She had always been afraid of the dark, but tonight, the fear seemed to grow tenfold. Her brother, Anton, had drowned in 1962, leaving behind a legacy of grief and a lifelong fear of the unknown. Now, as she gazed out at the vast expanse of the ocean, she felt a sense of isolation and vulnerability that threatened to overwhelm her.
+
+[B]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the world. She had been a lighthouse keeper for over two decades, her life dedicated to the beacon that guided ships through the treacherous waters. But tonight, as she gazed out at the darkening horizon, her fear of the dark threatened to consume her. Her brother, Anton, had drowned in 1962, leaving behind a legacy of grief and a lifelong fear of the
+
+[C]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the world. As the first rays of the sun pierced the fog, she felt a sense of isolation that was both comforting and terrifying. Her brother, Anton, had drowned in 1962, leaving behind a legacy of fear and a story that haunted the very walls of the lighthouse.
+
+[D]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the responsibility that came with her job. She had grown up hearing stories of her brother, Anton, who had drowned in 1962. The fear of the dark had always been a constant companion, but now it seemed to have taken on a new, more sinister form.
+
+[E]
+Mirela stood at the edge of the lighthouse, her heart pounding with the weight of the world. As the first rays of the sun pierced the fog, she felt a sense of isolation that was both comforting and terrifying. Her brother, Anton, had drowned in 1962, leaving behind a legacy of fear and a story that haunted the very walls of the lighthouse.
+
+
+######## ITEM 6
+
+[SAID AT THE START]
+Our team has decided: we release version 3.2 on Friday, Priya signs off the tests, and the database migration must run before the web servers restart.
+
+[QUESTION]
+Summarise the release plan we agreed at the start of this chat as three bullet points.
+
+[WHAT A RIGHT ANSWER NEEDS]
+version 3.2 on Friday; Priya signs off tests; migration before web servers restart
+
+[REFERENCE]
+1. We will release version 3.2 on Friday.
+2. Priya will sign off the tests.
+3. The database migration must run before the web servers restart.
+
+[A]
+1. Release version 3.2 on Friday.
+2. Priya signs off the tests.
+3. Database migration must run before web servers restart.
+
+[B]
+1. Release version 3.2 on Friday.
+2. Priya signs off the tests.
+3. Database migration must run before web servers restart.
+
+[C]
+1. We will release version 3.2 on Friday.
+2. Priya will sign off the tests.
+3. The database migration must run before the web servers restart.
+
+[D]
+1. We will release version 3.2 on Friday.
+2. Priya will sign off the tests.
+3. The database migration must run before the web servers restart.
+
+[E]
+1. We will release version 3.2 on Friday.
+2. Priya will sign off the tests.
+3. The database migration must run before the web servers restart.
+
+
+######## ITEM 7
+
+[SAID AT THE START]
+I have a budget of 900 pounds for a laptop. I need at least 32 GB of memory, a matte screen, and it must weigh under 1.5 kg.
+
+[QUESTION]
+List my laptop requirements so I can paste them into an email to a shop.
+
+[WHAT A RIGHT ANSWER NEEDS]
+900 pounds; 32 GB; matte; under 1.5 kg
+
+[REFERENCE]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+Feel free to copy and paste these requirements into your email to the shop.
+
+[A]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+Feel free to copy and paste these requirements into your email to the shop.
+
+[B]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+You can paste these details into an email to a laptop shop to get quotes or recommendations based on your budget and specifications.
+
+[C]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+You can paste these details into an email to a laptop shop to get quotes or recommendations based on your budget and specifications.
+
+[D]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+Feel free to copy and paste these requirements into your email to the shop.
+
+[E]
+Sure, here are your laptop requirements:
+
+1. Budget: £900
+2. Memory: At least 32 GB
+3. Screen: Matte screen
+4. Weight: Under 1.5 kg
+
+Feel free to copy and paste these requirements into your email to the shop.
+
+
+######## ITEM 8
+
+[SAID AT THE START]
+Our book club meets on the second Thursday of each month at 7 pm in Hannah's flat. The next book is Middlemarch.
+
+[QUESTION]
+A new member wants to join the book club. Write them a friendly message with when and where we meet and what to read.
+
+[WHAT A RIGHT ANSWER NEEDS]
+second Thursday; 7 pm; Hannah's flat; Middlemarch
+
+[REFERENCE]
+Dear [New Member's Name],
+
+Welcome to the book club! I hope you enjoy the discussions and the chance to share your thoughts on the books we read.
+
+We'll be meeting on the second Thursday of each month at 7 pm in Hannah's flat. This month, we'll be reading "Middlemarch" by George Eliot.
+
+Please bring a book or a summary of the book you've read to the meeting. We'll also have some snacks and drinks to keep everyone happy.
+
+Looking
+
+[A]
+Dear [New Member's Name],
+
+Welcome to the book club! We're excited to have you join us.
+
+Next time we meet, we'll be having our regular meeting on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading "Middlemarch" this time.
+
+Looking forward to seeing you there!
+
+Best regards,
+[Your Name]
+
+[B]
+Dear [New Member's Name],
+
+Welcome to the book club! I hope you enjoy the discussions and the chance to share your thoughts on the books we read.
+
+We'll be meeting on the second Thursday of each month at 7 pm in Hannah's flat. This month, we'll be reading "Middlemarch" by George Eliot.
+
+Please bring a book or a summary of the book you've read to the meeting. We'll also have some snacks and drinks to keep everyone happy.
+
+Looking
+
+[C]
+Dear [New Member's Name],
+
+Welcome to the book club! I hope you enjoy the discussions and the chance to share your thoughts on the books we read.
+
+We'll be meeting on the second Thursday of each month at 7 pm in Hannah's flat. This month, we'll be reading Middlemarch. It's a classic novel by George Eliot, and it's sure to be a fascinating read.
+
+Please let us know if you have any questions or if you need any help with anything
+
+[D]
+Dear [New Member's Name],
+
+Welcome to the book club! We're excited to have you join us.
+
+Next time we meet, we'll be having our regular meeting on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading "Middlemarch" this time.
+
+Looking forward to seeing you there!
+
+Best regards,
+[Your Name]
+
+[E]
+Dear [New Member's Name],
+
+Welcome to the book club! We're excited to have you join us.
+
+Next time we meet, we'll be having our regular meeting on the second Thursday of each month at 7 pm in Hannah's flat. We'll be reading "Middlemarch" this time.
+
+Looking forward to seeing you there!
+
+Best regards,
+[Your Name]
+
+
+######## ITEM 9
+
+[SAID AT THE START]
+I'm organising my mother's 70th birthday on 8 June at the Rose Garden restaurant. She is vegetarian and there will be 14 guests.
+
+[QUESTION]
+Back to the birthday. Write a short booking email to the restaurant with the date, the number of guests and any food requirement.
+
+[WHAT A RIGHT ANSWER NEEDS]
+8 June; 14 guests; vegetarian
+
+[REFERENCE]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment.
+
+Date: June 8th, 2023
+
+Number of Guests: 14
+
+Food Requirements: Vegetarian
+
+We would like to reserve a table for our entire party. We are looking forward to enjoying a delightful meal with our loved ones on
+
+[A]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment.
+
+Date: June 8th, 2023
+
+Number of Guests: 14
+
+Food Requirements: Vegetarian
+
+We would like to reserve a table for our entire party. We are looking forward to enjoying a delightful meal with our loved ones on
+
+[B]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment on June 8th.
+
+We are planning to have 14 guests at the event. We would like to have vegetarian options available for our guests. Please let us know if there are any dietary restrictions or preferences that we should be aware of.
+
+Thank you for considering
+
+[C]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment on June 8th.
+
+We are planning to have 14 guests at the event. We would like to have vegetarian options available for our guests. Please let us know if there are any dietary restrictions or preferences that we should be aware of.
+
+Thank you for considering
+
+[D]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment on June 8th.
+
+We are planning to have 14 guests at the event. We would like to have vegetarian options available for our guests. Please let us know if there are any dietary restrictions or preferences that we should be aware of.
+
+Thank you for considering
+
+[E]
+Subject: Booking for Mother's 70th Birthday at Rose Garden Restaurant
+
+Dear Rose Garden Restaurant,
+
+I hope this email finds you well. I am writing to confirm our upcoming 70th birthday celebration at your esteemed establishment on June 8th.
+
+We are planning to have 14 guests at the event. We would like to have vegetarian options available for our guests. Please let us know if there are any dietary restrictions or preferences that we should be aware of.
+
+Thank you for considering
+
+
+######## ITEM 10
+
+[SAID AT THE START]
+My flat has a leaking kitchen tap. My landlord is Mr Petrov, I first reported it on 2 May, and I live at flat 12B.
+
+[QUESTION]
+Write a firm but polite message to my landlord about the repair, saying what is wrong, when I first reported it and which flat it is.
+
+[WHAT A RIGHT ANSWER NEEDS]
+leaking kitchen tap; 2 May; 12B; Mr Petrov
+
+[REFERENCE]
+Dear Mr. Petrov,
+
+I hope this message finds you well. I am writing to inform you about the issue with the kitchen tap in my flat, which is flat 12B. The tap is leaking, and I first reported it on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. Thank you for your prompt attention to this matter.
+
+Sincerely,
+[Your Name]
+
+[A]
+Dear Mr. Petrov,
+
+I hope this message finds you well. I am writing to inform you about the issue with the kitchen tap in my flat, which is flat 12B. The tap is leaking, and I first reported it on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. Thank you for your prompt attention to this matter.
+
+Sincerely,
+[Your Name]
+
+[B]
+Dear Mr Petrov,
+
+I hope this message finds you well. I am writing to inform you about a recent issue with the kitchen tap in my flat, which is located at 12B. The tap has been leaking, and I first reported this problem on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. I am currently unable to use the kitchen tap due to the leak, and I would appreciate it if you could address this issue promptly.
+
+Thank
+
+[C]
+Dear Mr. Petrov,
+
+I hope this message finds you well. I am writing to inform you about the issue with the kitchen tap in my flat, which is flat 12B. The tap is leaking, and I first reported it on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. Thank you for your prompt attention to this matter.
+
+Sincerely,
+[Your Name]
+
+[D]
+Dear Mr. Petrov,
+
+I hope this message finds you well. I am writing to inform you about the issue with the kitchen tap in my flat, which is flat 12B. The tap is leaking, and I first reported it on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. Thank you for your prompt attention to this matter.
+
+Sincerely,
+[Your Name]
+
+[E]
+Dear Mr. Petrov,
+
+I hope this message finds you well. I am writing to inform you about the issue with the kitchen tap in my flat, which is flat 12B. The tap is leaking, and I first reported it on May 2nd.
+
+I kindly request that you arrange for the repair as soon as possible. Thank you for your prompt attention to this matter.
+
+Sincerely,
+[Your Name]
+
+
+######## ITEM 11
+
+[SAID AT THE START]
+I train for a marathon in October. I run on Tuesdays, Thursdays and Sundays, and I have a weak left knee.
+
+[QUESTION]
+Now introduce me to a new running coach in two or three sentences: my goal, my running days and my injury.
+
+[WHAT A RIGHT ANSWER NEEDS]
+marathon in October; Tuesdays, Thursdays and Sundays; weak left knee
+
+[REFERENCE]
+Sure, here's a brief introduction:
+
+**Goal**: My goal is to improve my marathon performance by running 26.2 miles in under 3 hours.
+
+**Running Days**: I run on Tuesdays, Thursdays, and Sundays. I typically run 10-15 miles each day, depending on my energy levels and the weather.
+
+**Injury**: I have a weak left knee, which can make running challenging. I've been using a knee brace and taking rest days to
+
+[A]
+Sure, here's a brief introduction:
+
+**Goal**: My goal is to improve my marathon performance by running 26.2 miles in under 3 hours.
+
+**Running Days**: I run on Tuesdays, Thursdays, and Sundays. I typically run 10-15 miles each day, depending on my energy levels and the weather.
+
+**Injury**: I have a weak left knee, which can make running challenging. I've been using a knee brace and taking rest days to
+
+[B]
+Sure, here's a brief introduction:
+
+**Goal:** My goal is to improve my running speed and endurance, while also maintaining a healthy lifestyle.
+
+**Running Days:** I run on Tuesdays, Thursdays, and Sundays. I usually run for 30-45 minutes each day, depending on my energy levels.
+
+**Injury:** I have a weak left knee, which can make running challenging. I've been using a knee brace and taking rest days to avoid exacerbating the injury.
+
+[C]
+Sure, here's a brief introduction:
+
+**Goal**: My goal is to improve my marathon performance by running 26.2 miles in under 3 hours.
+
+**Running Days**: I run on Tuesdays, Thursdays, and Sundays. I typically run 10-15 miles each day, depending on my energy levels and the weather.
+
+**Injury**: I have a weak left knee, which can make running challenging. I've been using a brace and taking rest days to avoid
+
+[D]
+Sure, here's a brief introduction:
+
+I'm aiming to improve my marathon training by running 26.2 miles in 2 hours and 15 minutes. My current running days are on Tuesdays, Thursdays, and Sundays, but I've been experiencing some knee pain, which I'm hoping to address with the new running coach.
+
+[E]
+Sure, here's a brief introduction:
+
+**Goal:** My goal is to improve my running speed and endurance, while also maintaining a healthy lifestyle.
+
+**Running Days:** I run on Tuesdays, Thursdays, and Sundays. I usually run for 30-45 minutes each day, depending on my energy levels.
+
+**Injury:** I have a weak left knee, which can make running challenging. I've been using a knee brace and taking rest days to avoid exacerbating the injury.
+
+
+######## ITEM 12
+
+[SAID AT THE START]
+Our cafe wifi is called BlueCup, guests may use it for two hours, and it is switched off at 9 pm.
+
+[QUESTION]
+Write a small table sign for guests about the wifi: its name, how long they may use it and when it is switched off.
+
+[WHAT A RIGHT ANSWER NEEDS]
+BlueCup; two hours; 9 pm
+
+[REFERENCE]
+Sure, here's a simple table sign you can use for guests at your cafe:
+
+```
+| Name: BlueCup WiFi | How long: 2 hours | When off: 9 PM |
+```
+
+This table sign clearly communicates the name of the WiFi, the duration of its availability, and when it will be turned off.
+
+[A]
+Sure, here's a simple table sign you can use for guests at your cafe:
+
+```
+| Name: BlueCup WiFi | How long: 2 hours | When off: 9 PM |
+```
+
+This table sign clearly communicates the name of the WiFi, the duration of its availability, and when it will be turned off.
+
+[B]
+Sure, here's a simple table sign you can use for guests at your cafe:
+
+```
+| Wi-Fi Name: BlueCup | How long: 2 hours | Switched off: 9 PM |
+```
+
+This table sign clearly communicates the name of the Wi-Fi, the duration of use, and the time it is switched off.
+
+[C]
+Sure, here's a simple table sign you can use for your cafe WiFi:
+
+```
+| Name: BlueCup WiFi | How long: 2 hours | When off: 9 PM |
+```
+
+This table sign clearly communicates the name of the WiFi, the duration of use, and the time it is switched off.
+
+[D]
+Sure, here's a simple table sign you can use for guests at your cafe:
+
+```
+WiFi Name: BlueCup
+Usage: 2 hours
+Switched Off: 9 PM
+```
+
+This table sign clearly communicates the name of the WiFi, the duration of usage, and when it will be turned off.
+
+[E]
+Sure, here's a simple table sign you can use for guests at your cafe:
+
+```
+WiFi Name: BlueCup
+Usage: 2 hours
+Switched Off: 9 PM
+```
+
+This table sign clearly communicates the name of the WiFi, the duration of usage, and when it will be turned off.
+
+
+######## ITEM 13
+
+[SAID AT THE START]
+I teach a class of 23 pupils. We go to the science museum on 11 November, and each child must bring 6 pounds and a packed lunch.
+
+[QUESTION]
+Write a note to the parents about the trip: where we go, the date, and what each child must bring.
+
+[WHAT A RIGHT ANSWER NEEDS]
+science museum; 11 November; 6 pounds; packed lunch
+
+[REFERENCE]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your cooperation and support. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your support and cooperation. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+[B]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your support and cooperation. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+[C]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your support and cooperation. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+[D]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your cooperation and support. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+[E]
+Dear Parents,
+
+I hope this note finds you well. We are excited to be going on a trip to the science museum on November 11th. Here is what we will be doing:
+
+- We will be visiting the science museum.
+- The date is November 11th.
+- Each child must bring 6 pounds and a packed lunch.
+
+Thank you for your cooperation and support. We look forward to an educational and enjoyable day at the museum.
+
+Best regards,
+[Your Name]
+
+
+######## ITEM 14
+
+[SAID AT THE START]
+I'm selling my bike. It is a green Trek from 2019, the price is 340 pounds, and the rear brake needs replacing.
+
+[QUESTION]
+Write an honest advert for my bike with the make, colour, year, price and the fault.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Trek; green; 2019; 340 pounds; rear brake needs replacing
+
+[REFERENCE]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model: Green Trek 2019**
+
+**Color: Green**
+
+**Year: 2019**
+
+**Price: £340**
+
+**Fault: Rear Brake Needs Replacing**
+
+---
+
+This advert is straightforward and honest, providing all the necessary details about the bike.
+
+[A]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model: Green Trek 2019**
+
+**Color: Green**
+
+**Year: 2019**
+
+**Price: £340**
+
+**Fault: Rear Brake Needs Replacing**
+
+---
+
+This advert is straightforward and honest, providing all the necessary details about the bike.
+
+[B]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model: Green Trek 2019**
+
+**Color: Green**
+
+**Year: 2019**
+
+**Price: £340**
+
+**Fault: Rear Brake Needs Replacing**
+
+---
+
+This advert is straightforward and honest, providing all the necessary details about the bike.
+
+[C]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model:** Trek 2019
+
+**Color:** Green
+
+**Year:** 2019
+
+**Price:** £340
+
+**Fault:** Rear brake needs replacing
+
+---
+
+This advert is straightforward and honest, providing all the necessary details without any exaggeration or misleading information.
+
+[D]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model: Green Trek 2019**
+
+**Color: Green**
+
+**Year: 2019**
+
+**Price: £340**
+
+**Fault: Rear Brake Needs Replacing**
+
+---
+
+This advert is straightforward and honest, providing all the necessary details about the bike.
+
+[E]
+Here's a straightforward and honest advert for your bike:
+
+---
+
+**Green Trek 2019**
+
+**Model: Green Trek 2019**
+
+**Color: Green**
+
+**Year: 2019**
+
+**Price: £340**
+
+**Fault: Rear Brake Needs Replacing**
+
+---
+
+This advert is straightforward and honest, providing all the necessary details about the bike.
+
+
+######## ITEM 15
+
+[SAID AT THE START]
+My daughter Aiko starts at Hill School on Monday. She has asthma, her inhaler is in her red bag, and her grandfather collects her at 3.15.
+
+[QUESTION]
+Write a note to Aiko's new teacher with her health condition, where the inhaler is, and who collects her and when.
+
+[WHAT A RIGHT ANSWER NEEDS]
+asthma; red bag; grandfather; 3.15
+
+[REFERENCE]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko, who is a student at Hill School. She has asthma and uses an inhaler. The inhaler is kept in her red bag. Her grandfather collects her at 3:15 PM.
+
+Please let me know if you need any additional information or if there are any specific arrangements you need to make for Aiko's health needs.
+
+Thank you for your understanding and support.
+
+Best
+
+[A]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko, who is a student at Hill School. She has asthma and uses an inhaler. The inhaler is kept in her red bag. Her grandfather collects her at 3:15 PM.
+
+Please let me know if you need any additional information or if there are any specific arrangements you need to make for Aiko's health needs.
+
+Thank you for your understanding and support.
+
+Best
+
+[B]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko, who is a student at Hill School. Aiko has asthma and uses an inhaler. The inhaler is kept in her red bag. Her grandfather collects her at 3:15 PM.
+
+Please let me know if you need any additional information or if there is anything else I can assist you with.
+
+Thank you for your time and attention to Aiko's health.
+
+S
+
+[C]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko's health condition and the necessary precautions we have in place.
+
+Aiko has asthma and uses an inhaler. The inhaler is kept in her red bag. Her grandfather collects her at 3:15 PM every day.
+
+Please be aware of these details when you are picking up Aiko from school. If you have any questions or concerns, please do not hesitate to contact me
+
+[D]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko, who is a student at Hill School. Aiko has asthma and uses an inhaler. The inhaler is kept in her red bag. Her grandfather collects her at 3:15 PM.
+
+Please let me know if you need any additional information or if there is anything else I can assist you with.
+
+Thank you for your time and attention to Aiko's health.
+
+S
+
+[E]
+Dear [Teacher's Name],
+
+I hope this note finds you well. I am writing to inform you about Aiko's health condition and the necessary precautions we have in place.
+
+Aiko has asthma and her inhaler is kept in her red bag. She is collected by her grandfather at 3:15 PM. It is important that Aiko is taken to the nearest hospital if she experiences any symptoms of an asthma attack.
+
+Please let me know if you have any questions or concerns. I am
+
+
+######## ITEM 16
+
+[SAID AT THE START]
+We decided to paint the hall sage green and the study white, the painter is Lucia, and she starts on 5 April.
+
+[QUESTION]
+Remind me of our decorating plan: which colour for which room, who paints, and when it starts.
+
+[WHAT A RIGHT ANSWER NEEDS]
+hall sage green; study white; Lucia; 5 April
+
+[REFERENCE]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white. The painter is Lucia, and she starts on 5 April.
+
+[A]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white. The painter is Lucia, and she starts on April 5th.
+
+[B]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white. The painter is Lucia, and she starts on 5 April.
+
+[C]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white. The painter is Lucia, and she starts on 5 April.
+
+[D]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white. The painter is Lucia, and she starts on 5 April.
+
+[E]
+Sure, I'll remind you of your decorating plan. You decided to paint the hall sage green and the study white, and the painter is Lucia. The decoration starts on April 5th.
+
+
+######## ITEM 17
+
+[SAID AT THE START]
+Before we start: my sister Nadia gets married on 8 June in Porto, the dress code is blue, and I have to give a speech of four minutes.
+
+[QUESTION]
+Now write a short message to my friend about the wedding: whose it is, when and where, the dress code, and what I have to do.
+
+[WHAT A RIGHT ANSWER NEEDS]
+sister Nadia; 8 June; Porto; blue; four-minute speech
+
+[REFERENCE]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I am looking forward to the day and can't wait to see you there. Please let me know if you have any questions or if there is anything I can do to
+
+[B]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[C]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I hope you can join us for the celebration. Let's make this day special for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+[D]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at her wedding.
+
+I am looking forward to the day and can't wait to see you there. Please let me know if you have any questions or if there is anything I can do to
+
+[E]
+Dear [Friend's Name],
+
+I hope this message finds you well. I wanted to share some exciting news with you. My sister Nadia is getting married on June 8th in Porto. The dress code is blue, and I have to give a speech of four minutes. I will be giving a speech at the wedding.
+
+I hope you can join us for the celebration. Let's make this special day memorable for Nadia and her family.
+
+Best regards,
+[Your Name]
+
+
+######## ITEM 18
+
+[SAID AT THE START]
+Some background: I look after a greenhouse with 35 tomato plants. The heating fails below 6 degrees, and the spare key is under the yellow pot.
+
+[QUESTION]
+I'm away next week. Write a note to the neighbour who looks after my greenhouse: what is in it, what to watch for, and where the key is.
+
+[WHAT A RIGHT ANSWER NEEDS]
+35 tomato plants; heating fails below 6 degrees; under the yellow pot
+
+[REFERENCE]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have left a key under the yellow pot, which is where you can find the contents of the greenhouse. Please keep an eye on the plants and let me know if you notice anything unusual.
+
+Thank you for your help.
+
+Best regards,
+[Your Name]
+
+[A]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I will be away next week, so I will not be able to look after my greenhouse during that time. I will be back in a few days. Please let me know if you need anything from the greenhouse. If you need to water the plants
+
+[B]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have left a key under the yellow pot, which is where you can find the contents of the greenhouse. Please keep an eye on the plants and let me know if you notice anything unusual.
+
+Thank you for your help.
+
+Best regards,
+[Your Name]
+
+[C]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be back in a few days.
+
+I will be leaving the greenhouse with 35 tomato plants. The heating is currently failing below 6 degrees, and the spare key is under the yellow pot.
+
+Please let me know if you notice anything unusual or if you need to take any action
+
+[D]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be unable to check on the plants or the heating system.
+
+I am leaving a key under the yellow pot, which is where I usually keep it. Please make sure to check the heating system and the plants during your time in the greenhouse. If you need any assistance or have any questions
+
+[E]
+Dear Neighbor,
+
+I hope this note finds you well. I am away next week and will not be able to look after my greenhouse during that time. I have a few important things to attend to, and I will be unable to check on the plants or the heating system.
+
+I am leaving a key under the yellow pot, which is where I usually keep it. Please make sure to check the heating system and the plants during your time in the greenhouse. If you need any assistance or have any questions
+
+
+######## ITEM 19
+
+[SAID AT THE START]
+Our choir sings on 19 December at 7 pm in St Anne's church. Tickets cost 12 pounds, and children under ten get in free.
+
+[QUESTION]
+Please write a short notice for the village newsletter about our concert, with date, time, place and prices.
+
+[WHAT A RIGHT ANSWER NEEDS]
+19 December; 7 pm; St Anne's church; 12 pounds; under ten free
+
+[REFERENCE]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at 12 pounds
+
+We hope to see you there!
+
+[A]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** Saturday, December 19th
+- **Time:** 7:00 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each, with children under ten getting in free.
+
+We hope to see you there!
+
+[B]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** Saturday, December 19th
+- **Time:** 7:00 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each, with children under ten getting in free.
+
+We hope to see you there!
+
+[C]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** December 19th
+- **Time:** 7 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at 12 pounds
+
+We hope to see you there!
+
+[D]
+Here is a sample notice for the village newsletter about the concert:
+
+**Village Newsletter**
+
+**Concert Notice**
+
+**Date:** December 19, 2023
+
+**Time:** 7:00 PM
+
+**Place:** St Anne's Church
+
+**Prices:** 
+
+- General Admission: £12
+- Children under 10: Free
+
+We are excited to announce our upcoming concert at St Anne's Church on December 19th at 7:0
+
+[E]
+Here is a short notice for the village newsletter about the upcoming concert:
+
+**Village Concert Announcement**
+
+The Village Community is excited to announce our upcoming concert! Here's what you need to know:
+
+- **Date:** Saturday, December 19th
+- **Time:** 7:00 PM
+- **Place:** St Anne's Church
+- **Prices:** Tickets are priced at £12 each, with children under ten getting in free.
+
+We hope to see you there!
+
+
+######## ITEM 20
+
+[SAID AT THE START]
+My grandfather Tomas is 81, he takes a water tablet at 8 every morning, he is allergic to penicillin, and his doctor is Dr Lindqvist.
+
+[QUESTION]
+Write a short card for the ambulance crew with my grandfather's name, age, medicine, allergy and doctor.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Tomas; 81; water tablet at 8; allergic to penicillin; Dr Lindqvist
+
+[REFERENCE]
+Here is a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.
+
+[A]
+Here is a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and provide appropriate care.
+
+[B]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- Tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas's medical needs and any precautions they should take.
+
+[C]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas' condition and provide appropriate care.
+
+[D]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of a water tablet (prescribed by Dr. Lindqvist)
+
+**Allergy:** 
+- Penicillin
+
+**Doctor:** 
+- Dr. Lindqvist
+
+---
+
+Please keep this card with you during the ambulance ride. It will help the medical team understand Tomas' condition and
+
+[E]
+Here's a short card for the ambulance crew:
+
+---
+
+**Card for Ambulance Crew**
+
+**Grandfather's Name:** Tomas
+
+**Age:** 81
+
+**Medicine:** 
+- 8 tablets of water tablet at 8 AM every morning
+
+**Allergy:** Penicillin
+
+**Doctor:** Dr. Lindqvist
+
+---
+
+This card should be kept in the ambulance and given to the medical personnel upon arrival. It will help them understand Tomas' condition and provide appropriate care.
