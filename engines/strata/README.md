@@ -1,9 +1,10 @@
-# Strata with Qwen4-35B-A3B: little to win
+# Strata with Qwen4-35B-A3B: the methods do not fit as they are, and a log cannot settle the rest
 
 [Strata](https://github.com/Niko1221/Strata) is an inference engine in C++ and CUDA (MIT licence). The question was whether the three methods of the
 [assessment](../../assessment/idd) can make long chats with Qwen4-35B-A3B faster in it: shared reads, guided blocks for replies, and a random butterfly
 for reading long texts. The fork [rhodium-org/strata](https://github.com/rhodium-org/strata) (branch `sampled-attention`) holds the requirements and the
-reasons. The engine in it is unchanged: the first step, writing down what can be won, came out too small to build anything on it.
+reasons. The engine in it is unchanged. The first step, writing down what can be won, showed that the methods as they are do not fit this model, and that the
+log of a running engine is not enough to decide about the rest.
 
 ## In short
 
@@ -11,13 +12,14 @@ reasons. The engine in it is unchanged: the first step, writing down what can be
 - **The model picks what it reads, and it reads very little.** Only 10 of its 40 layers look back at the chat. Each of them searches the whole chat for
   every token and then reads the 2,050 best tokens, in a chat of 10,000 tokens as in one of 130,000. Guided blocks would read a quarter of the chat: 25,000
   of 100,000 tokens, 12 times as much.
-- **All that sampling could save in a reply is 11 to 13% of a step at 100,000 tokens** (95% range 10 to 14%) and 5 to 7% at 30,000. That is from the start
-  of the engine with the most even times. Two others give 16 to 20% at 100,000 tokens, with ranges from 11 to 25%.
+- **What is left to save in a reply is roughly a tenth to a fifth of a step at 100,000 tokens**, if the model did without its own search: 11 to 13% in the
+  start of the engine with the most even times, 16 to 20% in two others. At 30,000 tokens it is 5 to 7% and 10 to 14%.
 - **That is before the time a method needs itself.** In ferrous-llm, choosing what to read takes 0.3 ms per token at 30,000 tokens and 0.8 ms at 120,000.
-  If it cost as much here, 3 to 5% would be left at 100,000 tokens in the most even start, and 10 to 14% in the two others.
+  If it cost as much here, 3 to 5% would be left at 100,000 tokens in the most even start, and 10 to 14% in the two others. What it would really cost here,
+  and what the replies would be worth, is not known.
 - **Reading a prompt** of 100,000 tokens in one go takes 14.0 seconds, and 1.5 to 2.4 of them (11 to 17%) come from the text getting longer. Far tokens
   could win part of that, but settings the engine has may win the same part without changing a reply.
-- Nothing approximate was built, so there were no replies to judge. A short measurement on the cards would settle what a log cannot.
+- Nothing was built, nothing was timed on a card, and no replies were judged. The engine has clocks of its own that would settle what the log cannot.
 
 For comparison: in ferrous-llm with shared reads, a small model on an RTX 2060 spends 35% of a token on looking back at 30,000 tokens and 69% at 120,000,
 because it reads everything. There, sampling made replies 1.3 and 1.9 times as fast.
@@ -58,7 +60,7 @@ brackets the 95% range.
 | Nothing is fetched from main memory | 1% (1 to 1%) | 1% (1 to 1%) | 1% (1 to 1%) |
 | The first, the third and the fourth together | 11 to 13% (10 to 14%) | 16 to 18% (11 to 22%) | 18 to 20% (14 to 25%) |
 
-Why that is not enough to build on:
+Why nothing was built on that:
 
 - In start 21 the three together are 1.0 to 1.2 ms per step, and choosing alone took 0.3 to 0.8 ms per token in ferrous-llm.
 - Quality is doubtful. In a model that reads everything, an eighth of the chat was already too little for questions about a whole text (assessment CLM-0004).
@@ -89,11 +91,14 @@ where the model reads 2,050.
 
 ## What would settle it
 
-About an hour on the two cards, with the service stopped, because a second copy of the model does not fit beside it:
+The service belongs to other work, so all of this waits for its owner. The cheapest comes first.
 
-- **The engine's own clocks.** `STRATA_VERIFY_PROFILE=1` times the parts of a step, `STRATA_PREFILL_TIMING=1` those of a prompt.
-- **A build that reads 512 tokens instead of 2,048.** The budget is one constant in the source. It shows what reading less can win.
-- **Settings that should change no reply**, none of them tried here. In brackets what the original project reports.
+1. **The engine's own clocks.** With `STRATA_DECODE_TIMING=1`, `STRATA_VERIFY_PROFILE=1` and `STRATA_PREFILL_TIMING=1` in its environment, the engine writes
+   after each request how long the parts took, also on the card. That needs one restart, and ordinary requests do the rest. By its documents this slows
+   replies a little.
+2. **Settings that should change no reply.** One restart each. None of them was tried here. In brackets what the original project reports.
+3. **A build that reads 512 tokens instead of 2,048.** It shows what reading less can win. The budget looks like one constant in the source, but this was not
+   built. It needs the cards to itself, because a second copy of the model does not fit beside the service.
 
 | Setting | What it does |
 |---|---|
@@ -112,7 +117,8 @@ A log mixes many things, so they were taken apart:
 
 - **Drafts.** The number of drafted tokens per step is a term of the fit (1.1 ms each).
 - **Several requests at once.** A request that joins others writes one token in this log and goes on elsewhere, so the replies counted here ran alone.
-- **Short replies.** The first token of a reply partly comes from the pass that ended the prompt, so short replies look faster. That is a term too.
+- **Short replies.** They are faster per step than long ones, for a reason the log does not tell. That is a term too, because most replies in short chats are
+  short.
 - **Versions and restarts.** Every start of the engine is looked at by itself. In start 21 a reply lies 0.07 ms from the fit. In the two others it is 0.4 and
   0.7 ms, and a step takes 2 ms longer, for reasons the log does not tell.
 - **Different kinds of chats.** Every conversation was also compared with itself only, as it grew. A step then grows by 0.55 ms per 100,000 tokens in start 21
@@ -120,11 +126,13 @@ A log mixes many things, so they were taken apart:
 
 `test_report.py` sends made-up lines with known costs through the same scripts, and they find these costs again. An independent reader of a first version
 found that it took the fixed cost of the search for reading, compared short replies with long ones and forgot what drafted tokens read. This is the corrected
-version.
+version, which nobody has checked again.
 
 ## Limits
 
 - One service with one setting. The parts of a step come from a fit to its log, not from a program that was changed and timed in turns.
+- The 95% ranges say how much the numbers change from one stretch of the log to another. They do not say whether the fit has the right form. The independent
+  reader tried other forms and found 13 to 19% for all of looking back in start 21, where the table has 12 to 14%.
 - What does not grow with the chat rests on 26 short chats in start 21, and on 14 and 12 in the others. It cannot be told apart well from the rest of a step.
 - The search gets dearer faster than the chat grows: 0.3 ms per 100,000 tokens at 30,000, and 0.8 at 110,000. If it goes on like that, it takes a third of a
   step at 500,000 tokens. For such chats the question should be asked again. The longest here have 128,000.

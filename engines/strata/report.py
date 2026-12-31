@@ -12,8 +12,8 @@ W tokens with A accepted drafts took W - A steps. Every reply gives one equation
     fetch   for each MiB that came from main memory
 
 Least squares, without the replies that lie far off (something else ran, or two requests at once). No cost may be negative,
-but for "once": the first token of a reply partly comes from the pass that ended the prompt. The ranges come from drawing 40
-stretches of the log again and again (bootstrap), 95%.
+but for "once": short replies are faster per step than long ones, for a reason the log does not tell. The ranges come from
+drawing 40 stretches of the log again and again (bootstrap), 95%; they do not say whether this is the right equation.
 
 A drafted token goes through the model too, and reads and searches for itself. The log cannot tell that from the rest of what
 a drafted token costs. So everything is said twice: as if drafted tokens cost nothing for it, and as if they cost as much
