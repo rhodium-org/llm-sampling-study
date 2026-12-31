@@ -20,7 +20,7 @@ Two readers, who do not know what the versions are or that some appear twice, ea
 `NAME_reader2.json` are their answers, `NAME_1_key.json` and `NAME_2_key.json` say which letter was which: `[set, chat, [version of A, of B, ...]]`.
 The readers saw neither the keys nor each other's scores.
 
-Both readers are language models, not people: the first is Claude Opus 5.6, the second Claude Sonnet. At first the second reader was the first model once
+Both readers are language models, not people: the first is Claude Opus 5.6, the second Claude Sonnet 5.6. At first the second reader was the first model once
 more, with the same sheet (`NAME_reader1_again.json`). It gave the same meaning to all 130 replies, which says that the model is steady and not that
 another judge would agree, so it was replaced by another model with a sheet of its own. That one agrees on the meaning of 95 of 100 and 28 of 30
 replies, and scores the quality differently in one of five.
