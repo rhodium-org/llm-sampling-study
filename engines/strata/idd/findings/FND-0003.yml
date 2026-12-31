@@ -1,0 +1,19 @@
+uid: FND-0003
+type: finding
+status: proposed
+title: Shared reads are in the engine already
+text: Its attention loads every key and value once for the 8 query heads that share
+  it, for replies and for prompts. Read in the source of version 0.1.94; what it
+  brings there was not measured.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0002
+  type: answers
+  stamp: sha256:2613ff4a6c1cd08722d95d542e78a7ed465b52a508195b10e8919410d645510b
+attrs:
+  outcome: open
+  evidence: engines/strata/README.md
+  origin: ai

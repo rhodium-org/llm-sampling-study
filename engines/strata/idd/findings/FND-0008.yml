@@ -1,0 +1,24 @@
+uid: FND-0008
+type: finding
+status: proposed
+title: No reply was judged
+text: Nothing approximate was built for this model, so whether it would bear reading
+  less than it chooses is not known.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0003
+  type: answers
+  stamp: sha256:5a318080e0877f76b38e195c15f0faaf24bd52405e5368e54e28ed24cca9dc81
+- target: assessment:CLM-0007
+  type: answers
+  stamp: sha256:47fa82346fc1e39841a65789db7899def2f2e75602ede5075eaf2c7a127f4887
+- target: assessment:QST-0001
+  type: answers
+  stamp: sha256:b7628f872d79cec407bd02ec36196df1fc0900974e15f495eef5e59da454a8b8
+attrs:
+  outcome: open
+  evidence: engines/strata/README.md
+  origin: ai

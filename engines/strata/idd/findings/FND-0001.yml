@@ -1,0 +1,23 @@
+uid: FND-0001
+type: finding
+status: proposed
+title: Looking back is a small part of a step
+text: 'With 100000 tokens in the chat a step of a reply takes 9.0 ms, and looking
+  back takes 1.4 of them, 15%: 0.6 ms to read the chosen tokens, 0.7 to search for
+  them, 0.1 to fetch from main memory. With 30000 tokens it is 0.8 of 8.4 ms, 9%.
+  Two RTX 3090, engine 0.1.94, taken apart from the log of 12077 replies.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0001
+  type: answers
+  stamp: sha256:bb7fbe846157919116a84ae685bc6f5bb723991dab4de6154554c29b092b5b80
+- target: assessment:REQ-0001
+  type: answers
+  stamp: sha256:1339c10991db2451850b5d30c81816f9e8feb7fc171b9d7df096e98cf17f18f6
+attrs:
+  outcome: contradicts
+  evidence: engines/strata/results/start21.txt
+  origin: ai

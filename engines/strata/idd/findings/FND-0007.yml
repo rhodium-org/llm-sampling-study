@@ -1,0 +1,23 @@
+uid: FND-0007
+type: finding
+status: proposed
+title: Exact settings may win the same part of reading a prompt
+text: 'The slowdown is searching and copying from main memory, and the log gives
+  only the sum. The engine has settings against both that change no reply: more of
+  the chat on the card, copying ahead, and a search in two passes. None was timed
+  here.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+- target: assessment:CLM-0006
+  type: answers
+  stamp: sha256:1793db4e05d9c94d79876baa52fdb590829a4f8ad63e9019161cab02c36aea8e
+attrs:
+  outcome: open
+  evidence: engines/strata/README.md
+  origin: ai

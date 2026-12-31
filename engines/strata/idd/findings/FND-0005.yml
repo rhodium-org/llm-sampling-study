@@ -1,0 +1,21 @@
+uid: FND-0005
+type: finding
+status: proposed
+title: What grows with the chat is the search
+text: Each conversation compared with itself only, a step grows by 0.55 ms for every
+  100000 tokens in the evenest start of the engine, and by 0.68 and 0.98 ms in two
+  others of the same version. Fetching from main memory adds 0.1 ms per MiB, which
+  is 0.12 ms at 100000 tokens. The growth is even, as the claim says, but it is a
+  small part of the step.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0001
+  type: answers
+  stamp: sha256:bb7fbe846157919116a84ae685bc6f5bb723991dab4de6154554c29b092b5b80
+attrs:
+  outcome: mixed
+  evidence: engines/strata/results/start21.txt
+  origin: ai

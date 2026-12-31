@@ -1,0 +1,8 @@
+uid: INT-0001
+type: intent
+status: proposed
+title: Know whether sampling can help Qwen4-35B-A3B in Strata
+text: And if it cannot, by which number.
+normative: false
+attrs:
+  origin: ai

@@ -1,0 +1,27 @@
+uid: FND-0004
+type: finding
+status: proposed
+title: No method could win a tenth of a step
+text: 'At 100000 tokens, reading a quarter of the chosen tokens could win 4.9% at
+  most, searching a quarter of the chat 5.5%, and leaving out what lies in main memory
+  1.3%. That is before the time a method needs itself: in ferrous-llm, choosing the
+  blocks takes 0.3 to 0.8 ms per token, and all three together could win 1.05 ms
+  here.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0005
+  type: answers
+  stamp: sha256:4aaee174306fb0c99973a9a74c0f464a0210870619e3c15a67a1b8cce0590f93
+- target: assessment:REQ-0001
+  type: answers
+  stamp: sha256:1339c10991db2451850b5d30c81816f9e8feb7fc171b9d7df096e98cf17f18f6
+- target: assessment:REQ-0007
+  type: answers
+  stamp: sha256:d9c565cc8918438a38bb84d29da69e7c677f466b4086231658cc1a26bd821ee9
+attrs:
+  outcome: contradicts
+  evidence: engines/strata/results/start21.txt
+  origin: ai

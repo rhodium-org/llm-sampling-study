@@ -1,0 +1,23 @@
+uid: FND-0002
+type: finding
+status: proposed
+title: The model reads the same number of tokens in every chat
+text: About 2050 in each of the 10 layers that look back, with 10000 tokens in the
+  chat as with 130000. It chooses them itself, by a search it was trained with. A
+  quarter of a chat of 100000 tokens would be 12 times as much, so guided blocks
+  over the chat save nothing at any length.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:1209f62ecaa3afc88b5487cd3a40f552907b3890d55ff3e6d60e77ef14b25bbd
+- target: assessment:CLM-0005
+  type: answers
+  stamp: sha256:4aaee174306fb0c99973a9a74c0f464a0210870619e3c15a67a1b8cce0590f93
+- target: assessment:QST-0002
+  type: answers
+  stamp: sha256:36d4027f13e45dda42ff944f69de428d6be1f0c0efa66ddd82d5f450103f179a
+attrs:
+  outcome: contradicts
+  evidence: engines/strata/results/start21.txt
+  origin: ai
