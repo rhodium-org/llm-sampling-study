@@ -1,20 +1,20 @@
-"""Sheets for the blind reading, from what replies.sh and reading.sh printed. usage: mksheets.py replies.txt reading.txt, writes judge/*.txt and judge/*_key.json.
+"""Sheets for the blind reading, from what replies.sh and reading.sh printed. usage: mksheets.py results/replies.txt [results/reading.txt], writes
+judge/*.txt and judge/*_key.json.
 facts: 16 chats of 5000 to 7400 tokens and 4 of 24000 to 30000 whose question needs facts from the first message. docs: 6 questions about a whole
 document. reading: 16 chats of 12000 to 30000 tokens that were read in different ways. Every item has the reply of the original engine as reference and,
 shuffled and unlabelled, the other versions, the reference once more, and one version twice: two readers who do not know which is which score them all."""
-import json, os, random, sys
+import json, os, random, re, sys
 S = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."); J = os.path.join(os.path.dirname(os.path.abspath(__file__)), "judge")
-random.seed(2027)
 
-def texts(path, n_words):                                   # {(set, words before the chat number..., chat): reply}
+def texts(path):                                            # {(words before "text"..., way, chat): reply}
     r = {}
     for line in open(path):
-        w = line.split(" ", n_words + 2)
-        if "text" in w[1:-1] and w[-1].startswith('"'): r[tuple(x for x in w[:-1] if x != "text")] = json.loads(w[-1])
+        m = re.match(r'((?:\S+ )+)text (\S+) (\d+) (".*")$', line)
+        if m: r[(*m[1].split(), m[2], m[3])] = json.loads(m[4])
     return r
 
 def sheet(name, sets, versions, twice, get, said, need):
-    key, out, item = [], "", 0
+    key, out, item = [], "", 0; random.seed("2027" + name)
     for s in sets:
         for i, m in enumerate(json.load(open(os.path.join(S, s + ".json")))):
             item += 1; order = versions + ["normal", "again"]; random.shuffle(order); key.append([s, i, order])
@@ -23,8 +23,9 @@ def sheet(name, sets, versions, twice, get, said, need):
             for letter, v in zip("ABCDEFG", order): out += f"\n[{letter}]\n{g(v)}\n"
     open(f"{J}/{name}.txt", "w").write(out.lstrip()); json.dump(key, open(f"{J}/{name}_key.json", "w")); print(name, item, "items of", len(versions) + 2, "replies,", len(out), "characters")
 
-replies, reading = texts(sys.argv[1], 3), texts(sys.argv[2], 4)
+replies = texts(sys.argv[1])
 a = lambda s, v, i: replies[s, v, str(i)]
 sheet("facts", ["long", "longb", "longc"], ["shared", "b0.25", "b0.125"], "b0.25", a, "SAID AT THE START", "WHAT A RIGHT ANSWER NEEDS")
 sheet("docs", ["longd"], ["shared", "b0.25", "b0.125"], "b0.25", a, "ABOUT", "POINTS A COMPLETE ANSWER COVERS")
-sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024"], "shared+far1024", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")
+if len(sys.argv) > 2: reading = texts(sys.argv[2])
+if len(sys.argv) > 2: sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024"], "shared+far1024", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")
