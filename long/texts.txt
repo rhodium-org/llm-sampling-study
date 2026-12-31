@@ -1,0 +1,8 @@
+t120 0 119973 tokens, 33 documents, asked about docs/build-profiling.md 98a70e02659f2759
+t120 1 119991 tokens, 33 documents, asked about docs/release.md 63d36279717e8601
+t120 2 119972 tokens, 36 documents, asked about docs/llguidance.md 8a0396fe3f366d41
+t120 3 119943 tokens, 37 documents, asked about tools/rpc/README.md db0132745e1f8e0d
+t60 0 59983 tokens, 30 documents, asked about docs/backend/AOCL.md d003982fbe1eb836
+t60 1 59975 tokens, 25 documents, asked about tools/batched-bench/README.md cd1776b9e5ab2e07
+t60 2 59999 tokens, 22 documents, asked about examples/llama-eval/README.md e2b7c24932131f5d
+t60 3 59985 tokens, 19 documents, asked about docs/preset.md 35aec7a1b5988aa4
