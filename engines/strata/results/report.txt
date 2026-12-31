@@ -1,0 +1,214 @@
+STARTS OF THE ENGINE with 100 replies or more of at least 100 tokens. One token written: a request that joined others.
+
+start  version  replies  one token  ms per step  tokens per s  tokens per step  drafted per step
+2       0.1.89      370         37         13.0            96             1.23              0.49
+3       0.1.89      108          0          8.4           139             1.15              0.45
+8       0.1.93      454        392         11.7           104             1.19              0.49
+16      0.1.94     1383        618         10.7           128             1.30              0.75
+20      0.1.94     7444       4040         11.0           118             1.29              0.70
+21      0.1.94    12049        196          8.6           154             1.28              0.62
+29      0.1.94      513          3         13.5           100             1.27              0.59
+
+HOW MUCH A TOKEN READS, start 21: tokens per layer that looks back, for every token that went through the model.
+The end of a prompt goes through steps like these too and is counted, so it is a little above the most that is possible, 2051.
+
+tokens in the chat   replies  tokens read  of the chat  from main memory
+5 to 15 thousand         129         2076        17.0%              0.3%
+20 to 30 thousand       1060         2070         8.2%              0.2%
+40 to 50 thousand       1220         2070         4.6%              0.7%
+60 to 70 thousand       1181         2070         3.2%              1.8%
+80 to 90 thousand       1278         2068         2.4%              2.9%
+100 to 110 thousand     1277         2070         2.0%              3.4%
+120 to 130 thousand       20         2110         1.7%              5.0%
+
+A STEP OF A REPLY, start 21: 12782 replies of 20 tokens or more, 12561 kept, 26 in chats below 2051 tokens; usual distance 0.07 ms
+
+ms                                                              95% range
+a step, whatever the chat                            7.05    6.96 to 7.17
+once per reply                                      -4.93  -5.35 to -4.52
+each drafted token                                   1.13    1.12 to 1.14
+reading the chosen tokens                            0.16    0.00 to 0.31
+the search, whatever the length                      0.06    0.00 to 0.14
+growth from 2 to 20 thousand, per 100000 tokens      1.22    0.94 to 1.52
+growth from 20 to 40 thousand, per 100000 tokens     0.31    0.24 to 0.38
+growth from 40 to 60 thousand, per 100000 tokens     0.55    0.50 to 0.61
+growth from 60 to 80 thousand, per 100000 tokens     0.62    0.56 to 0.67
+growth from 80 to 100 thousand, per 100000 tokens    0.69    0.64 to 0.75
+growth from 100 to 140 thousand, per 100000 tokens   0.82    0.73 to 0.92
+growth for a drafted token, per 100000 tokens        0.07    0.05 to 0.09
+fetching, per MiB                                    0.09    0.08 to 0.09
+
+WHERE THE TIME OF A STEP GOES, start 21, ms, by chat length, at the drafts and fetches these replies had.
+Two numbers: drafted tokens cost nothing for it, or as much as the first token of a step.
+
+tokens in the chat   replies  step       reading  search, fixed  search, growing  fetching  all of it
+8 to 12 thousand          70  8.24  0.16 to 0.28   0.06 to 0.10             0.11      0.10    5 to 7%
+28 to 32 thousand        491  8.49  0.16 to 0.30   0.06 to 0.11             0.27      0.01    6 to 8%
+55 to 65 thousand       1232  8.69  0.16 to 0.30   0.06 to 0.10             0.43      0.06   8 to 10%
+95 to 105 thousand      1353  9.04  0.16 to 0.30   0.06 to 0.11             0.72      0.11  12 to 14%
+115 to 125 thousand      140  9.06  0.16 to 0.27   0.06 to 0.10             0.86      0.14  13 to 15%
+
+A STEP OF A REPLY, start 20: 8781 replies of 20 tokens or more, 8613 kept, 14 in chats below 2051 tokens; usual distance 0.68 ms
+
+ms                                                                95% range
+a step, whatever the chat                             9.29    8.87 to 10.06
+once per reply                                      -13.28  -17.14 to -9.47
+each drafted token                                    0.31     0.16 to 0.48
+reading the chosen tokens                             0.64     0.00 to 1.31
+the search, whatever the length                       0.16     0.00 to 0.85
+growth from 2 to 20 thousand, per 100000 tokens       2.71     1.38 to 3.63
+growth from 20 to 40 thousand, per 100000 tokens      0.00     0.00 to 0.98
+growth from 40 to 60 thousand, per 100000 tokens      0.11     0.00 to 0.91
+growth from 60 to 80 thousand, per 100000 tokens      0.72     0.00 to 1.39
+growth from 80 to 100 thousand, per 100000 tokens     0.00     0.00 to 0.68
+growth from 100 to 140 thousand, per 100000 tokens    0.00     0.00 to 1.10
+growth for a drafted token, per 100000 tokens         0.50     0.26 to 0.69
+fetching, per MiB                                     0.04     0.04 to 0.05
+
+WHERE THE TIME OF A STEP GOES, start 20, ms, by chat length, at the drafts and fetches these replies had.
+Two numbers: drafted tokens cost nothing for it, or as much as the first token of a step.
+
+tokens in the chat   replies   step       reading  search, fixed  search, growing  fetching  all of it
+8 to 12 thousand        1153  10.51  0.64 to 0.84   0.16 to 0.16             0.24      0.07  11 to 13%
+28 to 32 thousand        255  10.94  0.64 to 0.97   0.16 to 0.16             0.65      0.03  13 to 16%
+55 to 65 thousand        685  11.13  0.64 to 0.94   0.16 to 0.16             0.81      0.04  15 to 17%
+95 to 105 thousand       605  11.57  0.64 to 0.95   0.16 to 0.16             1.17      0.09  18 to 20%
+115 to 125 thousand       40  11.64  0.64 to 0.87   0.16 to 0.16             1.09      0.26  19 to 21%
+
+A STEP OF A REPLY, start 16: 1612 replies of 20 tokens or more, 1538 kept, 12 in chats below 2051 tokens; usual distance 0.40 ms
+
+ms                                                               95% range
+a step, whatever the chat                            9.03     8.50 to 9.35
+once per reply                                      -8.17  -12.54 to -4.03
+each drafted token                                   0.28     0.12 to 0.40
+reading the chosen tokens                            0.00     0.00 to 0.67
+the search, whatever the length                      0.42     0.00 to 0.93
+growth from 2 to 20 thousand, per 100000 tokens      1.74     0.00 to 3.41
+growth from 20 to 40 thousand, per 100000 tokens     2.43     1.03 to 3.96
+growth from 40 to 60 thousand, per 100000 tokens     1.38     0.13 to 2.71
+growth from 60 to 80 thousand, per 100000 tokens     0.65     0.00 to 1.93
+growth from 80 to 100 thousand, per 100000 tokens    0.82     0.00 to 1.88
+growth from 100 to 140 thousand, per 100000 tokens   1.93     0.33 to 3.86
+growth for a drafted token, per 100000 tokens        0.09     0.00 to 0.30
+fetching, per MiB                                    0.05     0.03 to 0.06
+
+WHERE THE TIME OF A STEP GOES, start 16, ms, by chat length, at the drafts and fetches these replies had.
+Two numbers: drafted tokens cost nothing for it, or as much as the first token of a step.
+
+tokens in the chat  replies   step       reading  search, fixed  search, growing  fetching  all of it
+8 to 12 thousand        305   9.79  0.00 to 0.00   0.42 to 0.60             0.13      0.07    6 to 8%
+28 to 32 thousand        38  10.25  0.00 to 0.00   0.42 to 0.68             0.58      0.02  10 to 13%
+55 to 65 thousand       160  10.89  0.00 to 0.00   0.42 to 0.75             1.13      0.05  15 to 18%
+95 to 105 thousand      125  11.29  0.00 to 0.00   0.42 to 0.74             1.48      0.09  18 to 20%
+
+WHAT EACH METHOD COULD WIN, before its own cost, as a share of a step at 95000 to 105000 tokens. Best estimate without and
+with what drafted tokens may cost for it, in brackets the 95% range around both.
+
+method                                               start 21               start 20               start 16
+a quarter of the chosen tokens is read      1 to 2% (0 to 5%)     4 to 6% (0 to 10%)      0 to 0% (0 to 7%)
+a quarter of the chat is searched           6 to 6% (5 to 6%)      8 to 8% (6 to 9%)   10 to 10% (8 to 12%)
+no search, chance alone chooses            9 to 9% (8 to 11%)   11 to 11% (9 to 19%)  17 to 20% (12 to 25%)
+nothing is fetched from main memory         1 to 1% (1 to 1%)      1 to 1% (1 to 1%)      1 to 1% (1 to 1%)
+the first, the third and the fourth     11 to 13% (10 to 14%)  16 to 18% (11 to 22%)  18 to 20% (14 to 25%)
+all of looking back that the log shows  12 to 14% (10 to 16%)  18 to 20% (11 to 25%)  18 to 20% (14 to 25%)
+
+The same in ms per step
+
+method                                                     start 21                     start 20                     start 16
+a quarter of the chosen tokens is read  0.12 to 0.22 (0.00 to 0.44)  0.48 to 0.72 (0.00 to 1.17)  0.00 to 0.00 (0.00 to 0.81)
+a quarter of the chat is searched       0.54 to 0.54 (0.50 to 0.58)  0.88 to 0.88 (0.72 to 1.01)  1.11 to 1.11 (0.93 to 1.31)
+no search, chance alone chooses         0.77 to 0.82 (0.70 to 0.97)  1.33 to 1.33 (1.09 to 2.21)  1.90 to 2.22 (1.38 to 2.78)
+nothing is fetched from main memory     0.11 to 0.11 (0.11 to 0.12)  0.09 to 0.09 (0.07 to 0.10)  0.09 to 0.09 (0.06 to 0.12)
+the first, the third and the fourth     1.00 to 1.16 (0.92 to 1.29)  1.89 to 2.13 (1.30 to 2.52)  1.99 to 2.31 (1.62 to 2.86)
+all of looking back that the log shows  1.04 to 1.23 (0.92 to 1.44)  2.05 to 2.37 (1.30 to 2.90)  1.99 to 2.31 (1.62 to 2.86)
+
+WHAT EACH METHOD COULD WIN, before its own cost, as a share of a step at 28000 to 32000 tokens. Best estimate without and
+with what drafted tokens may cost for it, in brackets the 95% range around both.
+
+method                                            start 21              start 20              start 16
+a quarter of the chosen tokens is read   1 to 3% (0 to 5%)    4 to 7% (0 to 11%)     0 to 0% (0 to 7%)
+a quarter of the chat is searched        2 to 2% (2 to 3%)     4 to 4% (3 to 6%)     4 to 4% (2 to 6%)
+no search, chance alone chooses          4 to 4% (3 to 6%)    7 to 7% (5 to 16%)  10 to 12% (5 to 18%)
+nothing is fetched from main memory      0 to 0% (0 to 0%)     0 to 0% (0 to 0%)     0 to 0% (0 to 0%)
+the first, the third and the fourth      5 to 7% (5 to 9%)  12 to 14% (7 to 18%)  10 to 13% (6 to 18%)
+all of looking back that the log shows  6 to 8% (5 to 11%)  13 to 16% (7 to 21%)  10 to 13% (6 to 18%)
+
+The same in ms per step
+
+method                                                     start 21                     start 20                     start 16
+a quarter of the chosen tokens is read  0.12 to 0.22 (0.00 to 0.44)  0.48 to 0.73 (0.00 to 1.18)  0.00 to 0.00 (0.00 to 0.75)
+a quarter of the chat is searched       0.20 to 0.20 (0.16 to 0.24)  0.49 to 0.49 (0.30 to 0.61)  0.44 to 0.44 (0.25 to 0.63)
+no search, chance alone chooses         0.33 to 0.37 (0.26 to 0.52)  0.81 to 0.81 (0.56 to 1.67)  1.01 to 1.27 (0.49 to 1.85)
+nothing is fetched from main memory     0.01 to 0.01 (0.01 to 0.02)  0.03 to 0.03 (0.02 to 0.03)  0.02 to 0.02 (0.01 to 0.03)
+the first, the third and the fourth     0.46 to 0.61 (0.38 to 0.75)  1.31 to 1.56 (0.74 to 1.92)  1.03 to 1.29 (0.66 to 1.87)
+all of looking back that the log shows  0.50 to 0.69 (0.38 to 0.90)  1.47 to 1.80 (0.74 to 2.31)  1.03 to 1.29 (0.66 to 1.87)
+
+A CHAT OF 500000 TOKENS, start 21: if the search goes on growing as from 100000 to 128000 tokens and nothing more is fetched,
+a step takes 12.5 ms, and the search 4.3 of them (34%).
+
+NO FIT AT ALL, start 21: median ms per step (replies), among replies with nearly the same number of drafted tokens per step.
+Replies of 20 to 99 tokens stand by themselves, because most replies in short chats are short.
+
+tokens in the chat   short, 0.2 to 0.4 drafted  0.2 to 0.4 drafted  0.4 to 0.6 drafted  0.6 to 0.8 drafted
+0 to 2 thousand                      7.48 (13)                   .                   .                   .
+2 to 8 thousand                              .                   .            7.84 (7)            8.19 (7)
+8 to 20 thousand                             .           7.83 (46)           8.07 (53)          8.26 (100)
+20 to 32 thousand                     7.90 (7)          7.83 (145)          8.08 (220)          8.30 (274)
+45 to 55 thousand                     7.97 (5)          7.95 (174)          8.20 (192)          8.44 (186)
+70 to 80 thousand                            .          8.14 (201)          8.39 (175)          8.63 (168)
+95 to 105 thousand                           .          8.35 (218)          8.60 (169)          8.87 (181)
+115 to 130 thousand                          .           8.58 (22)           8.85 (26)           9.08 (17)
+
+SAME LENGTH, DIFFERENT FETCHES, start 21: median ms per step without the drafts (replies). No fit but for the drafts.
+
+tokens in the chat   0 to 0.1 MiB  0.1 to 0.4 MiB  0.4 to 1 MiB  1 to 2 MiB  2 to 6 MiB
+4 to 20 thousand       7.48 (187)      7.49 (120)     7.52 (65)   7.46 (23)           .
+20 to 30 thousand      7.51 (716)      7.52 (257)     7.55 (82)   7.61 (35)           .
+30 to 40 thousand      7.53 (875)      7.58 (408)     7.59 (46)           .           .
+40 to 50 thousand      7.57 (193)      7.61 (869)    7.64 (208)   7.73 (14)           .
+50 to 60 thousand       7.61 (21)      7.66 (583)    7.69 (533)   7.76 (75)           .
+60 to 70 thousand               .      7.73 (276)    7.75 (741)  7.83 (208)   7.93 (15)
+70 to 80 thousand               .      7.79 (166)    7.82 (660)  7.87 (342)   7.98 (37)
+80 to 90 thousand               .       7.85 (95)    7.89 (583)  7.95 (520)  8.06 (108)
+90 to 100 thousand              .       7.92 (71)    7.95 (525)  8.02 (602)  8.13 (179)
+100 to 110 thousand             .       8.02 (42)    8.04 (452)  8.09 (642)  8.20 (224)
+110 to 120 thousand             .       8.07 (26)    8.10 (270)  8.16 (387)  8.27 (147)
+
+GROWTH INSIDE SINGLE CONVERSATIONS: every conversation compared with itself only, so that different kinds of chats
+at different lengths cannot look like growth. At least 5 replies of 100 tokens over 10000 tokens or more.
+
+start  version  conversations  replies  growth, ms per 100000 tokens      95% range  fetch, ms per MiB  ms per draft  usual distance
+2       0.1.89             12      300                          0.41  -0.07 to 0.94               0.48          0.35            0.62
+8       0.1.93              9      152                          2.06   0.93 to 3.23               0.08          0.35            0.55
+16      0.1.94             28      880                          0.68   0.46 to 0.97               0.23          0.23            0.29
+20      0.1.94            226     4628                          0.98   0.82 to 1.16               0.21          0.36            0.39
+21      0.1.94            384    11585                          0.55   0.52 to 0.58               0.13          1.11            0.10
+29      0.1.94             19      494                          0.26  -0.24 to 0.86               0.39          2.05            0.60
+
+READING A PROMPT, start 21: 824 prompts with 8000 new tokens or more, 806 kept; usual distance 3.4%
+
+place in the text    ms per 1000 tokens   95% range  tokens per s
+a long prompt, once              603 ms  586 to 619              
+0 to 10 thousand                    140  132 to 151          7161
+10 to 20 thousand                   123  118 to 128          8129
+20 to 33 thousand                   115  113 to 118          8673
+33 to 50 thousand                   127  125 to 129          7874
+50 to 70 thousand                   133  132 to 135          7495
+70 to 90 thousand                   142  140 to 144          7043
+90 to 131 thousand                  157  155 to 160          6354
+
+30 thousand tokens in one go: 4.4 s. It gets slower towards the end: 0.0 s of that (0%) beside the fastest part, 0.2 s (5%) if the slowdown begins with the first token
+60 thousand tokens in one go: 8.2 s. It gets slower towards the end: 0.4 s of that (5%) beside the fastest part, 0.9 s (10%) if the slowdown begins with the first token
+100 thousand tokens in one go: 14.0 s. It gets slower towards the end: 1.5 s of that (11%) beside the fastest part, 2.4 s (17%) if the slowdown begins with the first token
+130 thousand tokens in one go: 18.7 s. It gets slower towards the end: 2.8 s of that (15%) beside the fastest part, 4.0 s (22%) if the slowdown begins with the first token
+
+A TURN WITH 500 TO 1500 NEW TOKENS
+
+tokens before        turns  ms, median
+10 to 30 thousand      301         412
+30 to 50 thousand      463         418
+50 to 70 thousand      393         434
+70 to 90 thousand      389         452
+90 to 110 thousand     400         481
+110 to 130 thousand     85         492
+

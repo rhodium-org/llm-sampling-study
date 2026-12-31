@@ -2,10 +2,10 @@ uid: FND-0006
 type: finding
 status: proposed
 title: Read in full, a prompt already takes time nearly in proportion to its length
-text: 30000 tokens in one go take 4.4 s and 100000 take 14.0 s, because every token
-  searches the whole text but reads only what it chose. Reading gets slower by a
-  third from 26000 to 110000 tokens, and 1.5 of the 14.0 s come from that. Far tokens
-  could win part of these 11%.
+text: '30000 tokens in one go take 4.4 s and 100000 take 14.0 s, because every token
+  searches the whole text but reads only what it chose. Of the 14.0 s, 1.5 to 2.4
+  (11 to 17%) come from the text getting longer: a token at 110000 takes 37% longer
+  than one at 26000. Far tokens could win most of that at best.'
 normative: true
 links:
 - target: INT-0001
@@ -16,5 +16,5 @@ links:
   stamp: sha256:1793db4e05d9c94d79876baa52fdb590829a4f8ad63e9019161cab02c36aea8e
 attrs:
   outcome: contradicts
-  evidence: engines/strata/results/start21.txt
+  evidence: engines/strata/results/report.txt
   origin: ai

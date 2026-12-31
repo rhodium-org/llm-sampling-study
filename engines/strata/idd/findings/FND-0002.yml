@@ -19,5 +19,5 @@ links:
   stamp: sha256:36d4027f13e45dda42ff944f69de428d6be1f0c0efa66ddd82d5f450103f179a
 attrs:
   outcome: contradicts
-  evidence: engines/strata/results/start21.txt
+  evidence: engines/strata/results/report.txt
   origin: ai

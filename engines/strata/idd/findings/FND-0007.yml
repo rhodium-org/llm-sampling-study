@@ -3,9 +3,9 @@ type: finding
 status: proposed
 title: Exact settings may win the same part of reading a prompt
 text: 'The slowdown is searching and copying from main memory, and the log gives
-  only the sum. The engine has settings against both that change no reply: more of
-  the chat on the card, copying ahead, and a search in two passes. None was timed
-  here.'
+  only the sum. The engine has settings against both that should change no reply:
+  the whole chat on the card, copying ahead, and a search in two passes. None was
+  tried here.'
 normative: true
 links:
 - target: INT-0001
