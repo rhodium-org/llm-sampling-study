@@ -1,0 +1,47 @@
+== 20:15:45 timing_split.sh
+
+# the original engine, a chat of 11992 tokens | 20:16:05 | NVIDIA GeForce RTX 2060, 60, 300 MHz, 0 %, 0 MiB
+[load] Qwen2.5-7B-Instruct-1M-Q4_K_M.gguf | arch=Qwen2 | L=28 D=3584 H=28/4 HD=128 V=152064 | MoE=0x0 | ctx=12024
+[load] Ready in 10.69s | Layers: 28 GPU, 0 RAM, 0 NVMe | VRAM allocated: 5132.6 MiB | RAM weights: 0 MiB + arenas 0 MiB + CPU KV 0 MiB | Trunk: 4369.2 MB/tok
+[load] Total ready (with prewarm+graphs) in 10.69s
+at normal 0 1000 1 22.52
+at normal 0 1000 2 22.50
+at normal 0 6000 1 55.18
+at normal 0 6000 2 54.76
+read 0 11991 184.60 normal | 101 80 65 55 48
+normal 0 11992 95.51 24 24 
+normal 0 11992 93.61 24 24 
+
+# the ways in turns | 20:19:49 | NVIDIA GeForce RTX 2060, 68, 300 MHz, 0 %, 0 MiB
+[load] Qwen2.5-7B-Instruct-1M-Q4_K_M.gguf | arch=Qwen2 | L=28 D=3584 H=28/4 HD=128 V=152064 | MoE=0x0 | ctx=12024
+[load] Ready in 10.38s | Layers: 28 GPU, 0 RAM, 0 NVMe | VRAM allocated: 5132.6 MiB | RAM weights: 0 MiB + arenas 0 MiB + CPU KV 0 MiB | Trunk: 4369.2 MB/tok
+[load] Total ready (with prewarm+graphs) in 10.38s
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.52 s
+at normal 0 1000 1 22.53
+at shared 0 1000 1 17.02
+at shared+b0.25 0 1000 1 16.99
+at normal 0 1000 2 22.56
+at shared 0 1000 2 17.03
+at shared+b0.25 0 1000 2 16.98
+at normal 0 6000 1 54.85
+at shared 0 6000 1 18.19
+at shared+b0.25 0 6000 1 17.38
+at normal 0 6000 2 55.11
+at shared 0 6000 2 18.20
+at shared+b0.25 0 6000 2 17.36
+read 0 11991 117.32 shared+far1024 | 110 102 100 101 99
+work read 0 Attention   : shared reads in 17 of 375 passes | far tokens: 358 of 375 batches read 26.3% of the past
+normal 0 11992 93.73 24 24 
+text normal 0 "Based on the information provided in the document, here are the answers to the questions:\u000a\u000a1. **Who operates the blue"
+work shared 0 Attention   : shared reads in 24 of 24 passes
+shared 0 11992 19.62 24 24 
+text shared 0 "Based on the information provided in the document, here are the answers to the questions:\u000a\u000a1. **Who operates the blue"
+work shared+b0.25 0 Attention   : shared reads in 0 of 24 passes | blocks: 28.2% of the past read for 24 tokens, 1 of them in full, choosing took 0.25 ms per token
+shared+b0.25 0 11992 17.63 23 24 
+text shared+b0.25 0 "Based on the information provided in the document, here are the answers to your questions:\u000a\u000a1. **Who operates the blue"
+normal 0 11992 93.88 24 24 
+shared 0 11992 19.60 24 24 
+shared+b0.25 0 11992 17.63 23 24 
+
+# end | 20:22:32 | NVIDIA GeForce RTX 2060, 68, 300 MHz, 0 %, 0 MiB
+== done 20:22:32

@@ -1,0 +1,330 @@
+== 19:55:22 timing.sh of 6ed4d0f
+
+# the attention alone: median, tenth percentile, smallest, ms for all 28 layers | 19:55:42 | NVIDIA GeForce RTX 2060, 45, 300 MHz, 405 MHz, 0 %, 0 MiB
+NVIDIA GeForce RTX 2060 | 28 layers, 12 query heads on 2 key heads, 128 values each
+  1000 tokens before,  1 at once  original         6.153    6.145    6.137
+  1000 tokens before,  1 at once  shared           0.468    0.466    0.461
+  1000 tokens before,  1 at once  blocks 100.0%     0.487    0.484    0.482
+  1000 tokens before,  1 at once  blocks 25.0%     0.450    0.441    0.439
+  1000 tokens before,  1 at once  blocks 12.5%     0.438    0.431    0.428
+  1000 tokens before, 16 at once  original         6.910    6.855    6.830
+  1000 tokens before, 16 at once  shared           1.423    1.420    1.416
+  6000 tokens before,  1 at once  original        36.751   36.743   36.740
+  6000 tokens before,  1 at once  shared           0.800    0.798    0.794
+  6000 tokens before,  1 at once  blocks 100.0%     0.880    0.873    0.870
+  6000 tokens before,  1 at once  blocks 25.0%     0.554    0.546    0.543
+  6000 tokens before,  1 at once  blocks 12.5%     0.476    0.473    0.471
+  6000 tokens before, 16 at once  original        41.090   40.967   40.962
+  6000 tokens before, 16 at once  shared           5.521    5.474    5.349
+  6000 tokens before, 16 at once  far 1024         2.434    2.410    2.378
+ 30000 tokens before,  1 at once  original       184.558  184.541  184.541
+ 30000 tokens before,  1 at once  shared           2.997    2.991    2.985
+ 30000 tokens before,  1 at once  blocks 100.0%     3.360    3.354    3.348
+ 30000 tokens before,  1 at once  blocks 25.0%     1.190    1.182    1.171
+ 30000 tokens before,  1 at once  blocks 12.5%     0.704    0.701    0.698
+ 30000 tokens before, 16 at once  original       207.215  206.922  206.922
+ 30000 tokens before, 16 at once  shared          25.984   25.818   25.651
+ 30000 tokens before, 16 at once  far 1024         2.448    2.406    2.295
+ 60000 tokens before,  1 at once  original       368.910  368.860  368.860
+ 60000 tokens before,  1 at once  shared           5.772    5.760    5.751
+ 60000 tokens before,  1 at once  blocks 100.0%     6.538    6.525    6.516
+ 60000 tokens before,  1 at once  blocks 25.0%     1.885    1.881    1.878
+ 60000 tokens before,  1 at once  blocks 12.5%     1.161    1.153    1.150
+ 60000 tokens before, 16 at once  original       434.797  434.408  434.408
+ 60000 tokens before, 16 at once  shared          51.765   51.341   51.220
+ 60000 tokens before, 16 at once  far 1024         2.466    2.440    2.409
+120000 tokens before,  1 at once  original       742.806  742.744  742.744
+120000 tokens before,  1 at once  shared          11.266   11.250   11.229
+120000 tokens before,  1 at once  blocks 100.0%    12.829   12.813   12.796
+120000 tokens before,  1 at once  blocks 25.0%     3.461    3.454    3.447
+120000 tokens before,  1 at once  blocks 12.5%     1.897    1.892    1.887
+120000 tokens before, 16 at once  original       902.805  901.907  901.907
+120000 tokens before, 16 at once  shared         104.164  103.196  103.124
+120000 tokens before, 16 at once  far 1024         2.468    2.436    2.355
+
+# the original engine: a chat of 29983 tokens | 19:56:50 | NVIDIA GeForce RTX 2060, 57, 300 MHz, 405 MHz, 0 %, 0 MiB
+attn 50 0.30 0.42
+at normal 1 50 1 4.88
+at normal 1 50 2 4.87
+attn 1000 6.30 7.02
+at normal 1 1000 1 10.83
+at normal 1 1000 2 10.86
+attn 6000 37.51 42.46
+at normal 1 6000 1 42.06
+at normal 1 6000 2 42.04
+attn 12000 75.32 86.44
+at normal 1 12000 1 79.81
+at normal 1 12000 2 79.80
+attn 20000 125.40 150.59
+at normal 1 20000 1 129.90
+at normal 1 20000 2 129.87
+read 1 29982 271.55 normal | 303 166 111 84 67
+attn 29982 187.93 227.85
+normal 1 29983 192.39 48 48 
+normal 1 29983 192.34 48 48 
+
+# whole tokens and batches of a prompt, the ways in turns, three rounds | 20:02:40 | NVIDIA GeForce RTX 2060, 65, 300 MHz, 405 MHz, 0 %, 0 MiB
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+at normal 1 50 1 5.07
+batch normal 1 50 1 31.1 16
+at shared 1 50 1 4.84
+batch shared 1 50 1 31.3 16
+at b1 1 50 1 4.88
+batch b1 1 50 1 30.9 16
+at b0.25 1 50 1 4.90
+batch b0.25 1 50 1 31.4 16
+at b0.125 1 50 1 4.90
+batch b0.125 1 50 1 31.2 16
+at shared+far1024 1 50 1 4.86
+batch shared+far1024 1 50 1 31.5 16
+at normal 1 50 2 4.96
+batch normal 1 50 2 31.2 16
+at shared 1 50 2 4.87
+batch shared 1 50 2 31.7 16
+at b1 1 50 2 4.91
+batch b1 1 50 2 31.2 16
+at b0.25 1 50 2 4.90
+batch b0.25 1 50 2 31.2 16
+at b0.125 1 50 2 4.89
+batch b0.125 1 50 2 31.6 16
+at shared+far1024 1 50 2 4.85
+batch shared+far1024 1 50 2 31.6 16
+at normal 1 50 3 4.95
+batch normal 1 50 3 31.2 16
+at shared 1 50 3 4.85
+batch shared 1 50 3 31.7 16
+at b1 1 50 3 4.90
+batch b1 1 50 3 31.2 16
+at b0.25 1 50 3 4.89
+batch b0.25 1 50 3 31.2 16
+at b0.125 1 50 3 4.91
+batch b0.125 1 50 3 31.4 16
+at shared+far1024 1 50 3 4.87
+batch shared+far1024 1 50 3 31.7 16
+at normal 1 1000 1 10.89
+batch normal 1 1000 1 37.8 16
+at shared 1 1000 1 4.92
+batch shared 1 1000 1 32.4 16
+at b1 1 1000 1 4.98
+batch b1 1 1000 1 38.0 16
+at b0.25 1 1000 1 4.95
+batch b0.25 1 1000 1 37.9 16
+at b0.125 1 1000 1 4.95
+batch b0.125 1 1000 1 37.9 16
+at shared+far1024 1 1000 1 4.91
+batch shared+far1024 1 1000 1 32.4 16
+at normal 1 1000 2 10.91
+batch normal 1 1000 2 37.9 16
+at shared 1 1000 2 4.94
+batch shared 1 1000 2 32.4 16
+at b1 1 1000 2 4.97
+batch b1 1 1000 2 38.1 16
+at b0.25 1 1000 2 4.96
+batch b0.25 1 1000 2 38.0 16
+at b0.125 1 1000 2 4.95
+batch b0.125 1 1000 2 38.1 16
+at shared+far1024 1 1000 2 4.92
+batch shared+far1024 1 1000 2 32.9 16
+at normal 1 1000 3 10.97
+batch normal 1 1000 3 38.1 16
+at shared 1 1000 3 4.95
+batch shared 1 1000 3 32.8 16
+at b1 1 1000 3 4.98
+batch b1 1 1000 3 38.6 16
+at b0.25 1 1000 3 4.95
+batch b0.25 1 1000 3 38.1 16
+at b0.125 1 1000 3 4.95
+batch b0.125 1 1000 3 38.2 16
+at shared+far1024 1 1000 3 4.94
+batch shared+far1024 1 1000 3 32.6 16
+at normal 1 6000 1 42.23
+batch normal 1 6000 1 73.9 16
+at shared 1 6000 1 5.27
+batch shared 1 6000 1 36.9 16
+at b1 1 6000 1 5.39
+batch b1 1 6000 1 74.4 16
+at b0.25 1 6000 1 5.06
+batch b0.25 1 6000 1 74.0 16
+at b0.125 1 6000 1 5.01
+batch b0.125 1 6000 1 74.2 16
+at shared+far1024 1 6000 1 5.28
+batch shared+far1024 1 6000 1 34.0 16
+at normal 1 6000 2 42.25
+batch normal 1 6000 2 73.8 16
+at shared 1 6000 2 5.25
+batch shared 1 6000 2 36.9 16
+at b1 1 6000 2 5.39
+batch b1 1 6000 2 74.8 16
+at b0.25 1 6000 2 5.06
+batch b0.25 1 6000 2 74.0 16
+at b0.125 1 6000 2 5.03
+batch b0.125 1 6000 2 74.0 16
+at shared+far1024 1 6000 2 5.27
+batch shared+far1024 1 6000 2 34.0 16
+at normal 1 6000 3 42.26
+batch normal 1 6000 3 73.8 16
+at shared 1 6000 3 5.25
+batch shared 1 6000 3 37.2 16
+at b1 1 6000 3 5.40
+batch b1 1 6000 3 74.3 16
+at b0.25 1 6000 3 5.04
+batch b0.25 1 6000 3 74.4 16
+at b0.125 1 6000 3 5.00
+batch b0.125 1 6000 3 76.4 16
+at shared+far1024 1 6000 3 5.26
+batch shared+far1024 1 6000 3 34.8 16
+at normal 1 12000 1 80.31
+batch normal 1 12000 1 117.1 16
+at shared 1 12000 1 5.88
+batch shared 1 12000 1 43.8 16
+at b1 1 12000 1 6.07
+batch b1 1 12000 1 123.1 16
+at b0.25 1 12000 1 5.23
+batch b0.25 1 12000 1 123.4 16
+at b0.125 1 12000 1 5.16
+batch b0.125 1 12000 1 123.0 16
+at shared+far1024 1 12000 1 5.95
+batch shared+far1024 1 12000 1 36.4 16
+at normal 1 12000 2 80.31
+batch normal 1 12000 2 117.1 16
+at shared 1 12000 2 5.84
+batch shared 1 12000 2 43.4 16
+at b1 1 12000 2 6.13
+batch b1 1 12000 2 121.2 16
+at b0.25 1 12000 2 5.17
+batch b0.25 1 12000 2 121.3 16
+at b0.125 1 12000 2 5.11
+batch b0.125 1 12000 2 122.3 16
+at shared+far1024 1 12000 2 5.87
+batch shared+far1024 1 12000 2 35.5 16
+at normal 1 12000 3 80.30
+batch normal 1 12000 3 117.3 16
+at shared 1 12000 3 5.83
+batch shared 1 12000 3 43.1 16
+at b1 1 12000 3 6.05
+batch b1 1 12000 3 119.4 16
+at b0.25 1 12000 3 5.18
+batch b0.25 1 12000 3 120.0 16
+at b0.125 1 12000 3 5.11
+batch b0.125 1 12000 3 120.9 16
+at shared+far1024 1 12000 3 5.92
+batch shared+far1024 1 12000 3 35.8 16
+at normal 1 20000 1 130.69
+batch normal 1 20000 1 175.3 16
+at shared 1 20000 1 6.63
+batch shared 1 20000 1 51.8 16
+at b1 1 20000 1 7.04
+batch b1 1 20000 1 179.5 16
+at b0.25 1 20000 1 5.54
+batch b0.25 1 20000 1 178.8 16
+at b0.125 1 20000 1 5.31
+batch b0.125 1 20000 1 181.0 16
+at shared+far1024 1 20000 1 6.76
+batch shared+far1024 1 20000 1 36.6 16
+at normal 1 20000 2 130.60
+batch normal 1 20000 2 175.1 16
+at shared 1 20000 2 6.61
+batch shared 1 20000 2 51.3 16
+at b1 1 20000 2 6.90
+batch b1 1 20000 2 177.5 16
+at b0.25 1 20000 2 5.44
+batch b0.25 1 20000 2 178.8 16
+at b0.125 1 20000 2 5.23
+batch b0.125 1 20000 2 182.2 16
+at shared+far1024 1 20000 2 6.73
+batch shared+far1024 1 20000 2 36.8 16
+at normal 1 20000 3 130.53
+batch normal 1 20000 3 173.9 16
+at shared 1 20000 3 6.55
+batch shared 1 20000 3 49.7 16
+at b1 1 20000 3 6.90
+batch b1 1 20000 3 174.2 16
+at b0.25 1 20000 3 5.44
+batch b0.25 1 20000 3 176.2 16
+at b0.125 1 20000 3 5.23
+batch b0.125 1 20000 3 176.3 16
+at shared+far1024 1 20000 3 6.69
+batch shared+far1024 1 20000 3 34.0 16
+read 1 29982 88.18 shared | 465 388 336 302 271
+work read 1 Attention   : shared reads in 624 of 624 passes
+batch normal 1 29982 1 251.1 16
+normal 1 29983 193.59 48 48 
+work shared 1 Attention   : shared reads in 48 of 48 passes
+batch shared 1 29982 1 60.4 16
+shared 1 29983 7.49 48 48 
+work b1 1 Attention   : blocks: 100.0% of the past read for 48 tokens, 48 of them in full, choosing took 0.23 ms per token
+batch b1 1 29982 1 255.0 16
+b1 1 29983 8.09 47 48 
+work b0.25 1 Attention   : blocks: 26.6% of the past read for 48 tokens, 1 of them in full, choosing took 0.29 ms per token
+batch b0.25 1 29982 1 257.3 16
+b0.25 1 29983 5.81 46 48 
+work b0.125 1 Attention   : blocks: 14.4% of the past read for 48 tokens, 1 of them in full, choosing took 0.23 ms per token
+batch b0.125 1 29982 1 260.0 16
+b0.125 1 29983 5.47 47 48 
+work shared+far1024 1 Attention   : shared reads in 48 of 48 passes | far tokens: 0 of 0 batches read 0.0% of the past
+batch shared+far1024 1 29982 1 36.5 16
+shared+far1024 1 29983 7.63 48 48 
+batch normal 1 29982 2 244.6 16
+normal 1 29983 193.46 45 48 
+batch shared 1 29982 2 57.9 16
+shared 1 29983 7.48 48 48 
+batch b1 1 29982 2 244.9 16
+b1 1 29983 7.93 47 48 
+batch b0.25 1 29982 2 245.1 16
+b0.25 1 29983 5.63 46 48 
+batch b0.125 1 29982 2 246.7 16
+b0.125 1 29983 5.27 47 48 
+batch shared+far1024 1 29982 2 34.1 16
+shared+far1024 1 29983 7.49 48 48 
+batch normal 1 29982 3 244.3 16
+normal 1 29983 192.42 45 48 
+batch shared 1 29982 3 58.0 16
+shared 1 29983 7.47 48 48 
+batch b1 1 29982 3 245.1 16
+b1 1 29983 7.90 47 48 
+batch b0.25 1 29982 3 244.9 16
+b0.25 1 29983 5.62 46 48 
+batch b0.125 1 29982 3 245.1 16
+b0.125 1 29983 5.25 47 48 
+batch shared+far1024 1 29982 3 34.2 16
+shared+far1024 1 29983 7.46 48 48 
+
+# reading the same chat: shared+far1024 | 20:06:53 | NVIDIA GeForce RTX 2060, 65, 300 MHz, 405 MHz, 0 %, 0 MiB
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+read 1 29982 66.05 shared+far1024 | 474 473 458 444 425
+work read 1 Attention   : shared reads in 336 of 1874 passes | far tokens: 1538 of 1874 batches read 13.4% of the past
+work shared 1 Attention   : shared reads in 8 of 8 passes
+shared 1 29983 7.68 8 8 | 30665 97163 3554 40 3900 419 5185 13719
+
+# reading the same chat: shared+far0 | 20:08:22 | NVIDIA GeForce RTX 2060, 68, 300 MHz, 405 MHz, 0 %, 0 MiB
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+read 1 29982 64.59 shared+far0 | 486 483 466 453 436
+work read 1 Attention   : shared reads in 208 of 1874 passes | far tokens: 1666 of 1874 batches read 8.0% of the past
+work shared 1 Attention   : shared reads in 8 of 8 passes
+shared 1 29983 7.67 8 8 | 30665 9565 3554 40 3900 419 5185 13719
+
+# longer than the model was trained for, for speed only: the long chats of this repository in a row | 20:09:50 | NVIDIA GeForce RTX 2060, 68, 300 MHz, 405 MHz, 0 %, 0 MiB
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+at normal 0 60000 1 380.09
+at shared 0 60000 1 10.27
+at b0.25 0 60000 1 6.47
+at b0.125 0 60000 1 5.72
+at normal 0 60000 2 380.10
+at shared 0 60000 2 10.28
+at b0.25 0 60000 2 6.48
+at b0.125 0 60000 2 5.69
+read 0 120000 274.43 shared+far1024 | 455 437 441 434 420
+work read 0 Attention   : shared reads in 16 of 3750 passes | far tokens: 3734 of 3750 batches read 2.6% of the past
+normal 0 120001 755.53 24 24 
+work shared 0 Attention   : shared reads in 24 of 24 passes
+shared 0 120001 15.82 24 24 
+work b0.25 0 Attention   : blocks: 28.1% of the past read for 24 tokens, 1 of them in full, choosing took 0.76 ms per token
+b0.25 0 120001 8.37 24 24 
+work b0.125 0 Attention   : blocks: 16.2% of the past read for 24 tokens, 1 of them in full, choosing took 0.49 ms per token
+b0.125 0 120001 6.66 24 24 
+normal 0 120001 756.08 24 24 
+shared 0 120001 15.78 24 24 
+b0.25 0 120001 8.30 24 24 
+b0.125 0 120001 6.86 24 24 
+
+# end | 20:15:45 | NVIDIA GeForce RTX 2060, 64, 300 MHz, 405 MHz, 0 %, 0 MiB
