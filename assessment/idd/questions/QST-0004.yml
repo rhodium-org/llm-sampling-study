@@ -1,0 +1,11 @@
+uid: QST-0004
+type: question
+status: proposed
+title: What is left to win in a model with a sparse attention of its own?
+text: Qwen4-35B-A3B finds what it reads with a search that it was trained with. Random
+  blocks would have to replace that search, at a fiftieth of the chat instead of
+  a quarter.
+normative: false
+attrs:
+  origin: ai
+key: 37dfb7b1-5145-479b-94ec-c31eb8763304

@@ -2,7 +2,8 @@ uid: CLM-0006
 type: claim
 status: proposed
 title: With far tokens, the time to read a text grows in proportion to its length
-text: Read in full, it grows with the square.
+text: In a model whose layers all read their whole past, reading a text in full takes
+  a time that grows with the square of its length once the text is long.
 normative: true
 links:
 - target: INT-0001
@@ -13,5 +14,5 @@ links:
   stamp: sha256:f22f392f5d2e83e12742a9944abc57496cf15218e55695160d7d320161890344
 attrs:
   origin: ai
-reviewed: sha256:1793db4e05d9c94d79876baa52fdb590829a4f8ad63e9019161cab02c36aea8e
+reviewed: sha256:9f1da2205720a7c05467d19b7f66ce19a4d076f97fca197671d5c0a5d0e165c9
 key: 27272444-9f47-4607-81c1-33712e22dbf1

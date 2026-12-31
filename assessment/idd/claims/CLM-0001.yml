@@ -2,8 +2,11 @@ uid: CLM-0001
 type: claim
 status: proposed
 title: In long chats, looking back takes most of the time
-text: The time for a token grows evenly with the length of the chat, and nearly all
-  of the growth is attention.
+text: In a model whose layers all read their whole past, the time for a token grows
+  evenly with the length of the chat, and nearly all of the growth is attention.
+rationale: 'Models that choose for themselves what to read, or that have recurrent
+  layers, are different: Qwen4-35B-A3B looks back in 10 of 40 layers and reads about
+  2050 tokens there at any length.'
 normative: true
 links:
 - target: INT-0001
@@ -11,4 +14,5 @@ links:
   stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
 attrs:
   origin: ai
+reviewed: sha256:56184853dfa4c6aa1f46051cb673f280a173509d2f22d7e02474ecd4d25f94f4
 key: a54ec09c-bbad-42fe-a748-5d0d65962b0e
