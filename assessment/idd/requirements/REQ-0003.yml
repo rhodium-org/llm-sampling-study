@@ -2,10 +2,13 @@ uid: REQ-0003
 type: requirement
 status: proposed
 title: Judge complete replies, read blind
-text: By two readers, on facts, meaning and quality, beside replies that differ from
-  the normal ones in rounding only and a hidden copy of the normal ones.
+text: By two readers that are different models or people, each with the replies in
+  an order of its own and without advice from anyone, on facts, meaning and quality,
+  beside replies that differ from the normal ones in rounding only and a hidden copy
+  of the normal ones.
 rationale: Rounding alone changes the wording of many replies. Without that yardstick
-  every change looks like a loss.
+  every change looks like a loss. The same model asked twice agrees with itself almost
+  always, which does not show that its judgement is right.
 normative: true
 links:
 - target: INT-0002
@@ -14,4 +17,5 @@ links:
 attrs:
   priority: must
   origin: ai
+reviewed: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
 key: 92de1efe-e121-4b1e-a852-cdf7094ff734
