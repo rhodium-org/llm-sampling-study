@@ -1,0 +1,19 @@
+uid: FND-0032
+type: finding
+status: proposed
+title: A rarely drawn block with its full weight does more harm than reading nothing
+text: Attention recorded at 29000 tokens, 256 cells read between start and newest,
+  which is as rare as 1024 of 120000. Random blocks from every doubling of the distance
+  that count one over their probability, up to 272 times, give a mean error of 0.133.
+  Reading nothing between gives 0.121, the same blocks counted at most 16 times 0.108.
+  With 1024 cells the limit lowers the error from 0.100 to 0.081. Limits from 4 to
+  64 are better than none in every case. One chat, the 1.5B model, no replies judged.
+normative: true
+links:
+- target: REQ-0020
+  type: answers
+  stamp: sha256:e22b98f3380cd8ec975bb1690c0fc10d84d8fbf94589f530e60b77bd54b64ca7
+attrs:
+  outcome: holds
+  evidence: reading/weights.py, reading/weights.txt
+  origin: ai
