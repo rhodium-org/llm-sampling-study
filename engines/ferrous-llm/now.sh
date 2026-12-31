@@ -1,5 +1,4 @@
 #!/bin/bash
-# what a machine that watches this branch runs at the moment: does the final version write the replies that were judged?
-D=$(dirname "$0"); T=$(mktemp -d); trap 'rm -r "$T"' EXIT; only() { grep -E "^(longb|longd) b0[.0-9]+ [0-9]+ [0-9]+ " | sed -E 's/^(\w+ b0[.0-9]+ [0-9]+ [0-9]+) [0-9.]+ /\1 /' | sort; }
-echo "## same"; bash "$D/same.sh"; SETS="longb longd" bash "$D/replies.sh" | only > "$T/a"; only < "$D/results/replies.txt" > "$T/b"
-wc -l < "$T/a"; cmp "$T/a" "$T/b" && echo "guided blocks: the same replies as in results/replies.txt"
+# the last runs: chats that are still missing in results/reading.txt, one of them once more to see whether another card writes the same
+D=$(dirname "$0"); echo "## same"; bash "$D/same.sh"; echo "## reading"
+WAYS=shared+far4096 SETS=longf:250 bash "$D/reading.sh"; WAYS=shared+far4096 SETS=longc:100 bash "$D/reading.sh"; WAYS=normal SETS=longc:100 FIRST=3 bash "$D/reading.sh"
