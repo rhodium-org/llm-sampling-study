@@ -4,8 +4,9 @@ status: proposed
 title: Every run shows its method at work, on the same texts
 text: gpu/long_texts.sh marks a run NOT AT WORK if the log of a reading with far
   tokens names no batch with lists, or the log of guided blocks no share below one
-  half on the card. mklong120.py prints a checksum of each of the eight texts, and
-  they are the same wherever they are made.
+  half on the card. mklong120.py prints a checksum of each of the eight texts; made
+  with the tokenizer and the system message of the model, they are the same on every
+  machine.
 normative: false
 links:
 - target: REQ-0022

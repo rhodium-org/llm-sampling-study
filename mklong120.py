@@ -2,9 +2,10 @@
 llama.cpp at a fixed commit; no document is in two texts of the same length, and nothing is repeated. In every chat: something the user said at the start, four
 notes hidden at 12, 37, 62 and 87% of the text, the third only understandable with the first, and four statements about one thing at 6, 28, 52 and 76%.
 Questions: all notes; everything about the thing; a message that needs the start; something the documentation says in the middle; the whole text.
-Writes OUT/t120_0.txt ... t60_3.txt, one line per question (number of tokens, tokens) for ASK=1 of llama-attn-cut, and OUT/long120.json. usage: mklong120.py OUT"""
+Writes OUT/t120_0.txt ... t60_3.txt, one line per question (number of tokens, tokens) for ASK=1 of llama-attn-cut, and OUT/long120.json. usage: mklong120.py OUT
+TOKENIZER: of the model that answers. The words are the same for all Qwen2.5 models, the standard system message is not."""
 import hashlib, json, os, random, subprocess, sys; from transformers import AutoTokenizer
-L, OUT, COMMIT = os.environ.get("LLAMA_CPP", "../llama.cpp"), sys.argv[1], "551ee81"; tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "model-15"))
+L, OUT, COMMIT = os.environ.get("LLAMA_CPP", "../llama.cpp"), sys.argv[1], "551ee81"; tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "Qwen/Qwen2.5-7B-Instruct-1M"))
 git = lambda *a: subprocess.run(["git", "-C", L, *a], capture_output=True, text=True, check=True).stdout
 n = lambda t: len(tok(t)["input_ids"])
 SKIP = ("examples/attn-cut/", "examples/output-elim/", "AGENTS.md", "CLAUDE.md", "idd/", ".")

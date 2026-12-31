@@ -10,7 +10,7 @@
    "every 40 seconds",
    "Wednesdays"
   ],
-  "tokens": 120004
+  "tokens": 119994
  },
  {
   "text": "t120_0",
@@ -23,7 +23,7 @@
    "does not sail above three metres of waves",
    "built in Gdansk"
   ],
-  "tokens": 119981
+  "tokens": 119971
  },
  {
   "text": "t120_0",
@@ -37,7 +37,7 @@
    "blue",
    "four-minute speech"
   ],
-  "tokens": 119999
+  "tokens": 119989
  },
  {
   "text": "t120_0",
@@ -49,7 +49,7 @@
    "ClangBuildAnalyzer",
    "1,503.2 s"
   ],
-  "tokens": 120015
+  "tokens": 120005
  },
  {
   "text": "t120_0",
@@ -59,7 +59,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 119983
+  "tokens": 119973
  },
  {
   "text": "t120_1",
@@ -72,7 +72,7 @@
    "Ferrante family",
    "April"
   ],
-  "tokens": 119989
+  "tokens": 120009
  },
  {
   "text": "t120_1",
@@ -85,7 +85,7 @@
    "paid for by a widow",
    "closed at night by a gate"
   ],
-  "tokens": 119966
+  "tokens": 119986
  },
  {
   "text": "t120_1",
@@ -97,7 +97,7 @@
    "heating fails below 6 degrees",
    "under the yellow pot"
   ],
-  "tokens": 119987
+  "tokens": 120007
  },
  {
   "text": "t120_1",
@@ -109,7 +109,7 @@
    "an annotated git tag",
    "LLAMA_BUILD_IS_DEV=OFF"
   ],
-  "tokens": 119994
+  "tokens": 120014
  },
  {
   "text": "t120_1",
@@ -119,7 +119,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 119971
+  "tokens": 119991
  },
  {
   "text": "t120_2",
@@ -132,7 +132,7 @@
    "lent to the school",
    "Mr Adeyemi"
   ],
-  "tokens": 119997
+  "tokens": 119987
  },
  {
   "text": "t120_2",
@@ -145,7 +145,7 @@
    "whistles, taught by students",
    "must not get wet"
   ],
-  "tokens": 119981
+  "tokens": 119971
  },
  {
   "text": "t120_2",
@@ -159,7 +159,7 @@
    "12 pounds",
    "under ten free"
   ],
-  "tokens": 119986
+  "tokens": 119976
  },
  {
   "text": "t120_2",
@@ -171,7 +171,7 @@
    "%llguidance",
    "50 microseconds"
   ],
-  "tokens": 120009
+  "tokens": 119999
  },
  {
   "text": "t120_2",
@@ -181,7 +181,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 119982
+  "tokens": 119972
  },
  {
   "text": "t120_3",
@@ -194,7 +194,7 @@
    "sticks in damp weather",
    "box 23"
   ],
-  "tokens": 119975
+  "tokens": 119965
  },
  {
   "text": "t120_3",
@@ -207,7 +207,7 @@
    "prize in Lyon",
    "chestnut leaves"
   ],
-  "tokens": 119954
+  "tokens": 119944
  },
  {
   "text": "t120_3",
@@ -221,7 +221,7 @@
    "allergic to penicillin",
    "Dr Lindqvist"
   ],
-  "tokens": 119957
+  "tokens": 119947
  },
  {
   "text": "t120_3",
@@ -233,7 +233,7 @@
    "GGML_RPC=ON",
    "50052"
   ],
-  "tokens": 119970
+  "tokens": 119960
  },
  {
   "text": "t120_3",
@@ -243,7 +243,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 119953
+  "tokens": 119943
  },
  {
   "text": "t60_0",
@@ -256,7 +256,7 @@
    "rot",
    "in the canteen"
   ],
-  "tokens": 59998
+  "tokens": 59988
  },
  {
   "text": "t60_0",
@@ -269,7 +269,7 @@
    "own coins until 1802",
    "celebrates the day the wolves left"
   ],
-  "tokens": 59975
+  "tokens": 59965
  },
  {
   "text": "t60_0",
@@ -282,7 +282,7 @@
    "half past seven",
    "piano to aunt Ruth"
   ],
-  "tokens": 59991
+  "tokens": 59981
  },
  {
   "text": "t60_0",
@@ -293,7 +293,7 @@
    "ZenDNN",
    "CMake 3.27"
   ],
-  "tokens": 59998
+  "tokens": 59988
  },
  {
   "text": "t60_0",
@@ -303,7 +303,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59993
+  "tokens": 59983
  },
  {
   "text": "t60_1",
@@ -316,7 +316,7 @@
    "a new belt",
    "by bicycle"
   ],
-  "tokens": 59989
+  "tokens": 59979
  },
  {
   "text": "t60_1",
@@ -329,7 +329,7 @@
    "212 violins",
    "learned from his grandmother"
   ],
-  "tokens": 59970
+  "tokens": 59960
  },
  {
   "text": "t60_1",
@@ -342,7 +342,7 @@
    "no chicken",
    "afraid of thunder"
   ],
-  "tokens": 59984
+  "tokens": 59974
  },
  {
   "text": "t60_1",
@@ -354,7 +354,7 @@
    "prompt is shared",
    "670.96 t/s"
   ],
-  "tokens": 60000
+  "tokens": 59990
  },
  {
   "text": "t60_1",
@@ -364,7 +364,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59985
+  "tokens": 59975
  },
  {
   "text": "t60_2",
@@ -377,7 +377,7 @@
    "every second month",
    "Mrs Okafor"
   ],
-  "tokens": 59988
+  "tokens": 60009
  },
  {
   "text": "t60_2",
@@ -390,7 +390,7 @@
    "bell from a ship",
    "driven by two sisters"
   ],
-  "tokens": 59965
+  "tokens": 59986
  },
  {
   "text": "t60_2",
@@ -403,7 +403,7 @@
    "Middlemarch",
    "Paul"
   ],
-  "tokens": 59975
+  "tokens": 59996
  },
  {
   "text": "t60_2",
@@ -415,7 +415,7 @@
    "60 tasks",
    "three repositories"
   ],
-  "tokens": 59977
+  "tokens": 59998
  },
  {
   "text": "t60_2",
@@ -425,7 +425,7 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59978
+  "tokens": 59999
  },
  {
   "text": "t60_3",
@@ -438,7 +438,7 @@
    "20 grams too much",
    "the one with the heron"
   ],
-  "tokens": 60003
+  "tokens": 59993
  },
  {
   "text": "t60_3",
@@ -451,7 +451,7 @@
    "lost its fountain in a storm",
    "looked after by a former sailor"
   ],
-  "tokens": 59982
+  "tokens": 59972
  },
  {
   "text": "t60_3",
@@ -465,7 +465,7 @@
    "red thermos",
    "notebook with a squirrel"
   ],
-  "tokens": 59991
+  "tokens": 59981
  },
  {
   "text": "t60_3",
@@ -476,7 +476,7 @@
    "an empty model repository with preset.ini in its root",
    "262144"
   ],
-  "tokens": 60006
+  "tokens": 59996
  },
  {
   "text": "t60_3",
@@ -486,6 +486,6 @@
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59995
+  "tokens": 59985
  }
 ]
