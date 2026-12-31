@@ -1,0 +1,129 @@
+
+# original
+=== ferrous-llm Interactive Chat (live token streaming) ===
+Commands: /clear (reset) | /think (toggle thinking) | /stats (full breakdown) | /exit (quit)
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large language models on low-VRAM laptops efficiently. It requires Windows or Linux with an NVIDIA GPU driver (CUDA 12.0+), and compiles a single binary of around 3 MB size without external dependencies. To run, download the prebuilt engine and use it for chat, benchmarking, or running specific GGUF models on GPUs.
+[13.11 T/s | 90 tok | TTFT 22921 ms | ctx 6991/16384]
+You> 
+AI> FerrousLLM reads GGUF (Global Tokenization Format) files, which contain tokenized input data. It is open-source and released under the Apache License, Version 2.0. You can download the pre-built engine and use it for free on Windows or Linux with an NVIDIA GPU driver.
+[12.87 T/s | 63 tok | TTFT 175 ms | ctx 7078/16384]
+You> 
+==================== FERROUS-LLM TELEMETRY ====================
+Prompt Eval :   25 tok in  175.08 ms  =>  142.79 T/s (TTFT: 175.08 ms)
+Decode      :   62 tok in 4816.43 ms  =>   12.87 T/s (cold 1-5:  12.84 T/s | steady 6+:  12.88 T/s)
+Peak Memory : VRAM  1519.6 MiB | Process RAM   286.1 MiB
+Bandwidth   : 1181.6 MB/tok | Achieved VRAM 15.2 GB/s | Roofline 158.4 T/s | Util 8.1%
+--- Bottleneck Breakdown (Decode) ---
+  GPU Trunk + Attn : 4808.10 ms ( 99.8%)
+  GPU Hot Experts  :    0.00 ms (  0.0%)
+  CPU RAM Experts  :    0.00 ms (  0.0%)
+  NVMe Direct I/O  :    0.00 ms (  0.0%)
+  PCIe / Sync      :    0.00 ms (  0.0%)
+  VRAM Promotions  :    0.00 ms (  0.0%)
+  Spec Draft       :    0.00 ms (  0.0%)
+  Data Volume      : VRAM 73.26 GB | RAM 0.00 GB | NVMe 0.00 GB | PCIe 37.68 MB
+===============================================================
+You> [chat] Context cleared (VRAM/RAM hot-expert caches kept warm!).
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large LLMs on low-VRAM laptops efficiently. It supports various models and architectures without manual tuning. To run FerrousLLM, you need: - Windows or Linux x86-64 with an NVIDIA GPU driver (CUDA 12.0+). - A prebuilt binary (~3.2 MB) or source code installation.
+[13.11 T/s | 90 tok | TTFT 22929 ms | ctx 6991/16384]
+You> 
+
+# the fork without options
+=== ferrous-llm Interactive Chat (live token streaming) ===
+Commands: /clear (reset) | /think (toggle thinking) | /stats (full breakdown) | /exit (quit)
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large language models on low-VRAM laptops efficiently. It requires Windows or Linux with an NVIDIA GPU driver (CUDA 12.0+), and compiles a single binary of around 3 MB size without external dependencies. To run, download the prebuilt engine and use it for chat, benchmarking, or running specific GGUF models on GPUs.
+[13.21 T/s | 90 tok | TTFT 20040 ms | ctx 6991/16384]
+You> 
+AI> FerrousLLM reads GGUF (Global Tokenization Format) files, which contain tokenized input data. It is open-source and released under the Apache License, Version 2.0. You can download the pre-built engine and use it for free on Windows or Linux with an NVIDIA GPU driver.
+[12.89 T/s | 63 tok | TTFT 175 ms | ctx 7078/16384]
+You> 
+==================== FERROUS-LLM TELEMETRY ====================
+Prompt Eval :   25 tok in  175.38 ms  =>  142.55 T/s (TTFT: 175.38 ms)
+Decode      :   62 tok in 4808.94 ms  =>   12.89 T/s (cold 1-5:  12.86 T/s | steady 6+:  12.90 T/s)
+Peak Memory : VRAM  1519.6 MiB | Process RAM   286.3 MiB
+Bandwidth   : 1181.6 MB/tok | Achieved VRAM 15.2 GB/s | Roofline 158.4 T/s | Util 8.1%
+--- Bottleneck Breakdown (Decode) ---
+  GPU Trunk + Attn : 4800.62 ms ( 99.8%)
+  GPU Hot Experts  :    0.00 ms (  0.0%)
+  CPU RAM Experts  :    0.00 ms (  0.0%)
+  NVMe Direct I/O  :    0.00 ms (  0.0%)
+  PCIe / Sync      :    0.00 ms (  0.0%)
+  VRAM Promotions  :    0.00 ms (  0.0%)
+  Spec Draft       :    0.00 ms (  0.0%)
+  Data Volume      : VRAM 73.26 GB | RAM 0.00 GB | NVMe 0.00 GB | PCIe 37.68 MB
+===============================================================
+You> [chat] Context cleared (VRAM/RAM hot-expert caches kept warm!).
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large LLMs on low-VRAM laptops efficiently. It supports various models and architectures without manual tuning. To run FerrousLLM, you need: - Windows or Linux x86-64 with an NVIDIA GPU driver (CUDA 12.0+). - A prebuilt binary (~3.2 MB) or source code installation.
+[13.09 T/s | 90 tok | TTFT 23063 ms | ctx 6991/16384]
+You> 
+
+# --attn-shared
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+=== ferrous-llm Interactive Chat (live token streaming) ===
+Commands: /clear (reset) | /think (toggle thinking) | /stats (full breakdown) | /exit (quit)
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large language models on low-VRAM laptops efficiently. It requires Windows or Linux with an NVIDIA GPU driver for CUDA support. The project needs pre-built binaries, specific GGUF models, and hardware like 4 GB VRAM and 16 GB RAM to run effectively.
+[176.40 T/s | 73 tok | TTFT 8133 ms | ctx 6974/16384]
+You> 
+AI> FerrousLLM reads GGUF (Google Graphical Universal Format) files, which are binary formats used by various large language models including Qwen, Llama, Mistral, and others. The project is designed to be open-source and freely available, allowing anyone to use the engine for free as long as they meet certain conditions outlined in the LICENSE file.
+[178.07 T/s | 74 tok | TTFT 35 ms | ctx 7072/16384]
+You> 
+==================== FERROUS-LLM TELEMETRY ====================
+Prompt Eval :   25 tok in   34.82 ms  =>  717.90 T/s (TTFT: 34.82 ms)
+Decode      :   73 tok in  409.94 ms  =>  178.07 T/s (cold 1-5: 175.57 T/s | steady 6+: 178.26 T/s)
+Peak Memory : VRAM  1525.1 MiB | Process RAM   288.7 MiB
+Bandwidth   : 1181.3 MB/tok | Achieved VRAM 210.4 GB/s | Roofline 158.5 T/s | Util 100.0%
+--- Bottleneck Breakdown (Decode) ---
+  GPU Trunk + Attn :  400.41 ms ( 97.7%)
+  GPU Hot Experts  :    0.00 ms (  0.0%)
+  CPU RAM Experts  :    0.00 ms (  0.0%)
+  NVMe Direct I/O  :    0.00 ms (  0.0%)
+  PCIe / Sync      :    0.00 ms (  0.0%)
+  VRAM Promotions  :    0.00 ms (  0.0%)
+  Spec Draft       :    0.00 ms (  0.0%)
+  Data Volume      : VRAM 86.23 GB | RAM 0.00 GB | NVMe 0.00 GB | PCIe 44.37 MB
+===============================================================
+Attention   : shared reads in 579 of 579 passes
+You> [chat] Context cleared (VRAM/RAM hot-expert caches kept warm!).
+You> 
+AI> FerrousLLM is a custom AI engine built for large local LLMs on low-VRAM laptops. It runs models like Qwen3-30B without choking OS RAM or requiring manual tuning flags. It supports 13 model architectures and 23 GGUF quantizations, including support for RTX GPUs. It's designed to run on Windows and Linux x86-64 with CUDA auto-discovered via NVIDIA drivers. To run FerrousLLM, you need a Windows or Linux system with an NVIDIA GPU driver (CUDA 12.0+),
+[236.60 T/s | 120 tok | TTFT 8064 ms | ctx 7021/16384]
+You> 
+
+# --attn-shared --attn-blocks 0.25 --read-far 1024
+[attn] Long chats are read in another way in 28 layers on the card and 0 on the processor, kernels ready in 0.00 s
+=== ferrous-llm Interactive Chat (live token streaming) ===
+Commands: /clear (reset) | /think (toggle thinking) | /stats (full breakdown) | /exit (quit)
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch in Rust that runs large language models on low-VRAM laptops efficiently. It requires Windows or Linux x86-64 with an NVIDIA GPU and the NVIDIA CUDA toolkit installed, including PTX 8.0 kernels for optimal performance.
+[341.53 T/s | 63 tok | TTFT 7187 ms | ctx 6964/16384]
+You> 
+AI> FerrousLLM reads GGUF (Global Quantum Universal Format) files, which are a binary format used by some LLMs like Llama and Qwen. The project is open source and licensed under the Apache License 2.0. It's intended to be freely usable for research, development, or commercial purposes without any restrictions on usage or distribution.
+The GGUF files can be downloaded from various sources such as Hugging Face, which provides a wide range of LLM models in this format. The project is designed to support a variety of architectures and quantizations, including low-VR
+[348.28 T/s | 120 tok | TTFT 20 ms | ctx 7108/16384]
+You> 
+==================== FERROUS-LLM TELEMETRY ====================
+Prompt Eval :   25 tok in   19.55 ms  => 1278.50 T/s (TTFT: 19.55 ms)
+Decode      :  119 tok in  341.68 ms  =>  348.28 T/s (cold 1-5: 338.66 T/s | steady 6+: 348.71 T/s)
+Peak Memory : VRAM  1525.1 MiB | Process RAM   289.0 MiB
+Bandwidth   : 1181.6 MB/tok | Achieved VRAM 411.5 GB/s | Roofline 158.4 T/s | Util 100.0%
+--- Bottleneck Breakdown (Decode) ---
+  GPU Trunk + Attn :  320.87 ms ( 93.9%)
+  GPU Hot Experts  :    0.00 ms (  0.0%)
+  CPU RAM Experts  :    0.00 ms (  0.0%)
+  NVMe Direct I/O  :    0.00 ms (  0.0%)
+  PCIe / Sync      :    0.00 ms (  0.0%)
+  VRAM Promotions  :    0.00 ms (  0.0%)
+  Spec Draft       :    0.00 ms (  0.0%)
+  Data Volume      : VRAM 140.61 GB | RAM 0.00 GB | NVMe 0.00 GB | PCIe 72.32 MB
+===============================================================
+Attention   : shared reads in 338 of 615 passes | blocks: 26.0% of the past read for 181 tokens, 2 of them in full, choosing took 0.05 ms per token | far tokens: 96 of 434 batches read 39.7% of the past
+You> [chat] Context cleared (VRAM/RAM hot-expert caches kept warm!).
+You> 
+AI> FerrousLLM is a custom AI engine built from scratch using Rust that runs large local LLMs on low-VRAM laptops efficiently. It supports multiple model architectures and quantizations. To run FerrousLLM, you need Windows or Linux x86-64 systems with an NVIDIA GPU driver (CUDA 12.0+), at least 8 GB of RAM, and a minimum RTX 3050/16GB laptop for Windows or equivalent on Linux. The engine is zero-dependency, compiling to a small binary (~3.2MB)
+[345.13 T/s | 120 tok | TTFT 4759 ms | ctx 7021/16384]
+You> 
