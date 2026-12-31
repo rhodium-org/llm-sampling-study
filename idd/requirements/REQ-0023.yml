@@ -1,0 +1,20 @@
+uid: REQ-0023
+type: requirement
+status: proposed
+title: Let two different models judge, and say which
+text: The blind readers of replies are language models. The two readers of a sheet
+  are different models, every table names them, and their agreement is given across
+  the two models. Readings that were published with one model for both readers are
+  done again by a second one.
+rationale: Two readers that are the same model agree because they are steady, not
+  because they are right. All ten readings up to 31 December 2026 were done by Claude
+  Opus 5.6, the model that also wrote the code. The session that works on ferrous-llm
+  pointed it out.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  priority: must
+  origin: hybrid

@@ -9,8 +9,8 @@ text: Qwen2.5-7B-Instruct-1M (Q4_K_M, keys and values Q8_0) reads four different
   25% guided blocks. The questions ask for notes hidden at different depths, for
   what was said at the start, for something the text itself says, and about the whole
   text. The log of every run shows that the method was at work. The normal reading
-  has to answer well first. Two blind readers judge the replies beside those that
-  differ in rounding only.
+  has to answer well first. Two blind readers, two different models, judge the replies
+  beside those that differ in rounding only.
 rationale: 'Asked for by the owner: longer tests if a model permits. The model used
   so far was trained for 32768 tokens. This one has the same design and was trained
   for a million; the newest small models mix in other kinds of attention, which the

@@ -1,0 +1,21 @@
+uid: FND-0033
+type: finding
+status: proposed
+title: A second model comes to the same conclusions, though it scores less alike
+text: 'The three published sheets read again by Claude Sonnet 5.6 with the same instructions.
+  Two readers of Claude Opus 5.6 give the same meaning score to 246 of 252 replies,
+  Sonnet and the first of them to 225. Its conclusions are the same: guided blocks
+  with 25% as good as other rounding, 92 against 87 of 106 points; with 12.5% worse
+  on questions about a whole document; reading 12000 to 30000 tokens with 1024 far
+  tokens without loss of facts, 50 of 64 points against 49 and 46. Both are models
+  of one maker, and no person has read the sheets.'
+normative: true
+links:
+- target: REQ-0023
+  type: answers
+  stamp: sha256:a419c135c56648d2097f1a6938710a38cfcc1c76bfbe1789ff511e44bc705e58
+attrs:
+  outcome: holds
+  evidence: readers_tally.txt, tallyreaders.py, judgeblocks/facts_reader3.json, judgeblocks/docs_reader3.json,
+    reading/reader3.json
+  origin: ai

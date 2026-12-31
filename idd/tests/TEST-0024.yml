@@ -11,6 +11,6 @@ normative: false
 links:
 - target: REQ-0022
   type: verifies
-  stamp: sha256:b747b46944127133c00d29c2ebe21049d98d932fb81632d0b5f2ff01b0ec7eac
+  stamp: sha256:5d92a1c786eec551ae6f3cf259a8bc636fbf2bf99af05ed40cd24a1ca2a1b4fb
 attrs:
   origin: ai

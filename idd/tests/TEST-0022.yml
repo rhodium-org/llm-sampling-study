@@ -4,8 +4,8 @@ status: proposed
 title: The hidden facts lie where they should, and a reply shown twice is scored
   alike
 text: 'mkhidden.py puts the facts at about 15, 40, 65 and 85% of the text; reading/tally.txt:
-  32 of 32 replies shown twice got the same scores, and the readers agree on 94 of
-  96 meanings.'
+  32 of 32 replies shown twice got the same scores, and the two readers of one model
+  agree on 94 of 96 meanings. A reader of another model agrees on 87 (readers_tally.txt).'
 normative: false
 links:
 - target: REQ-0021

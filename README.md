@@ -33,19 +33,21 @@ Attention is the exception because its weights are positive and add up to one: n
 
 ## Do the replies survive?
 
-26 chats of 2700 to 30000 tokens, complete replies, read by two AI readers who did not know which version was which. They agreed on
-the meaning of 152 of 156 replies. The yardstick is the exact attention with another number of threads: it changes nothing but the
+26 chats of 2700 to 30000 tokens, complete replies, read blind. The readers are language models, and they did not know which version was
+which. The first two are both Claude Opus 5.6, the model that also wrote the code; they agree on the meaning of 152 of 156 replies, which
+shows a steady judge and not two opinions. Claude Sonnet 5.6 then read the same sheets: it agrees with the first reader on 138 of 156 and
+comes to the same conclusions (last two columns, `readers_tally.txt`). The yardstick is the exact attention with another number of threads: it changes nothing but the
 rounding, and still changes the wording of most replies.
 
-| Attention | 16 chats, facts of 57 | Quality 0-2 | 4 longest chats, facts of 18 | Quality | 6 questions on a whole document, points of 31 | Quality |
-|---|---|---|---|---|---|---|
-| exact, other rounding | 51 | 1.38 | 15 | 1.12 | 22 | 1.33 |
-| guided blocks, 25% | 52 | 1.50 | 15 | 1.00 | 25.5 | 1.33 |
-| guided blocks, 12.5% | 50 | 1.44 | 14 | 0.62 | 22 | 0.58 |
-| 0.1% cut, sampled | 51 | 1.44 | 15 | 0.88 | 23 | 1.50 |
+| Attention | 16 chats, facts of 57 | Quality 0-2 | 4 longest chats, facts of 18 | Quality | 6 questions on a whole document, points of 31 | Quality | Sonnet: all points of 106 | Sonnet: quality, whole document |
+|---|---|---|---|---|---|---|---|---|
+| exact, other rounding | 51 | 1.38 | 15 | 1.12 | 22 | 1.33 | 87 | 1.17 |
+| guided blocks, 25% | 52 | 1.50 | 15 | 1.00 | 25.5 | 1.33 | 92 | 1.33 |
+| guided blocks, 12.5% | 50 | 1.44 | 14 | 0.62 | 22 | 0.58 | 86 | 0.50 |
+| 0.1% cut, sampled | 51 | 1.44 | 15 | 0.88 | 23 | 1.50 | 88 | 1.17 |
 
-With a quarter read no loss was found; with an eighth, answers got worse when the question needs the whole text. Intervals: `judgeblocks_tally.txt`. The readers are
-language models, there are only four chats near the model's limit of 32768 tokens, and one small model.
+With a quarter read no loss was found; with an eighth, answers got worse when the question needs the whole text. Both models say so. Intervals:
+`judgeblocks_tally.txt`, `readers_tally.txt`. There are only four chats near the model's limit of 32768 tokens, and one small model.
 
 ## How fast?
 
@@ -108,6 +110,12 @@ What that costs, 16 chats of 12000 to 30000 tokens read on a card in different w
 | and 1024 random far tokens | 48 | 1.06 | 9 |
 | and 4096 random far tokens | 46 | 1.12 | 10.5 |
 
+The table is by two readers of one model, Claude Opus 5.6. Claude Sonnet 5.6 gives the same picture: 46, 49, 47, 50 and 46 points, and 16, 13, 5,
+10 and 10 replies that keep the meaning (`readers_tally.txt`).
+
+**Not for much longer texts for now.** With a 7B model made for long texts, the first text of 120000 tokens lost facts after reading with 1024 and
+with 4096 far tokens; at 60000 tokens it lost a little (`long/replies.txt`). The cause and a better rule are being looked for.
+
 ## Files
 
 | Where | What |
@@ -117,6 +125,8 @@ What that costs, 16 chats of 12000 to 30000 tokens read on a card in different w
 | `run_elim.sh`, `ffn/`, `judge*/` | Output elimination, coarse weights, blind readings of short replies |
 | `track/`, `blocks/`, `shared/` | Where attention goes, reading in blocks, shared reads: each with its own README |
 | `run_replies.sh`, `replies/`, `judgeblocks/` | The long chats: replies, reading sheets, scores |
+| `tallyreaders.py`, `readers_tally.txt` | Two different models as readers of the same sheets |
+| `long/`, `mklong120.py`, `long120.json`, `gpu/long_texts.sh` | Texts of 60000 and 120000 tokens with a 7B model, in progress |
 | `time_blocks.sh`, `attn/` | Whole tokens on the processor |
 | `reading/`, `mkhidden.py`, `time_reading.sh` | Reading long texts: recorder, study of the rules, replies, scores, times |
 | `gpu/` | The kernels tried on graphics cards, and the timing on them |
