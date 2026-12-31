@@ -5,5 +5,5 @@
 # usage, from the top of the source tree: reading.sh > reading.txt
 S=$(cd "$(dirname "$0")/../.." && pwd) M=${MODEL:-/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf} B=${BIN:-target/release/ferrous-llm}
 for w in ${WAYS:-shared+far1024 shared+far1024+max16 shared+far4096 shared+far0 shared normal}; do for x in ${SETS:-longe:120 longf:250 longc:100}; do s=${x%:*}
-  $B longchat --model $M --chats $S/$s.txt --read $w --ways normal --max-tokens ${x#*:} --text 2>&1 | grep --line-buffered -vE "^\[(load|mem)\]" | sed -u "s/^/$s $w /"
+  $B longchat --model $M --chats $S/$s.txt --first ${FIRST:-0} --read $w --ways normal --max-tokens ${x#*:} --text 2>&1 | grep --line-buffered -vE "^\[(load|mem)\]" | sed -u "s/^/$s $w /"
 done; done
