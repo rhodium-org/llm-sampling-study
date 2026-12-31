@@ -1,0 +1,15 @@
+uid: TEST-0024
+type: test
+status: proposed
+title: Every run shows its method at work, on the same texts
+text: gpu/long_texts.sh marks a run NOT AT WORK if the log of a reading with far
+  tokens names no batch with lists, or the log of guided blocks no share below one
+  half on the card. mklong120.py prints a checksum of each of the eight texts, and
+  they are the same wherever they are made.
+normative: false
+links:
+- target: REQ-0022
+  type: verifies
+  stamp: sha256:b747b46944127133c00d29c2ebe21049d98d932fb81632d0b5f2ff01b0ec7eac
+attrs:
+  origin: ai
