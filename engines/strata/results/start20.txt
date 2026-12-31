@@ -45,6 +45,17 @@ tokens in the chat  a quarter of the chosen  a quarter of the search  nothing fe
 55 to 65 thousand            1.12 ms, 10.1%            0.38 ms, 3.4%    0.08 ms, 0.7%   2.08 ms, 18.8%
 95 to 105 thousand            1.12 ms, 9.6%            0.67 ms, 5.8%    0.18 ms, 1.5%   2.57 ms, 22.1%
 
+NO FIT AT ALL, start 20: median ms per step (replies), among replies with nearly the same number of drafted tokens per step
+
+tokens in the chat   0.2 to 0.4 drafted  0.4 to 0.6 drafted  0.6 to 0.8 drafted
+0 to 2 thousand                       .                   .                   .
+8 to 20 thousand             10.69 (91)         10.51 (428)         10.55 (469)
+20 to 32 thousand            11.24 (18)          10.93 (88)         10.88 (141)
+45 to 55 thousand            10.68 (53)         10.87 (119)         10.90 (140)
+70 to 80 thousand            10.96 (42)          10.91 (55)         11.24 (103)
+95 to 105 thousand           10.97 (32)          11.38 (59)          11.52 (75)
+115 to 130 thousand                   .           11.43 (7)           11.99 (5)
+
 SAME LENGTH, DIFFERENT FETCHES, start 20: median ms per step without the drafts (replies). No fit but for the drafts.
 
 tokens in the chat   0 to 0.1 MiB  0.1 to 0.4 MiB  0.4 to 1 MiB   1 to 2 MiB   2 to 6 MiB

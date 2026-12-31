@@ -183,6 +183,19 @@ def show_bands(rows, start, c):
     table(["tokens in the chat"] + ["%g to %g MiB" % e for e in zip(edges, edges[1:])], lines)
 
 
+def show_plain(rows, start):
+    print("NO FIT AT ALL, start %d: median ms per step (replies), among replies with nearly the same number of drafted tokens per step\n" % start)
+    lengths, drafts = ((0, 2), (8, 20), (20, 32), (45, 55), (70, 80), (95, 105), (115, 130)), ((.2, .4), (.4, .6), (.6, .8))
+    got, lines = replies(rows, start), []
+    for a, b in lengths:
+        line = ["%d to %d thousand" % (a, b)]
+        for lo, hi in drafts:
+            v = [g[1] for g in got if a * 1000 <= g[2]["prompt"] + g[2]["written"] / 2 < b * 1000 and lo <= g[0][1] < hi]
+            line.append("%.2f (%d)" % (median(v), len(v)) if len(v) >= 5 else ".")
+        lines.append(line)
+    table(["tokens in the chat"] + ["%.1f to %.1f drafted" % d for d in drafts], lines)
+
+
 def conversations(mine):
     """Requests of one start in the order of the log, grouped: a request goes on where an earlier one ended when it reuses
     nearly all of that one's prompt and reply (a client may leave out the thinking of the last reply)."""
@@ -264,6 +277,7 @@ def main():
     show_read(rows, start)
     c = show_split(rows, start)
     show_lengths(rows, start, c)
+    show_plain(rows, start)
     show_bands(rows, start, c)
     show_within(rows)
     show_reading(rows, start)

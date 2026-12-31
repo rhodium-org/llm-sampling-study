@@ -12,7 +12,8 @@ reasons. The engine in it is unchanged, because the first step, writing down wha
   every token and then reads the 2,050 best tokens, in a chat of 10,000 tokens as in one of 130,000. Guided blocks would read a quarter of the chat: 25,000
   of 100,000 tokens, 12 times as much.
 - **Looking back takes 15% of a step of a reply at 100,000 tokens** (1.4 of 9.0 ms), and 9% at 30,000. If it cost nothing at all, replies would be
-  1.18 times as fast. In ferrous-llm, where these methods paid, it was 96%.
+  1.18 times as fast. In ferrous-llm, where these methods paid, it was 96% at 30,000 tokens (a small model on
+  an RTX 2060).
 - **No method could win a tenth of a step.** The best single one could win 5.5%, before the time it needs itself.
 - **Reading a prompt slows down a little towards the end.** Of the 14.0 seconds for 100,000 tokens in one go, 1.5 seconds (11%) come from that. The random
   butterfly could win part of them, but so could settings the engine has, which change no reply. Those come first, and they are not tried yet.
@@ -30,6 +31,9 @@ the layers. Milliseconds per step, from 12,077 replies:
 | 55,000 to 65,000 | 8.68 | 7.64 | 0.58 | 0.40 (4.6%) | 0.06 (0.7%) |
 | 95,000 to 105,000 | 9.03 | 7.66 | 0.58 | 0.66 (7.3%) | 0.12 (1.3%) |
 | 115,000 to 125,000 | 9.01 | 7.51 | 0.58 | 0.76 (8.5%) | 0.15 (1.6%) |
+
+The parts come from a fit. Without any fit, among replies with 0.2 to 0.4 drafted tokens per step, a step takes 7.50 ms in chats below 2,000 tokens, 7.83
+at 20,000 to 32,000 and 8.35 at 95,000 to 105,000.
 
 The service keeps the keys and values of 32,768 tokens per layer on the cards, those used last, and the rest in main memory. That was the one place where
 reading fewer blocks might have paid. It does not: at 100,000 tokens 3.4% of the blocks come from main memory, and that takes 0.12 ms.
