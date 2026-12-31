@@ -31,4 +31,4 @@ a = lambda s, v, i: replies[s, v, str(i)]
 sheet("facts", ["long", "longb", "longc"], ["shared", "b0.25", "b0.125"], "b0.25", a, "SAID AT THE START", "WHAT A RIGHT ANSWER NEEDS")
 sheet("docs", ["longd"], ["shared", "b0.25", "b0.125"], "b0.25", a, "ABOUT", "POINTS A COMPLETE ANSWER COVERS")
 if len(sys.argv) > 2: reading = texts(sys.argv[2])
-if len(sys.argv) > 2: sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024"], "shared+far1024", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")
+if len(sys.argv) > 2: sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024", "shared+far1024+max16", "shared+far4096"], "shared+far1024", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")

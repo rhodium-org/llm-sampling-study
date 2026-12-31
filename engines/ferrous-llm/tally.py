@@ -2,7 +2,7 @@
 original engine in rounding only (shared)."""
 import json, os, random
 J = os.path.join(os.path.dirname(os.path.abspath(__file__)), "judge"); random.seed(0)
-NAME = {"normal": "original, hidden copy", "shared": "everything, other rounding", "b0.25": "guided blocks, 25%", "b0.125": "guided blocks, 12.5%", "shared+far0": "start and newest only", "shared+far1024": "and 1024 far tokens"}
+NAME = {"normal": "original, hidden copy", "shared": "everything, other rounding", "b0.25": "guided blocks, 25%", "b0.125": "guided blocks, 12.5%", "shared+far0": "start and newest only", "shared+far1024": "and 1024 far tokens", "shared+far1024+max16": "and 1024, at most 16 times", "shared+far4096": "and 4096 far tokens"}
 def table(title, rows, versions):                           # rows: per item {version: [score of reader 1, of reader 2]}
     n = len(rows[0]["shared"]); print(f"\n{title}\n\n| Version | Meaning same / differs / broken | Points of {sum(r['n'] for r in rows)} | Quality (0-2) |\n|---|---|---|---|")
     ref = [s for r in rows for s in r["ref"]]; print(f"| the reference itself | | {sum(s['facts'] for s in ref) / n:g} | {sum(s['quality'] for s in ref) / len(ref):.2f} |")
