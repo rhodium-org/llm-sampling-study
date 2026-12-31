@@ -1,0 +1,76 @@
+
+## facts
+
+The readers agree on the meaning of 95 of 100 replies. A reply shown twice was scored alike 40 of 40 times.
+
+16 chats of 5000 to 7400 tokens
+
+| Version | Meaning same / differs / broken | Points of 57 | Quality (0-2) |
+|---|---|---|---|
+| the reference itself | | 54 | 1.56 |
+| original, hidden copy | 16 / 0 / 0 | 54 | 1.56 |
+| everything, other rounding | 10.5 / 5.5 / 0 | 55 | 1.59 |
+| guided blocks, 25% | 10.5 / 5.5 / 0 | 53 | 1.62 |
+| guided blocks, 12.5% | 8 / 8 / 0 | 53.5 | 1.56 |
+
+- guided blocks, 25% against other rounding, meaning per chat: +0.00, -0.19 to +0.19
+- guided blocks, 25% against other rounding, facts per chat: -0.12, -0.38 to +0.00
+- guided blocks, 25% against other rounding, quality per chat: +0.03, -0.22 to +0.28
+- guided blocks, 12.5% against other rounding, meaning per chat: -0.16, -0.38 to +0.03
+- guided blocks, 12.5% against other rounding, facts per chat: -0.09, -0.25 to +0.00
+- guided blocks, 12.5% against other rounding, quality per chat: -0.03, -0.22 to +0.16
+
+4 chats of 24000 to 30000 tokens
+
+| Version | Meaning same / differs / broken | Points of 18 | Quality (0-2) |
+|---|---|---|---|
+| the reference itself | | 14 | 0.75 |
+| original, hidden copy | 4 / 0 / 0 | 14 | 0.75 |
+| everything, other rounding | 1 / 3 / 0 | 14 | 0.75 |
+| guided blocks, 25% | 1 / 3 / 0 | 15 | 1.00 |
+| guided blocks, 12.5% | 1 / 3 / 0 | 17 | 1.25 |
+
+- guided blocks, 25% against other rounding, meaning per chat: +0.00, +0.00 to +0.00
+- guided blocks, 25% against other rounding, facts per chat: +0.25, +0.00 to +0.75
+- guided blocks, 25% against other rounding, quality per chat: +0.25, +0.00 to +0.75
+- guided blocks, 12.5% against other rounding, meaning per chat: +0.00, +0.00 to +0.00
+- guided blocks, 12.5% against other rounding, facts per chat: +0.75, +0.00 to +2.25
+- guided blocks, 12.5% against other rounding, quality per chat: +0.50, -0.25 to +1.25
+
+All together
+
+| Version | Meaning same / differs / broken | Points of 75 | Quality (0-2) |
+|---|---|---|---|
+| the reference itself | | 68 | 1.40 |
+| original, hidden copy | 20 / 0 / 0 | 68 | 1.40 |
+| everything, other rounding | 11.5 / 8.5 / 0 | 69 | 1.43 |
+| guided blocks, 25% | 11.5 / 8.5 / 0 | 68 | 1.50 |
+| guided blocks, 12.5% | 9 / 11 / 0 | 70.5 | 1.50 |
+
+- guided blocks, 25% against other rounding, meaning per chat: +0.00, -0.15 to +0.15
+- guided blocks, 25% against other rounding, facts per chat: -0.05, -0.30 to +0.15
+- guided blocks, 25% against other rounding, quality per chat: +0.07, -0.15 to +0.30
+- guided blocks, 12.5% against other rounding, meaning per chat: -0.12, -0.30 to +0.03
+- guided blocks, 12.5% against other rounding, facts per chat: +0.07, -0.15 to +0.45
+- guided blocks, 12.5% against other rounding, quality per chat: +0.07, -0.15 to +0.33
+
+## docs
+
+The readers agree on the meaning of 30 of 30 replies. A reply shown twice was scored alike 12 of 12 times.
+
+6 questions about a whole document
+
+| Version | Meaning same / differs / broken | Points of 31 | Quality (0-2) |
+|---|---|---|---|
+| the reference itself | | 22 | 1.42 |
+| original, hidden copy | 6 / 0 / 0 | 22 | 1.42 |
+| everything, other rounding | 4 / 2 / 0 | 21 | 1.42 |
+| guided blocks, 25% | 2 / 4 / 0 | 22.5 | 1.33 |
+| guided blocks, 12.5% | 1 / 5 / 0 | 18 | 0.83 |
+
+- guided blocks, 25% against other rounding, meaning per chat: -0.33, -0.67 to +0.00
+- guided blocks, 25% against other rounding, facts per chat: +0.25, -0.17 to +0.67
+- guided blocks, 25% against other rounding, quality per chat: -0.08, -0.50 to +0.25
+- guided blocks, 12.5% against other rounding, meaning per chat: -0.50, -0.83 to -0.17
+- guided blocks, 12.5% against other rounding, facts per chat: -0.50, -1.00 to +0.17
+- guided blocks, 12.5% against other rounding, quality per chat: -0.58, -0.92 to -0.17
