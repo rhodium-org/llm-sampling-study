@@ -1,11 +1,14 @@
 uid: FND-0012
 type: finding
 status: proposed
-title: The rules are those of llama.cpp, with one difference while a text is read
-text: 360 recorded choices of the llama.cpp code come out the same for the same input
-  and seed, blocks and weights. The end of a text sees everything in both; there
-  it is the last batch of up to 512 tokens, here the last 256 tokens, because a batch
-  has 16.
+title: The rules are those of llama.cpp, with two differences while a text is read
+text: '432 recorded choices of the llama.cpp code come out the same for the same
+  input and seed, blocks and weights: 288 for a new token, 72 for reading at random
+  and 72 for reading by rare words with the limit, from its commit 04d3a03. Two things
+  differ because a batch has 16 tokens here and up to 512 there. The end of a text
+  sees everything in both; there it is the last batch, here the last 256 tokens.
+  And the words that lead a batch back are its own in both, 512 there and 16 here
+  (FND-0014).'
 normative: true
 links:
 - target: INT-0001

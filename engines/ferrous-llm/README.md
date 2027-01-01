@@ -1,9 +1,10 @@
 # ferrous-llm: what carried over
 
 [ferrous-llm](https://github.com/rohitrppatil9188/ferrous-llm) is an inference engine written from scratch in Rust and CUDA. The fork
-[rhodium-org/ferrous-llm](https://github.com/rhodium-org/ferrous-llm) (branch `sampled-attention`, from v0.4.1) got the three methods of
-[assessment](../../assessment): shared reads, guided blocks for replies, and a random butterfly for reading long texts. This folder has what was
-measured, how, and by which script. The model is Qwen2.5-1.5B-Instruct (Q4_K_M) with a memory in FP16, unless something else is said.
+[rhodium-org/ferrous-llm](https://github.com/rhodium-org/ferrous-llm) (branch `sampled-attention`, from v0.4.1) got the methods of
+[assessment](../../assessment): shared reads, guided blocks for replies, and for reading long texts a random butterfly in which rare words lead half of
+the way. This folder has what was measured, how, and by which script. The model is Qwen2.5-1.5B-Instruct (Q4_K_M) with a memory in FP16, unless
+something else is said.
 
 ## In short
 
@@ -12,7 +13,7 @@ measured, how, and by which script. The model is Qwen2.5-1.5B-Instruct (Q4_K_M) 
 | Shared reads on a card | A token after 30000 others takes 7.5 ms instead of 193 on an RTX 2060, exact up to rounding. Reading 30000 tokens takes 88 s instead of 272 |
 | Guided blocks, a quarter read | 5.6 instead of 7.5 ms after 30000 tokens, 8.4 instead of 15.8 after 120000. Replies as good as with other rounding |
 | Without a card, on a laptop | 309 ms with the loops of the original, 197 with shared reads, 109 with a quarter read, after 30000 tokens |
-| Random far tokens for reading | 66 instead of 88 s for 30000 tokens on the RTX 2060, 32 instead of 49 minutes on the laptop. Quality: not judged yet |
+| Far tokens for reading | 1024 of them at random: 66 instead of 88 s for 30000 tokens on the RTX 2060, 32 instead of 49 minutes on the laptop. Quality, also of those led by rare words: not judged yet |
 
 Nearly all of the gain on a card is exact. The original engine is fast in short chats and leaves most of the card idle in long ones. Since 2027-01-01
 shared reads are on by default in the fork, and `--no-attn-shared` brings back the original. The two methods that approximate need an option.
@@ -125,9 +126,15 @@ With far tokens a text of 120000 tokens was read in 274 s, at an even speed. The
 instead of 26 ms with shared reads and 207 ms in the original at 30000 tokens. The other work of a batch takes about 31 ms and stays, which is why far
 tokens win less here than their attention alone would allow.
 
-16 long texts of 12000 to 30000 tokens were read in different ways and then answered with the attention of the original engine: everything with other
-rounding, the start and the newest tokens only, 1024 far tokens with and without a limit of 16 on what a drawn block counts, and 4096 far tokens. The
-last of these runs and the blind reading of the replies are still to come, so nothing is said here about quality yet.
+16 long texts of 12000 to 30000 tokens are read in different ways and then answered with the attention of the original engine: everything with other
+rounding, the start and the newest tokens only, 1024 far tokens at random with and without a limit of 16 on what a drawn block counts, and 1024 and 4096
+with half of them chosen by rare words. The last two ways and the blind reading of the replies are still to come, so nothing is said here about quality
+yet. `--read-far` stands for the last two since 2027-01-01, after random blocks alone had lost facts in longer texts in llama.cpp.
+
+In llama.cpp the words of a whole batch of 512 tokens lead to half of the far tokens. Here a batch has 16. On attention recorded in llama.cpp
+(`window.py`, one text, one draw) the error of a head's result is the same whether the newest 16 or up to 512 words lead. But the places that hold at
+least 5% of a token's attention are found more often with the batch's own 16, 30 to 74% of them, where random blocks find 5 to 37%. So the rule stays:
+the words of the batch.
 
 ## What did not carry over
 
@@ -135,6 +142,8 @@ last of these runs and the blind reading of the replies are still to come, so no
   hide it.
 - **Most of the gain of far tokens.** They cut the attention of a batch to a tenth, but this engine reads prompts in batches of 16 tokens with 31 ms of
   other work each, so a text of 30000 tokens takes a quarter less time and not nine tenths.
+- **The judgement of far tokens led by rare words.** The rule is the same, but 16 words lead 16 tokens here and 512 lead 512 in llama.cpp. What was read
+  blind there does not count here, so the replies of this engine are judged by themselves.
 - **"The batch that asks for output sees everything."** In llama.cpp that batch has up to 512 tokens and holds the question. Here it has 16, which is too
   few, so the last 256 tokens see everything.
 - **The bits of the original on a card.** Its kernel adds up four strands, and they are why it is slow. Shared reads add up in another order, so the last
@@ -146,7 +155,8 @@ last of these runs and the blind reading of the replies are still to come, so no
 
 - One small model for the replies, two cards, one laptop. The larger model was only timed.
 - The readers of the replies are language models, and 26 and 16 chats cannot settle small differences.
-- Texts of more than 30000 tokens were only timed. For llama.cpp there are signs that far tokens lose facts at 120000 tokens.
+- Texts of more than 30000 tokens were only timed. In llama.cpp random far tokens lost facts in texts of 60000 and 120000 tokens, and those led by rare
+  words did not ([FND-0037](https://github.com/rhodium-org/llm-sampling-study/blob/ea10253/idd/findings/FND-0037.yml)).
 - What the original project says about its own speed was not checked.
 
 ## Files
@@ -157,6 +167,7 @@ last of these runs and the blind reading of the replies are still to come, so no
 | `shapes.sh` | the attention alone in the shapes of nine common models, the original beside shared reads |
 | `processor.sh`, `processor_reading.sh` | whole tokens and batches on a computer without a card; a text read in one go |
 | `replies.sh`, `reading.sh` | replies in all ways from the same memory; replies after a text was read in different ways |
+| `batches.sh` | does the engine read faster in larger batches? |
 | `same.sh`, `chat.sh` | does the fork write the words of the original when told to? the program as a person uses it |
 | `window.py` | which words should lead a batch of 16 tokens back, on attention recorded with `reading/record.cpp` of the branch `main` |
 | `report.py`, `report_processor.py`, `mksheets.py`, `tally.py` | tables from the timings; sheets for the blind readers; their scores |

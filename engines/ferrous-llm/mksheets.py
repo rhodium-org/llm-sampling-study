@@ -23,7 +23,7 @@ def one_sheet(name, reader, sets, versions, twice, get, said, need):
             item += 1; order = versions + ["normal", "again"]; random.shuffle(order); key.append([s, i, order])
             g = lambda v: get(s, twice if v == "again" else v, i).strip()
             out += f"\n\n######## ITEM {item}\n\n[{said}]\n{m['fact']}\n\n[QUESTION]\n{m['q']}\n\n[{need}]\n{'; '.join(m['need'])}\n\n[REFERENCE]\n{g('normal')}\n"
-            for letter, v in zip("ABCDEFG", order): out += f"\n[{letter}]\n{g(v)}\n"
+            for letter, v in zip("ABCDEFGH", order): out += f"\n[{letter}]\n{g(v)}\n"
     open(f"{J}/{name}_{reader}.txt", "w").write(out.lstrip()); json.dump(key, open(f"{J}/{name}_{reader}_key.json", "w")); print(name, reader, item, "items of", len(versions) + 2, "replies,", len(out), "characters")
 
 replies = texts(sys.argv[1])
@@ -31,4 +31,4 @@ a = lambda s, v, i: replies[s, v, str(i)]
 sheet("facts", ["long", "longb", "longc"], ["shared", "b0.25", "b0.125"], "b0.25", a, "SAID AT THE START", "WHAT A RIGHT ANSWER NEEDS")
 sheet("docs", ["longd"], ["shared", "b0.25", "b0.125"], "b0.25", a, "ABOUT", "POINTS A COMPLETE ANSWER COVERS")
 if len(sys.argv) > 2: reading = texts(sys.argv[2])
-if len(sys.argv) > 2: sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024", "shared+far1024+max16", "shared+far4096"], "shared+far1024", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")
+if len(sys.argv) > 2: sheet("reading", ["longe", "longf", "longc"], ["shared", "shared+far0", "shared+far1024", "shared+far1024+max16", "shared+far1024+max16+words", "shared+far4096+max16+words"], "shared+far4096+max16+words", lambda s, v, i: reading[s, v, "normal", str(i)], "WHAT THE LONG TEXT SAID", "WHAT A RIGHT ANSWER NEEDS")
