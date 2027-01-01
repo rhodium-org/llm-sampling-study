@@ -12,7 +12,7 @@ for o in original --no-attn-shared "" "--attn-blocks 0.25 --read-far 1024"; do
   printf '%s\n' "$q1" "$q2" /stats /clear "$q1" /exit | $p chat --model "$M" --ctx 16384 --max-tokens 120 $x $MORE 2>&1 | grep -vE "^\[(load|mem)\]|^$" > "$T/all"
   cut -c1-700 "$T/all"
   # the replies alone: from "AI>" to the line with the speed
-  awk '/^AI> /{p=1} /^\[[0-9.]+ T\/s/{p=0} p' "$T/all" > "$T/${o%% *}."
+  awk '/^AI> /{p=1} /^\[[0-9.]+ T\/s/{p=0} p' "$T/all" > "$T/reply ${o%% *}"
 done
-echo; w=$(wc -w < "$T/original.")
-if [ "$w" -gt 0 ] && cmp -s "$T/original." "$T/--no-attn-shared."; then echo "original and --no-attn-shared: $w words, all the same"; else echo "original and --no-attn-shared: DIFFERENT"; diff "$T/original." "$T/--no-attn-shared."; fi
+echo; w=$(wc -w < "$T/reply original")
+if [ "$w" -gt 0 ] && cmp -s "$T/reply original" "$T/reply --no-attn-shared"; then echo "original and --no-attn-shared: $w words, all the same"; else echo "original and --no-attn-shared: DIFFERENT"; diff "$T/reply original" "$T/reply --no-attn-shared"; fi

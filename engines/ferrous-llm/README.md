@@ -49,6 +49,32 @@ an AMD Ryzen 7 4750G.
 An RTX 3090 needs 3.8 ms with shared reads after 30000 tokens. There guided blocks save nothing below 8000 tokens and 14% at 26000 (3.18 instead of
 3.70 ms). That card ran another service, so only quiet moments count and there is no table.
 
+Since shared reads are the default they must not make anybody slower. Short chats, 1.5B model, five rounds in turns, median of the whole token, ms:
+
+| Tokens before | 20 | 50 | 100 | 200 | 400 |
+|---|---|---|---|---|---|
+| Original | 4.87 | 4.92 | 5.66 | 6.06 | 7.35 |
+| Shared reads | 4.89 | 4.95 | 5.48 | 4.92 | 4.96 |
+
+The attention of all layers alone in the shapes of nine common models, with random numbers, one new token: original, shared reads, ms, and how many times as
+fast. The other half of the table, 16 tokens at once, is what `report_shapes.py results/shapes_rtx2060.txt` prints:
+
+| Model | Query heads on key heads, values | 50 | 300 | 1000 | 6000 |
+|---|---|---|---|---|---|
+| Qwen2.5-0.5B | 14 on 2, 64 | 0.312, 0.302, 1.03x | 2.36, 0.359, 6.58x | 7.95, 0.373, 21.31x | 47.5, 0.52, 91.28x |
+| Qwen2.5-1.5B | 12 on 2, 128 | 0.294, 0.387, 0.76x | 1.97, 0.45, 4.38x | 6.39, 0.487, 13.12x | 37.9, 0.806, 47.04x |
+| Qwen2.5-7B | 28 on 4, 128 | 0.333, 0.501, 0.66x | 1.99, 0.739, 2.69x | 6.42, 0.845, 7.60x | 38.1, 1.79, 21.35x |
+| Qwen3-0.6B | 16 on 8, 128 | 0.406, 0.355, 1.14x | 2.04, 0.383, 5.31x | 6.61, 0.575, 11.49x | 39.2, 2.38, 16.49x |
+| Qwen3-30B-A3B | 32 on 4, 128 | 0.679, 0.908, 0.75x | 3.39, 1.3, 2.62x | 11, 1.55, 7.09x | 65.1, 3.18, 20.44x |
+| Llama-3.1-8B | 32 on 8, 128 | 0.463, 0.447, 1.04x | 2.33, 0.491, 4.74x | 7.56, 0.733, 10.31x | 44.8, 2.82, 15.91x |
+| Llama-2-7B | 32 on 32, 128 | 0.475, 0.41, 1.16x | 2.4, 0.859, 2.79x | 7.88, 1.89, 4.18x | 46.9, 10.4, 4.51x |
+| Phi-4 | 40 on 10, 128 | 0.597, 0.552, 1.08x | 2.95, 0.63, 4.68x | 9.55, 0.957, 9.98x | 56.7, 4.25, 13.32x |
+| LFM2-1.2B | 16 on 8, 64 | 0.087, 0.07, 1.24x | 0.644, 0.083, 7.76x | 2.09, 0.099, 21.13x | 12.4, 0.317, 39.26x |
+
+With 50 tokens before, shared reads take up to 0.23 ms longer in some shapes. That is a few percent of a token at most and does not show in the whole tokens
+above. They need 1.4 MiB more of the card's memory. In a chat about a document of 6900 tokens (`results/chat.txt`) the program writes 175 instead of 21 tokens
+per second and starts its first answer after 15.5 instead of 25.2 seconds. Told to compute as the original, the fork writes the same words (`results/same.txt`).
+
 Qwen2.5-7B-Instruct-1M (Q4_K_M), all of it on the RTX 2060:
 
 | Tokens before | Original | Shared reads | Blocks, 25% |

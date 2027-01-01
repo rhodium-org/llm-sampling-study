@@ -1,0 +1,35 @@
+uid: FND-0015
+type: finding
+status: proposed
+title: As the default, shared reads cost nothing that shows in short chats and win
+  from about 100 tokens on
+text: 'RTX 2060. Whole tokens of the 1.5B model, original and shared reads, medians
+  of five rounds in turns, ms: 4.87 and 4.89 with 20 tokens before, 4.92 and 4.95
+  with 50, 5.66 and 5.48 with 100, 6.06 and 4.92 with 200, 7.35 and 4.96 with 400.
+  The attention of all layers alone, in the shapes of nine common models from 12
+  query heads on 2 key heads to 32 on 32: from 300 tokens on shared reads are faster
+  in all of them, 2.6 to 91 times for one token and 1.7 to 11 times for a batch of
+  16. With 50 tokens before they take up to 0.23 ms longer in 5 of 18 cases, which
+  the whole tokens above do not show. They need 1.4 MiB more of the card''s memory.
+  In a chat about a document of 6900 tokens the program writes 175 instead of 21
+  tokens per second. Told to compute as the original, the fork writes the same ten
+  replies and the same chat, word for word. Of the nine models only Qwen2.5 with
+  1.5 and 7 billion weights were run; of the others only the shape of the attention
+  was, with random numbers.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0002
+  type: answers
+  stamp: sha256:2613ff4a6c1cd08722d95d542e78a7ed465b52a508195b10e8919410d645510b
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+attrs:
+  outcome: supports
+  evidence: results/short_chats_rtx2060.txt, results/shapes_rtx2060.txt, results/chat.txt,
+    results/same.txt
+  origin: ai
+key: 1352b5f9-6e3c-4fc5-b155-3de768bc5f72

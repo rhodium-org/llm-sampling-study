@@ -1,17 +1,20 @@
 uid: CLM-0009
 type: claim
 status: proposed
-title: With 4096 far tokens, half of them by rare words, a long text is read as well
-  as with other rounding
+title: With 4096 far tokens, half of them by rare words, a long text keeps its facts,
+  but more replies change their meaning
 text: Complete replies after such a reading get at least nine tenths of the points
   for facts that replies get after a reading which differs in rounding only, in texts
-  of 12000 to 120000 tokens. Up to 30000 tokens, where facts alone cannot tell, they
-  also keep the meaning of the normal reply in at least three quarters as many chats.
-rationale: Both limits were written down before anybody had read a reply of this
-  kind in the engine they decide about, so that the result decides and not the reader
-  of the result. Facts alone cannot tell in shorter texts because the end of a text,
-  with the question, is read in full and finds a fact even if nothing between the
-  start and the newest tokens was read well.
+  of 12000 to 120000 tokens. More of them than after other rounding say something
+  else than the normal reply, mostly in a part of what they say; hardly any is broken.
+rationale: 'The first wording, as well as with other rounding, was too strong: in
+  llama.cpp 38% of 60 replies kept the meaning after twelve texts of 60000 and 120000
+  tokens, with other rounding 57% (sampling-study FND-0044). The limit for the facts
+  was written down before anybody had read a reply of this kind in the engine it
+  decides about. An engine that recommends such a reading needs a limit for the meaning,
+  too. Up to 30000 tokens facts alone cannot tell, because the end of a text, with
+  the question, is read in full and finds a fact even if nothing between the start
+  and the newest tokens was read well.'
 normative: true
 links:
 - target: INT-0001

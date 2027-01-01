@@ -1,14 +1,13 @@
 NVIDIA GeForce RTX 2060, 595.99.02, 6144 MiB, 0 MiB, 0 %
 CPU(s):                                  16
 Model name:                              AMD Ryzen 7 PRO 4750G with Radeon Graphics
-CPU(s) scaling MHz:                      73%
+CPU(s) scaling MHz:                      83%
 rustc 1.101.0 (4fe83d837 2026-12-22)
 Cuda compilation tools, release 12.8, V12.8.93
 /w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf: OK
-/w/gguf/Qwen2.5-7B-Instruct-1M-Q4_K_M.gguf: OK
-    Finished `release` profile [optimized] target(s) in 29.42s
-== 19:53:27 bbb2c08 longchat : time single batches of a prompt at several lengths (ferrous-fork REQ-0016, REQ-0029)
-    Finished `release` profile [optimized] target(s) in 33.59s
+    Finished `release` profile [optimized] target(s) in 27.19s
+== 10:30:36 b3e926b read : half of the far tokens are where the rare words of a batch were said before, and no random block counts more than 16 times, as in the llama.cpp fork; --read-limit is gone (ferrous-fork REQ-0012, REQ-0027, REQ-0033, REQ-0034)
+    Finished `release` profile [optimized] target(s) in 33.56s
 test attn::blocks::tests::a_drawn_block_counts_one_over_its_probability ... ok
 test attn::blocks::tests::blocks_are_chosen_as_in_the_llama_cpp_fork ... ok
 test attn::blocks::tests::four_at_once_add_up_like_one_at_a_time ... ok
@@ -23,14 +22,22 @@ test attn::tests::a_prompt_can_be_read_with_one_list_per_layer ... ok
 test attn::tests::chosen_blocks_match_double_precision_and_are_reported ... ok
 test attn::tests::model::a_model_split_between_card_and_processor ... ok
 test attn::tests::model::a_model_with_experts ... ok
+test attn::tests::model::a_model_with_short_convolutions ... ok
 test attn::tests::model::a_model_without_a_card ... ok
+test attn::tests::model::a_second_model_guesses_with_shared_reads ... ok
+test attn::tests::model::a_second_model_guesses_without_a_card ... ok
 test attn::tests::model::a_whole_model_on_the_card ... ok
 test attn::tests::model::a_whole_model_on_the_processor ... ok
 test attn::tests::model::layers_with_a_sliding_window_keep_the_normal_attention ... ok
 test attn::tests::model::options_say_what_is_wrong_with_them ... ok
 test attn::tests::model::several_guesses_at_once_read_everything ... ok
+test attn::tests::model::the_commands_start_with_shared_reads ... ok
+test attn::tests::model::where_nothing_is_shared_the_original_loops_stay ... ok
 test attn::tests::model::without_a_card_the_last_step_is_the_same ... ok
 test attn::tests::shared_reads_match_double_precision_as_well_as_the_original_does ... ok
+test attn::words::tests::a_rare_word_leads_back_to_its_block ... ok
+test attn::words::tests::the_words_are_those_of_the_memory ... ok
+test attn::words::tests::words_lead_to_the_same_blocks_as_in_the_llama_cpp_fork ... ok
 test direct_io_unix::tests::concurrent_waves_are_byte_exact ... ok
 test direct_io_unix::tests::truncated_file_is_an_error_and_reader_recovers ... ok
 test tests::test_all_quant_cpu_and_cuda_vs_fp32_ref ... ok
@@ -53,4 +60,4 @@ test tests::test_strict_exact_q8_1_cpu_vs_gpu_parity ... ok
 test tests::test_tiered_lru_direct_nvme_and_ngram_spec ... ok
 test tests::test_tokenizer_pretokenize_and_chat_templates ... ok
 test tests::test_wave7a_fused_attn_indirect_moe_and_2row_vnni ... ok
-test result: ok. 44 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 53.11s
+test result: ok. 52 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 60.60s

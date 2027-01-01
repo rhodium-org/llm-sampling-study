@@ -1,0 +1,170 @@
+# Qwen2.5-0.5B
+NVIDIA GeForce RTX 2060 | 24 layers, 14 query heads on 2 key heads, 64 values each
+    50 tokens before,  1 at once  original         0.312    0.311    0.306
+    50 tokens before,  1 at once  shared           0.302    0.301    0.296
+    50 tokens before, 16 at once  original         0.362    0.355    0.354
+    50 tokens before, 16 at once  shared           0.465    0.462    0.459
+   300 tokens before,  1 at once  original         2.364    2.359    2.354
+   300 tokens before,  1 at once  shared           0.359    0.356    0.352
+   300 tokens before, 16 at once  original         2.544    2.530    2.522
+   300 tokens before, 16 at once  shared           0.479    0.476    0.474
+  1000 tokens before,  1 at once  original         7.948    7.943    7.936
+  1000 tokens before,  1 at once  shared           0.373    0.371    0.366
+  1000 tokens before, 16 at once  original         8.303    8.275    8.270
+  1000 tokens before, 16 at once  shared           1.112    1.107    1.104
+  6000 tokens before,  1 at once  original        47.465   47.433   47.423
+  6000 tokens before,  1 at once  shared           0.520    0.518    0.515
+  6000 tokens before, 16 at once  original        49.092   49.030   49.013
+  6000 tokens before, 16 at once  shared           4.463    4.331    4.295
+
+# Qwen2.5-1.5B
+NVIDIA GeForce RTX 2060 | 28 layers, 12 query heads on 2 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.294    0.294    0.289
+    50 tokens before,  1 at once  shared           0.387    0.386    0.381
+    50 tokens before, 16 at once  original         0.422    0.416    0.415
+    50 tokens before, 16 at once  shared           0.646    0.645    0.643
+   300 tokens before,  1 at once  original         1.970    1.968    1.961
+   300 tokens before,  1 at once  shared           0.450    0.448    0.443
+   300 tokens before, 16 at once  original         2.237    2.213    2.203
+   300 tokens before, 16 at once  shared           0.672    0.666    0.664
+  1000 tokens before,  1 at once  original         6.390    6.385    6.375
+  1000 tokens before,  1 at once  shared           0.487    0.485    0.480
+  1000 tokens before, 16 at once  original         7.379    7.237    7.159
+  1000 tokens before, 16 at once  shared           1.633    1.608    1.576
+  6000 tokens before,  1 at once  original        37.913   37.899   37.893
+  6000 tokens before,  1 at once  shared           0.806    0.804    0.801
+  6000 tokens before, 16 at once  original        44.018   42.940   42.908
+  6000 tokens before, 16 at once  shared           5.987    5.812    5.638
+
+# Qwen2.5-7B
+NVIDIA GeForce RTX 2060 | 28 layers, 28 query heads on 4 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.333    0.332    0.328
+    50 tokens before,  1 at once  shared           0.501    0.500    0.495
+    50 tokens before, 16 at once  original         0.811    0.798    0.791
+    50 tokens before, 16 at once  shared           0.566    0.561    0.558
+   300 tokens before,  1 at once  original         1.990    1.988    1.980
+   300 tokens before,  1 at once  shared           0.739    0.737    0.733
+   300 tokens before, 16 at once  original         4.688    4.586    4.415
+   300 tokens before, 16 at once  shared           1.190    1.176    1.173
+  1000 tokens before,  1 at once  original         6.421    6.416    6.412
+  1000 tokens before,  1 at once  shared           0.845    0.842    0.837
+  1000 tokens before, 16 at once  original        15.589   15.227   15.101
+  1000 tokens before, 16 at once  shared           2.784    2.665    2.642
+  6000 tokens before,  1 at once  original        38.129   38.116   38.112
+  6000 tokens before,  1 at once  shared           1.786    1.773    1.768
+  6000 tokens before, 16 at once  original        94.436   93.383   91.644
+  6000 tokens before, 16 at once  shared          13.670   13.657   13.644
+
+# Qwen3-0.6B
+NVIDIA GeForce RTX 2060 | 28 layers, 16 query heads on 8 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.406    0.403    0.398
+    50 tokens before,  1 at once  shared           0.355    0.350    0.345
+    50 tokens before, 16 at once  original         0.651    0.645    0.639
+    50 tokens before, 16 at once  shared           0.419    0.418    0.417
+   300 tokens before,  1 at once  original         2.035    2.032    2.026
+   300 tokens before,  1 at once  shared           0.383    0.381    0.377
+   300 tokens before, 16 at once  original         3.686    3.588    3.553
+   300 tokens before, 16 at once  shared           1.108    1.102    1.100
+  1000 tokens before,  1 at once  original         6.607    6.604    6.599
+  1000 tokens before,  1 at once  shared           0.575    0.573    0.568
+  1000 tokens before, 16 at once  original        13.837   13.716   13.679
+  1000 tokens before, 16 at once  shared           2.827    2.806    2.793
+  6000 tokens before,  1 at once  original        39.172   39.158   39.151
+  6000 tokens before,  1 at once  shared           2.375    2.371    2.367
+  6000 tokens before, 16 at once  original        82.796   81.727   81.721
+  6000 tokens before, 16 at once  shared          15.333   15.165   15.113
+
+# Qwen3-30B-A3B
+NVIDIA GeForce RTX 2060 | 48 layers, 32 query heads on 4 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.679    0.677    0.674
+    50 tokens before,  1 at once  shared           0.908    0.906    0.903
+    50 tokens before, 16 at once  original         1.652    1.625    1.603
+    50 tokens before, 16 at once  shared           1.135    1.130    1.128
+   300 tokens before,  1 at once  original         3.392    3.389    3.384
+   300 tokens before,  1 at once  shared           1.296    1.290    1.284
+   300 tokens before, 16 at once  original         9.716    9.433    9.138
+   300 tokens before, 16 at once  shared           2.616    2.581    2.567
+  1000 tokens before,  1 at once  original        10.968   10.963   10.953
+  1000 tokens before,  1 at once  shared           1.546    1.544    1.536
+  1000 tokens before, 16 at once  original        32.708   32.156   31.666
+  1000 tokens before, 16 at once  shared           5.830    5.722    5.697
+  6000 tokens before,  1 at once  original        65.076   65.061   65.059
+  6000 tokens before,  1 at once  shared           3.183    3.145    3.137
+  6000 tokens before, 16 at once  original       223.891  215.923  215.923
+  6000 tokens before, 16 at once  shared          29.307   28.040   27.877
+
+# Llama-3.1-8B
+NVIDIA GeForce RTX 2060 | 32 layers, 32 query heads on 8 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.463    0.462    0.458
+    50 tokens before,  1 at once  shared           0.447    0.442    0.438
+    50 tokens before, 16 at once  original         1.110    1.098    1.074
+    50 tokens before, 16 at once  shared           0.632    0.627    0.624
+   300 tokens before,  1 at once  original         2.325    2.321    2.316
+   300 tokens before,  1 at once  shared           0.491    0.490    0.486
+   300 tokens before, 16 at once  original         6.578    6.376    6.094
+   300 tokens before, 16 at once  shared           1.626    1.606    1.604
+  1000 tokens before,  1 at once  original         7.557    7.552    7.548
+  1000 tokens before,  1 at once  shared           0.733    0.731    0.727
+  1000 tokens before, 16 at once  original        25.193   24.352   24.254
+  1000 tokens before, 16 at once  shared           4.298    4.247    4.213
+  6000 tokens before,  1 at once  original        44.812   44.803   44.795
+  6000 tokens before,  1 at once  shared           2.816    2.797    2.791
+  6000 tokens before, 16 at once  original       152.440  150.638  150.638
+  6000 tokens before, 16 at once  shared          23.083   22.629   22.590
+
+# Llama-2-7B
+NVIDIA GeForce RTX 2060 | 32 layers, 32 query heads on 32 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.475    0.473    0.468
+    50 tokens before,  1 at once  shared           0.410    0.409    0.404
+    50 tokens before, 16 at once  original         1.160    1.146    1.118
+    50 tokens before, 16 at once  shared           1.089    1.085    1.081
+   300 tokens before,  1 at once  original         2.400    2.396    2.391
+   300 tokens before,  1 at once  shared           0.859    0.857    0.852
+   300 tokens before, 16 at once  original         7.836    7.617    7.409
+   300 tokens before, 16 at once  shared           4.490    4.468    4.428
+  1000 tokens before,  1 at once  original         7.880    7.873    7.864
+  1000 tokens before,  1 at once  shared           1.887    1.883    1.879
+  1000 tokens before, 16 at once  original        26.421   26.393   26.373
+  1000 tokens before, 16 at once  shared          13.670   13.585   13.554
+  6000 tokens before,  1 at once  original        46.887   46.868   46.860
+  6000 tokens before,  1 at once  shared          10.390   10.367   10.355
+  6000 tokens before, 16 at once  original       176.133  176.094  176.094
+  6000 tokens before, 16 at once  shared          80.130   79.478   79.457
+
+# Phi-4
+NVIDIA GeForce RTX 2060 | 40 layers, 40 query heads on 10 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.597    0.592    0.586
+    50 tokens before,  1 at once  shared           0.552    0.548    0.542
+    50 tokens before, 16 at once  original         1.586    1.566    1.512
+    50 tokens before, 16 at once  shared           0.837    0.830    0.809
+   300 tokens before,  1 at once  original         2.947    2.939    2.934
+   300 tokens before,  1 at once  shared           0.630    0.628    0.624
+   300 tokens before, 16 at once  original         9.151    9.143    8.705
+   300 tokens before, 16 at once  shared           2.167    2.094    2.077
+  1000 tokens before,  1 at once  original         9.551    9.542    9.536
+  1000 tokens before,  1 at once  shared           0.957    0.953    0.949
+  1000 tokens before, 16 at once  original        32.822   32.788   32.769
+  1000 tokens before, 16 at once  shared           5.763    5.747    5.687
+  6000 tokens before,  1 at once  original        56.659   56.643   56.639
+  6000 tokens before,  1 at once  shared           4.255    4.242    4.230
+  6000 tokens before, 16 at once  original       196.361  196.196  196.196
+  6000 tokens before, 16 at once  shared          30.319   30.302   30.251
+
+# LFM2-1.2B
+NVIDIA GeForce RTX 2060 | 6 layers, 16 query heads on 8 key heads, 64 values each
+    50 tokens before,  1 at once  original         0.087    0.086    0.082
+    50 tokens before,  1 at once  shared           0.070    0.069    0.063
+    50 tokens before, 16 at once  original         0.147    0.145    0.141
+    50 tokens before, 16 at once  shared           0.079    0.079    0.078
+   300 tokens before,  1 at once  original         0.644    0.643    0.638
+   300 tokens before,  1 at once  shared           0.083    0.082    0.078
+   300 tokens before, 16 at once  original         1.017    1.014    1.010
+   300 tokens before, 16 at once  shared           0.202    0.202    0.198
+  1000 tokens before,  1 at once  original         2.092    2.090    2.085
+  1000 tokens before,  1 at once  shared           0.099    0.098    0.093
+  1000 tokens before, 16 at once  original         3.349    3.336    3.328
+  1000 tokens before, 16 at once  shared           0.493    0.491    0.490
+  6000 tokens before,  1 at once  original        12.446   12.433   12.429
+  6000 tokens before,  1 at once  shared           0.317    0.312    0.310
+  6000 tokens before, 16 at once  original        24.677   24.620   24.604
+  6000 tokens before, 16 at once  shared           2.656    2.635    2.631
