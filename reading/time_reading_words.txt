@@ -4,3 +4,12 @@ laptop, 4096 far tokens: DISTURBED, again, others used 0.65 processors, started 
 laptop, 4096 far tokens: read 29982 tokens in 663.9 s
 laptop, 4096 far tokens: ATTN_READ 72 of 118 batches with lists, 0.2699 of the cells of these, a cell counted up to 16 times, 0 layers in full, 4608 blocks by words
 laptop, 4096 far tokens: quiet, others used 0.52 processors, started 08:18
+laptop, 1024 far tokens: read 29982 tokens in 712.5 s
+laptop, 1024 far tokens: ATTN_READ 96 of 118 batches with lists, 0.1439 of the cells of these, a cell counted up to 16 times, 0 layers in full, 1536 blocks by words
+laptop, 1024 far tokens: DISTURBED, again, others used 2.35 processors, started 08:32
+laptop, 1024 far tokens: read 29982 tokens in 527.4 s
+laptop, 1024 far tokens: ATTN_READ 96 of 118 batches with lists, 0.1439 of the cells of these, a cell counted up to 16 times, 0 layers in full, 1536 blocks by words
+laptop, 1024 far tokens: quiet, others used 0.41 processors, started 09:21
+laptop, 1024 far tokens, all random with full weight, as before: read 29982 tokens in 538.2 s
+laptop, 1024 far tokens, all random with full weight, as before: ATTN_READ 96 of 118 batches with lists, 0.1439 of the cells of these, a cell counted up to 71 times, 0 layers in full, 0 blocks by words
+laptop, 1024 far tokens, all random with full weight, as before: quiet, others used 0.53 processors, started 09:33

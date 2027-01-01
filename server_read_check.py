@@ -6,7 +6,7 @@ Any model will do to see that it works; with a real one the replies also say how
 every chat takes the place of the one before, which the server puts aside and takes back. Every batch that is read with lists has to get half of its far
 tokens by words: fewer would mean a chat that lost its words on the way."""
 import json, os, re, subprocess, sys, tempfile, time, urllib.request as U; from concurrent.futures import ThreadPoolExecutor
-L = os.environ.get("LLAMA_CPP", "../llama.cpp"); N = int(sys.argv[2]) if len(sys.argv) > 2 else 14000; FAR = sys.argv[3] if len(sys.argv) > 3 else "4096"; PORT = 18432; LOG = os.path.join(tempfile.gettempdir(), "server_read.log")
+L = os.environ.get("LLAMA_CPP", "../llama.cpp"); N = int(sys.argv[2]) if len(sys.argv) > 2 else 14000; FAR = sys.argv[3] if len(sys.argv) > 3 else "4096"; PORT = int(os.environ.get("PORT", 18432)); LOG = os.path.join(tempfile.gettempdir(), f"server_read_{PORT}.log")
 ONE = "-np 1" in os.environ.get("MORE", ""); chats = [[int(t) for t in l.split()[1:]] for l in open("longf.txt")]; A, B, C = (c[:N] for c in sorted(chats, key=len)[-3:]); more = C[2000:2000 + N // 3]
 if "VOCAB" in os.environ: A, B, more = ([t % int(os.environ["VOCAB"]) for t in x] for x in (A, B, more))      # for small test models
 def post(path, **x): return json.load(U.urlopen(U.Request(f"http://127.0.0.1:{PORT}{path}", json.dumps(x).encode(), {"Content-Type": "application/json"}), timeout=3600))
