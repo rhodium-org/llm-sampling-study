@@ -4,20 +4,22 @@ Can random sampling replace part of the arithmetic of a language model, and is i
 their results. What worked is in the engine: [rhodium-org/llama.cpp](https://github.com/rhodium-org/llama.cpp), branch
 `output-elimination`.
 
-**Short answer:** not for the weights, but yes for the past. In a long chat a model spends most of its time looking back at earlier
-tokens. Reading a quarter of them, in random blocks guided by where it looked before, gives replies as good as the full
-computation, and saves more the longer the chat is. Reading a long prompt can be made linear in its length in a similar way, at some cost.
+**Short answer:** not for the weights, but yes for the past. In a long chat a model spends most of its time looking back at
+earlier tokens. Reading a quarter of them, in random blocks guided by where it looked before, saves more the longer the chat is.
+The replies keep their facts, but about 8 in 100 more of them say something else than rounding alone would make them say. Reading
+a long prompt can be made linear in its length in a similar way, at about twice that cost.
 
-Everything here can be repeated from this repository, public models (Qwen2.5-0.5B-Instruct and Qwen2.5-1.5B-Instruct) and the
-documentation of llama.cpp. All processor times are from one laptop (Intel i5-8265U, 4 threads), all card times from an RTX 2060 and
-an RX 5700 XT. Other machines will differ.
+Everything here can be repeated from this repository, public models (Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct and
+Qwen2.5-7B-Instruct-1M) and the documentation of llama.cpp. Processor times are from a laptop (Intel i5-8265U, 4 threads) and,
+where it says so, from a desktop computer (AMD Ryzen 7 PRO 4750G, 8 threads), card times from an RTX 2060 and an RX 5700 XT. Other
+machines will differ.
 
 ## What was found
 
 | Idea | Result | Finding |
 |---|---|---|
-| Guided random blocks: read a quarter of the past | Replies as good as with other rounding, up to 120000 tokens; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 8 times on a desktop processor, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024, FND-0041, FND-0043 |
-| Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, 30000 in 11 minutes instead of 21 on a laptop, with the facts of normal reading | FND-0034, FND-0037, FND-0038, FND-0040, FND-0043 |
+| Guided random blocks: read a quarter of the past | As many facts as with other rounding, up to 120000 tokens, but 8 in 100 more replies change their meaning; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 8 times on a desktop processor, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024, FND-0041, FND-0043, FND-0045 |
+| Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, 30000 in 11 minutes instead of 21 on a laptop; as many facts as after normal reading, but 15 in 100 more replies change their meaning | FND-0034, FND-0037, FND-0038, FND-0040, FND-0043, FND-0045 |
 | Let the newest words of a chat lead its reply, too | They lead to 95% of what an answer needs, but the replies do not get better | FND-0036, FND-0039 |
 | Read a long prompt with random blocks only, each counting in full | No facts lost up to 30000 tokens, many at 120000 | FND-0030, FND-0032, FND-0037 |
 | Averages of far blocks, a fixed butterfly | Little or no gain on a finished model | FND-0028, FND-0029 |
@@ -51,7 +53,7 @@ rounding, and still changes the wording of most replies.
 Of the 26 replies with other rounding 12 say the same as the normal one, 12 differ in some content, 2 are broken; with a quarter read 12, 11 and 3, with
 an eighth 10.5, 12 and 3.5, with the cut 14, 11 and 1. What the readers were told, and what these steps mean, is in `readers.md`.
 
-With a quarter read no loss was found; with an eighth, answers got worse when the question needs the whole text. Both models say so. Intervals:
+With a quarter read no loss was found in these 26 chats; with an eighth, answers got worse when the question needs the whole text. Both models say so. Intervals:
 `judgeblocks_tally.txt`, `readers_tally.txt`. There are only four chats near the model's limit of 32768 tokens, and one small model.
 
 ## How fast?
@@ -132,12 +134,21 @@ written down before anybody read a reply: nine tenths of the points that other r
 | everything / 25% guided blocks | 46, 10.5 | 106, 17 | 98.5, 14 |
 | 4096 far tokens / 25% guided blocks | 50, 9 | 101.5, 12.5 | 99, 10.5 |
 
-The replies keep the facts. Whether they also say the same as the normal reply is a stricter question, and there reading with far tokens does lose
-something. Over the twelve long texts 57% of the replies keep the meaning with other rounding. With guided blocks it is 52%, a difference that can be
-chance (p 0.19; the second reader alone sees more of it, p 0.03). After reading with 4096 far tokens it is 38%, alone and together with guided blocks,
-and that is more than chance (18 points fewer, 95% interval 5 to 32, p 0.014; together 4 to 33, p 0.016). Most of the others differ in some content
+The replies keep the facts. Whether they also say the same as the normal reply is a stricter question, and there something is lost. Over the twelve
+long texts 57% of the replies keep the meaning with other rounding, 52% with guided blocks (p 0.19) and 38% after reading with 4096 far tokens, alone
+and together with guided blocks (18 points fewer, 95% interval 5 to 32, p 0.014; together 4 to 33, p 0.016). Most of the others differ in some content
 and still answer in the same way. Broken, or saying something substantially different, are 0.5 of 60 replies with other rounding, 0.5 with far tokens,
 1 with guided blocks and 3.5 with both (FND-0044, `long/all_tally.txt`; the scale and the instructions of the readers: `readers.md`).
+
+The loss with guided blocks could be chance in these texts alone. Over all replies that were judged, here and in a second engine,
+[ferrous-llm](https://github.com/rhodium-org/llm-sampling-study/tree/ferrous-v1/engines/ferrous-llm), it probably is not (FND-0045,
+`long/engines_tally.txt`):
+
+| | Replies judged | Same meaning as the normal reply | with other rounding | Fewer in 100 (95% interval) | p |
+|---|---|---|---|---|---|
+| 25% guided blocks | 144 | 77.5 | 88.5 | 8 (1 to 14) | 0.036 |
+| 4096 far tokens | 92 | 45.5 | 59.5 | 15 (6 to 24) | 0.007 |
+| both | 92 | 42.5 | 59.5 | 18 (10 to 28) | 0.001 |
 
 Both methods together are weaker at one kind of question, to collect four statements about one thing from all over a long text: 34 of 48 points, each
 alone 39 and 40, other rounding 40. Letting the newest words of a chat lead its reply to such places was tried: they find them, but the replies do not
@@ -162,6 +173,7 @@ With fewer far tokens more is lost (`long/t30_tally.txt`, `long/unseen_tally.txt
 | `track/`, `blocks/`, `shared/` | Where attention goes, reading in blocks, shared reads: each with its own README |
 | `run_replies.sh`, `replies/`, `judgeblocks/` | The long chats: replies, reading sheets, scores |
 | `readers.md`, `test_readers.py` | What the readers were told, word for word, and a check that no file of scores is missing |
+| `tally_engines.py`, `long/engines_tally.txt` | How often the meaning survives, over all scores of two engines |
 | `tallyreaders.py`, `readers_tally.txt` | Two different models as readers of the same sheets |
 | `long/`, `mklong120.py`, `long120.json`, `gpu/long_texts.sh` | Texts of 60000 and 120000 tokens with a 7B model: replies, sheets, scores |
 | `mkjudge120.py`, `tally120.py`, `mkjudge30.py`, `tally30.py` | Their sheets and scores, and the decisions that were written down before |

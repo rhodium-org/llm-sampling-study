@@ -1,0 +1,20 @@
+uid: REQ-0028
+type: requirement
+status: proposed
+title: Put all blind scores of a method into one test
+text: How often the meaning of the normal reply survives is also tested over all
+  replies that were judged with a method, in every engine whose scores are published,
+  beside other rounding. A chat or text counts as one case, however many questions,
+  readers and engines it has. The output gives the same test for each engine, each
+  length and each reader alone, and for the facts.
+rationale: 'A set of 16 or 60 replies shows a large loss only, so a small one can
+  look like chance in every set and still be there. The question came up when guided
+  blocks missed the limit for the meaning in a second engine, after the scores of
+  both were known: what this test says is not a decision that was written down before.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

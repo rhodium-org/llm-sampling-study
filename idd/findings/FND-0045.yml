@@ -1,0 +1,24 @@
+uid: FND-0045
+type: finding
+status: proposed
+title: Over two engines a quarter of the past costs the meaning of about 8 replies
+  in 100, and no facts
+text: 'All 144 replies judged with 25% guided blocks, 102 from llama.cpp and 42 from
+  ferrous-llm, about 50 chats and texts, two readers: 77.5 keep the meaning of the
+  normal reply, with other rounding 88.5. That is 7.6 fewer in 100, 95% interval
+  1.1 to 14.5, p 0.036. Each engine alone, each length alone and the first of the
+  two readers alone leave it within chance, which is why it was first read as no
+  loss. The facts are as many, 0.3 in 100 more, p 0.91. Reading with 4096 far tokens
+  costs the meaning of 15.2 replies in 100, p 0.007, both together 18.5, p 0.001,
+  over 92 replies each, and no facts either. So none of the three is free by the
+  strict measure, that a reply should say the same.'
+normative: true
+links:
+- target: REQ-0028
+  type: answers
+  stamp: sha256:881d9328a881787caa69537f98ebcdc777bf38bdee6b559dea914d2cb5a610e9
+attrs:
+  outcome: mixed
+  evidence: long/engines_tally.txt, tally_engines.py, the scores of ferrous-llm at
+    the tag ferrous-v1
+  origin: ai

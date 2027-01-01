@@ -1,0 +1,15 @@
+uid: TEST-0030
+type: test
+status: proposed
+title: The test over all engines counts every reply once and finds nothing where
+  there is nothing
+text: tally_engines.py stops if a set does not have the number of replies of its
+  sheet or a reader is missing, if other rounding against itself gives a difference
+  or a p below 1, or if a way that loses every reply does not give a p below 0.001.
+normative: false
+links:
+- target: REQ-0028
+  type: verifies
+  stamp: sha256:881d9328a881787caa69537f98ebcdc777bf38bdee6b559dea914d2cb5a610e9
+attrs:
+  origin: ai
