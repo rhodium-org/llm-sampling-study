@@ -46,6 +46,11 @@ t60 3 word1024 follow,exact
 t60 3 word4096 follow,exact,b0.25
 t60 3 batch follow,exact
 t60 3 far1024 follow,exact
+# how text 0 looks in the quick measure
+t120 0 far1024 follow
+t120 0 far4096 follow
+t120 0 batch follow
+t60 0 batch follow
 # three more texts per length, in the ways that matter
 t120 4 all exact,b0.25
 t120 4 word4096 follow,exact,b0.25
@@ -87,8 +92,3 @@ speed 30 all 2
 # the same without the card, on the processor of that computer, and whole tokens
 processor 1
 processor 2
-# how text 0 looks in the quick measure
-t120 0 far1024 follow
-t120 0 far4096 follow
-t120 0 batch follow
-t60 0 batch follow
