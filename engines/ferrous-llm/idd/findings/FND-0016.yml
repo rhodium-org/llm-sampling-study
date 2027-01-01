@@ -1,0 +1,25 @@
+uid: FND-0016
+type: finding
+status: proposed
+title: Larger batches do not make this engine read faster
+text: RTX 2060, a text of 15969 tokens. With shared reads it is read in 41.5 s in
+  batches of 16 tokens, 40.4 of 32, 41.0 of 64 and 43.7 of 128; with 4096 far tokens
+  led by rare words in 39.4, 38.3, 38.3 and 40.4; with the attention of the original
+  in 93.8 of 16 and 91.1 of 64. So the matrix products take about 2 ms per token
+  however many tokens are read at once, and they are what a prompt waits for once
+  the attention is cheap. llama.cpp reads 512 tokens at once and needs 13.1 s for
+  30000 tokens on the same card (sampling-study FND-0038), this engine 88 s with
+  shared reads. Batches of 16 stay.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0007
+  type: answers
+  stamp: sha256:d9c565cc8918438a38bb84d29da69e7c677f466b4086231658cc1a26bd821ee9
+attrs:
+  outcome: supports
+  evidence: results/batches_rtx2060.txt, results/timing_rtx2060.txt
+  origin: ai
+key: b23fa0a7-f523-41e6-b71d-36dd228c45ec

@@ -1,0 +1,49 @@
+# one text of 15969 tokens read in batches of 16, 32, 64 and 128 tokens on an RTX 2060 (batches.sh): batch SIZE read CHAT TOKENS SECONDS WAY | tokens per second in each fifth
+batch 16 read 1 15969 93.76 normal | 365 229 169 135 112
+batch 16 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 16 shared 1 15970 6.58 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 374 7877 389 61080 382
+batch 16 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place is closed on Sundays.\u000a\u000a"
+batch 16 read 1 15969 41.47 shared | 454 414 384 359 337
+batch 16 work read 1 Attention   : shared reads in 999 of 999 passes
+batch 16 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 16 shared 1 15970 6.57 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 374 7877 389 61080 382
+batch 16 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place is closed on Sundays.\u000a\u000a"
+batch 16 read 1 15969 39.42 shared+far4096+max16+words | 460 413 384 382 396
+batch 16 work read 1 Attention   : shared reads in 720 of 999 passes | far tokens: 279 of 999 batches read 40.1% of the past, 17379 blocks by words
+batch 16 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 16 shared 1 15970 6.56 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 374 7877 389 61080 382
+batch 16 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place is closed on Sundays.\u000a\u000a"
+batch 32 read 1 15969 40.36 shared | 480 426 393 365 341
+batch 32 work read 1 Attention   : shared reads in 500 of 500 passes
+batch 32 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 32 shared 1 15970 6.56 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 1380 279 7216 8471 374
+batch 32 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place where the tour starts is"
+batch 32 read 1 15969 38.26 shared+far4096+max16+words | 476 426 393 393 410
+batch 32 work read 1 Attention   : shared reads in 360 of 500 passes | far tokens: 140 of 500 batches read 40.1% of the past, 8933 blocks by words
+batch 32 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 32 shared 1 15970 6.57 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 1380 279 7216 8471 374
+batch 32 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place where the tour starts is"
+batch 64 read 1 15969 91.12 normal | 381 237 175 138 114
+batch 64 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 64 shared 1 15970 6.57 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 374 7877 389 61080 382
+batch 64 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place is closed on Sundays.\u000a\u000a"
+batch 64 read 1 15969 41.01 shared | 474 426 389 358 331
+batch 64 work read 1 Attention   : shared reads in 250 of 250 passes
+batch 64 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 64 shared 1 15970 6.56 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 1380 279 7216 8471 374
+batch 64 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place where the tour starts is"
+batch 64 read 1 15969 38.30 shared+far4096+max16+words | 484 430 389 390 407
+batch 64 work read 1 Attention   : shared reads in 180 of 250 passes | far tokens: 70 of 250 batches read 40.4% of the past, 4480 blocks by words
+batch 64 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 64 shared 1 15970 6.57 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 1380 279 7216 8471 374
+batch 64 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place where the tour starts is"
+batch 128 read 1 15969 43.74 shared | 481 413 364 325 297
+batch 128 work read 1 Attention   : shared reads in 125 of 125 passes
+batch 128 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 128 shared 1 15970 6.56 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 1380 279 7216 8471 374
+batch 128 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place where the tour starts is"
+batch 128 read 1 15969 40.39 shared+far4096+max16+words | 478 412 363 363 382
+batch 128 work read 1 Attention   : shared reads in 90 of 125 passes | far tokens: 35 of 125 batches read 41.0% of the past, 2240 blocks by words
+batch 128 work shared 1 Attention   : shared reads in 60 of 60 passes
+batch 128 shared 1 15970 6.56 60 60 | 28715 389 279 1995 3897 304 279 9293 11 1588 525 279 11253 311 697 4755 1447 16 13 3070 9064 1558 279 23971 7216 1191 30 1019 256 481 576 23971 7216 8471 518 279 10200 18126 382 17 13 3070 1925 892 1899 374 429 1992 7877 30 1019 256 481 576 1992 374 7877 389 61080 382
+batch 128 text shared 1 "Based on the information provided in the documents, here are the answers to your questions:\u000a\u000a1. **Where does the museum tour start?**\u000a   - The museum tour starts at the north gate.\u000a\u000a2. **On which day is that place closed?**\u000a   - The place is closed on Sundays.\u000a\u000a"

@@ -101,6 +101,11 @@ three rounds, ten seconds of rest before each; median, and smallest and largest 
 (x) = times as fast as the loops of the original. About 80 ms of every token are matrix products and stay. This processor has no AVX-512, for which the
 engine has better code.
 
+One layer alone in the shapes of the nine models (`results/shapes_laptop.txt`): a batch of 16 tokens of a prompt is faster with shared reads in all of them and
+at every length, 1.1 to 4.4 times. One new token is 1.2 to 3.1 times as fast from 1000 tokens on where four or more query heads share a key head. Where two
+do, as in Qwen3-0.6B, both are level up to 2000 tokens, and shared reads win from 4000 on. Where none do, as in Llama 2, one token takes the loops of the
+original, which are faster then.
+
 A batch of 16 tokens of a prompt, ms:
 
 | Tokens before | Loops of the original | Shared reads, same bits | With 1024 far tokens |
@@ -168,6 +173,9 @@ the words of the batch.
   hide it.
 - **Most of the gain of far tokens.** They cut the attention of a batch to a tenth, but this engine reads prompts in batches of 16 tokens with 31 ms of
   other work each, so a text of 30000 tokens takes a quarter less time and not nine tenths.
+- **Larger batches.** Reading 32, 64 or 128 tokens at once is no faster: a text of 15969 tokens takes 41.5 s in batches of 16 and 40.4, 41.0 and 43.7 s in
+  larger ones. So the matrix products cost about 2 ms per token however they are grouped. llama.cpp, with batches of 512, reads 30000 tokens in 13.1 s on the
+  same card, this engine in 88.
 - **The judgement of far tokens led by rare words.** The rule is the same, but 16 words lead 16 tokens here and 512 lead 512 in llama.cpp. What was read
   blind there does not count here, so the replies of this engine are judged by themselves.
 - **"The batch that asks for output sees everything."** In llama.cpp that batch has up to 512 tokens and holds the question. Here it has 16, which is too

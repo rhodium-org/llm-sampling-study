@@ -1,0 +1,171 @@
+# one layer on the processor of an Intel i5-8265U, 4 threads: THREADS=4 shapes.sh
+# Qwen2.5-0.5B
+one layer on the processor, 4 threads, 14 query heads on 2 key heads, 64 values each
+    50 tokens before,  1 at once  original         0.009    0.008    0.008
+    50 tokens before,  1 at once  shared           0.011    0.011    0.010
+    50 tokens before, 16 at once  original         0.177    0.136    0.118
+    50 tokens before, 16 at once  shared           0.114    0.101    0.088
+   300 tokens before,  1 at once  original         0.065    0.054    0.051
+   300 tokens before,  1 at once  shared           0.034    0.028    0.027
+   300 tokens before, 16 at once  original         0.868    0.556    0.448
+   300 tokens before, 16 at once  shared           0.524    0.442    0.326
+  1000 tokens before,  1 at once  original         0.246    0.198    0.179
+  1000 tokens before,  1 at once  shared           0.172    0.137    0.106
+  1000 tokens before, 16 at once  original         2.640    1.802    1.528
+  1000 tokens before, 16 at once  shared           1.483    1.064    0.901
+  6000 tokens before,  1 at once  original         1.180    0.786    0.675
+  6000 tokens before,  1 at once  shared           0.841    0.582    0.484
+  6000 tokens before, 16 at once  original        19.151   15.347   11.928
+  6000 tokens before, 16 at once  shared          16.979   11.309   10.575
+
+# Qwen2.5-1.5B
+one layer on the processor, 4 threads, 12 query heads on 2 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.017    0.017    0.016
+    50 tokens before,  1 at once  shared           0.020    0.019    0.019
+    50 tokens before, 16 at once  original         0.252    0.238    0.236
+    50 tokens before, 16 at once  shared           0.216    0.208    0.206
+   300 tokens before,  1 at once  original         0.105    0.103    0.102
+   300 tokens before,  1 at once  shared           0.087    0.086    0.085
+   300 tokens before, 16 at once  original         1.673    1.615    1.589
+   300 tokens before, 16 at once  shared           1.048    1.010    0.998
+  1000 tokens before,  1 at once  original         0.354    0.345    0.343
+  1000 tokens before,  1 at once  shared           0.285    0.275    0.271
+  1000 tokens before, 16 at once  original         4.165    3.471    3.281
+  1000 tokens before, 16 at once  shared           2.426    2.161    2.099
+  6000 tokens before,  1 at once  original         2.185    1.935    1.794
+  6000 tokens before,  1 at once  shared           1.240    1.121    1.072
+  6000 tokens before, 16 at once  original        36.714   35.095   35.040
+  6000 tokens before, 16 at once  shared          14.496   12.876   12.138
+
+# Qwen2.5-7B
+one layer on the processor, 4 threads, 28 query heads on 4 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.039    0.039    0.038
+    50 tokens before,  1 at once  shared           0.034    0.033    0.033
+    50 tokens before, 16 at once  original         0.601    0.575    0.570
+    50 tokens before, 16 at once  shared           0.403    0.394    0.346
+   300 tokens before,  1 at once  original         0.228    0.161    0.158
+   300 tokens before,  1 at once  shared           0.099    0.097    0.097
+   300 tokens before, 16 at once  original         4.231    2.742    2.571
+   300 tokens before, 16 at once  shared           1.560    1.410    1.320
+  1000 tokens before,  1 at once  original         0.969    0.596    0.575
+  1000 tokens before,  1 at once  shared           0.375    0.338    0.336
+  1000 tokens before, 16 at once  original        13.742    9.812    9.126
+  1000 tokens before, 16 at once  shared           5.316    4.763    4.587
+  6000 tokens before,  1 at once  original         8.181    7.485    7.192
+  6000 tokens before,  1 at once  shared           2.844    2.681    2.655
+  6000 tokens before, 16 at once  original       134.414  128.354  128.354
+  6000 tokens before, 16 at once  shared          32.358   31.316   30.244
+
+# Qwen3-0.6B
+one layer on the processor, 4 threads, 16 query heads on 8 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.023    0.023    0.022
+    50 tokens before,  1 at once  shared           0.030    0.030    0.029
+    50 tokens before, 16 at once  original         0.331    0.325    0.322
+    50 tokens before, 16 at once  shared           0.248    0.235    0.233
+   300 tokens before,  1 at once  original         0.096    0.095    0.094
+   300 tokens before,  1 at once  shared           0.102    0.100    0.099
+   300 tokens before, 16 at once  original         2.424    1.573    1.483
+   300 tokens before, 16 at once  shared           1.326    0.886    0.818
+  1000 tokens before,  1 at once  original         0.439    0.354    0.333
+  1000 tokens before,  1 at once  shared           0.486    0.399    0.383
+  1000 tokens before, 16 at once  original         9.346    6.055    5.634
+  1000 tokens before, 16 at once  shared           3.388    3.036    2.835
+  6000 tokens before,  1 at once  original         6.156    5.022    4.593
+  6000 tokens before,  1 at once  shared           4.474    3.791    3.716
+  6000 tokens before, 16 at once  original        83.937   77.762   75.902
+  6000 tokens before, 16 at once  shared          21.785   20.151   18.828
+
+# Qwen3-30B-A3B
+one layer on the processor, 4 threads, 32 query heads on 4 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.042    0.042    0.041
+    50 tokens before,  1 at once  shared           0.033    0.020    0.020
+    50 tokens before, 16 at once  original         0.402    0.380    0.373
+    50 tokens before, 16 at once  shared           0.283    0.253    0.247
+   300 tokens before,  1 at once  original         0.324    0.311    0.296
+   300 tokens before,  1 at once  shared           0.189    0.177    0.149
+   300 tokens before, 16 at once  original         4.699    3.127    2.913
+   300 tokens before, 16 at once  shared           2.460    1.589    1.523
+  1000 tokens before,  1 at once  original         1.162    1.087    1.060
+  1000 tokens before,  1 at once  shared           0.619    0.599    0.585
+  1000 tokens before, 16 at once  original        20.207   18.017   16.633
+  1000 tokens before, 16 at once  shared           6.068    5.315    5.070
+  6000 tokens before,  1 at once  original         9.237    8.495    8.267
+  6000 tokens before,  1 at once  shared           2.966    2.792    2.671
+  6000 tokens before, 16 at once  original       148.592  141.211  141.211
+  6000 tokens before, 16 at once  shared          35.187   34.328   33.762
+
+# Llama-3.1-8B
+one layer on the processor, 4 threads, 32 query heads on 8 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.044    0.044    0.044
+    50 tokens before,  1 at once  shared           0.040    0.039    0.039
+    50 tokens before, 16 at once  original         0.482    0.390    0.386
+    50 tokens before, 16 at once  shared           0.395    0.324    0.243
+   300 tokens before,  1 at once  original         0.207    0.196    0.188
+   300 tokens before,  1 at once  shared           0.141    0.139    0.138
+   300 tokens before, 16 at once  original         3.544    3.191    2.986
+   300 tokens before, 16 at once  shared           1.769    1.619    1.536
+  1000 tokens before,  1 at once  original         0.942    0.775    0.747
+  1000 tokens before,  1 at once  shared           0.603    0.509    0.489
+  1000 tokens before, 16 at once  original        17.982   14.208   12.647
+  1000 tokens before, 16 at once  shared           6.063    5.594    5.347
+  6000 tokens before,  1 at once  original        13.460   10.937   10.400
+  6000 tokens before,  1 at once  shared           5.335    4.466    4.364
+  6000 tokens before, 16 at once  original       164.555  155.256  155.256
+  6000 tokens before, 16 at once  shared          37.329   36.351   35.486
+
+# Llama-2-7B
+one layer on the processor, 4 threads, 32 query heads on 32 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.048    0.047    0.047
+    50 tokens before,  1 at once  shared           0.085    0.084    0.083
+    50 tokens before, 16 at once  original         0.474    0.435    0.414
+    50 tokens before, 16 at once  shared           0.406    0.376    0.374
+   300 tokens before,  1 at once  original         0.367    0.293    0.273
+   300 tokens before,  1 at once  shared           0.504    0.433    0.418
+   300 tokens before, 16 at once  original         5.093    4.031    3.782
+   300 tokens before, 16 at once  shared           3.049    2.637    2.472
+  1000 tokens before,  1 at once  original         2.959    2.544    1.929
+  1000 tokens before,  1 at once  shared           2.612    2.381    2.257
+  1000 tokens before, 16 at once  original        27.234   25.677   24.777
+  1000 tokens before, 16 at once  shared          10.184    9.258    8.914
+  6000 tokens before,  1 at once  original        14.901   12.997   11.802
+  6000 tokens before,  1 at once  shared          19.968   17.024   15.688
+  6000 tokens before, 16 at once  original       195.176  183.093  183.093
+  6000 tokens before, 16 at once  shared          76.261   59.469   59.422
+
+# Phi-4
+one layer on the processor, 4 threads, 40 query heads on 10 key heads, 128 values each
+    50 tokens before,  1 at once  original         0.030    0.029    0.029
+    50 tokens before,  1 at once  shared           0.029    0.028    0.028
+    50 tokens before, 16 at once  original         0.501    0.468    0.445
+    50 tokens before, 16 at once  shared           0.335    0.313    0.312
+   300 tokens before,  1 at once  original         0.272    0.252    0.249
+   300 tokens before,  1 at once  shared           0.293    0.280    0.258
+   300 tokens before, 16 at once  original         6.849    4.251    3.872
+   300 tokens before, 16 at once  shared           2.408    2.013    1.875
+  1000 tokens before,  1 at once  original         1.925    1.238    1.118
+  1000 tokens before,  1 at once  shared           1.156    0.794    0.655
+  1000 tokens before, 16 at once  original        20.324   16.161   15.343
+  1000 tokens before, 16 at once  shared           7.725    6.946    6.598
+  6000 tokens before,  1 at once  original        17.436   14.637   13.393
+  6000 tokens before,  1 at once  shared           7.445    6.135    5.875
+  6000 tokens before, 16 at once  original       204.492  201.914  201.914
+  6000 tokens before, 16 at once  shared          46.423   44.141   43.852
+
+# LFM2-1.2B
+one layer on the processor, 4 threads, 16 query heads on 8 key heads, 64 values each
+    50 tokens before,  1 at once  original         0.018    0.018    0.018
+    50 tokens before,  1 at once  shared           0.026    0.025    0.025
+    50 tokens before, 16 at once  original         0.239    0.234    0.234
+    50 tokens before, 16 at once  shared           0.162    0.161    0.103
+   300 tokens before,  1 at once  original         0.064    0.063    0.062
+   300 tokens before,  1 at once  shared           0.073    0.072    0.071
+   300 tokens before, 16 at once  original         1.080    1.008    0.953
+   300 tokens before, 16 at once  shared           0.648    0.606    0.604
+  1000 tokens before,  1 at once  original         0.228    0.222    0.219
+  1000 tokens before,  1 at once  shared           0.273    0.248    0.245
+  1000 tokens before, 16 at once  original         4.258    3.487    3.260
+  1000 tokens before, 16 at once  shared           3.106    2.065    1.819
+  6000 tokens before,  1 at once  original         3.788    3.022    2.885
+  6000 tokens before,  1 at once  shared           2.967    2.611    2.550
+  6000 tokens before, 16 at once  original        53.048   51.122   50.887
+  6000 tokens before, 16 at once  shared          14.799   13.545   13.094
