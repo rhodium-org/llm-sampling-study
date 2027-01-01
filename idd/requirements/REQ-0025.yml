@@ -1,0 +1,25 @@
+uid: REQ-0025
+type: requirement
+status: proposed
+title: Judge reading with far tokens and answering with guided blocks together
+text: 'Chats read with 4096 far tokens, half of them by rare words, are also answered
+  with 25% guided blocks: the 16 chats of 12000 to 30000 tokens, and the three texts
+  of 120000 and of 60000 tokens that did not shape the rules. Two different models
+  read the replies blind, in sheets that also hold replies that differ in rounding
+  only, each method alone, and a hidden copy of the normal reply. Both together are
+  recommended for a length if they get at least nine tenths of the points that other
+  rounding gets there. Otherwise the engine''s page says that they lose facts together,
+  and where.'
+rationale: 'Each method was judged alone so far, and nobody would use them that way:
+  who reads a long text faster also wants the answer faster. What one misreads, the
+  other can no longer make good. Written down on 1 January 2027 at 00:35, before
+  the replies to the 16 chats existed. Known by then: on the first of the three long
+  texts both together got 14 of 19 points at 120000 tokens, other rounding 15.5,
+  and 17 of 20 at 60000, other rounding 17.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

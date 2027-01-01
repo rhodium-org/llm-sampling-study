@@ -1,7 +1,7 @@
 """Scores of the blind reading of replies to long texts by two readers, two different models. usage: tally120.py NAME TEXT,TEXT...
 Reads long/NAME_key.json and long/NAME_reader1_TEXT.json, long/NAME_reader2_TEXT.json. The intervals (95%) are for the difference to replies that differ in
-rounding only (batch/exact); texts are drawn first, then questions, because the questions about one text share one reading. At the end the decisions of REQ-0024
-of the study's graph, which was written before any score."""
+rounding only (batch/exact); texts are drawn first, then questions, because the questions about one text share one reading. At the end the decisions of REQ-0024 and
+REQ-0025 of the study's graph, which were written before the scores they are about."""
 import json, random, sys; random.seed(0); name, texts = sys.argv[1], sys.argv[2].split(","); K = json.load(open(f"long/{name}_key.json")); I = []; same = {"meaning": 0, "facts": 0, "quality": 0}; n = 0; twin = [0, 0]
 for t in texts:
     S = [json.load(open(f"long/{name}_reader{j}_{t}.json")) for j in (1, 2)]
@@ -36,5 +36,5 @@ if "batch/exact" in W:
             print(f"{size[1:]}000 tokens, {w} against other rounding, per question: " + ", ".join(out))
     print(); P = lambda w, size="": sum(s["facts"] for r in I if r["text"].startswith(size) for s in r[w]) / 2; sizes = sorted({t.split("_")[0] for t in texts}); ok = lambda x: "yes" if x else "NO"
     if "word1024/exact" in W and "far1024/exact" in W: print(f"the new choice of far tokens replaces the published one: {ok(P('word1024/exact') >= P('far1024/exact'))} ({P('word1024/exact'):g} against {P('far1024/exact'):g} points)")
-    for w, what in (("word4096/exact", "reading with 4096 far tokens"), ("all/b0.25", "answering with 25% guided blocks")):
+    for w, what in (("word4096/exact", "reading with 4096 far tokens"), ("all/b0.25", "answering with 25% guided blocks"), ("word4096/b0.25", "both together")):
         if w in W: print(f"{what} at these lengths: {ok(all(P(w, z) >= .9 * P('batch/exact', z) for z in sizes))} (" + ", ".join(f"{z[1:]}000 tokens: {P(w, z):g} points, other rounding {P('batch/exact', z):g}" for z in sizes) + ")")

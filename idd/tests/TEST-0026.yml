@@ -1,0 +1,15 @@
+uid: TEST-0026
+type: test
+status: proposed
+title: The sheets for both methods together hold each of them alone as well
+text: mkjudge30.py and mkjudge120.py put replies with other rounding, with each method
+  alone, with both, and a copy of the normal reply into every item, in another order
+  for each reader; the tallies print the decision. The log of every run shows that
+  blocks were read and that lists were used.
+normative: false
+links:
+- target: REQ-0025
+  type: verifies
+  stamp: sha256:f84e36838e48a2f378f173ce1b3fa5171fee65c8788a69bbf73770f76a97e7a6
+attrs:
+  origin: ai

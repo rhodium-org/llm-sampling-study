@@ -12,6 +12,9 @@ t60 0 word4096 follow,exact
 t60 0 far0 follow
 t60 0 lim1024 follow
 t60 0 far1024 follow
+# both methods at once, as a person would use them
+t30 chats all blocks
+t30 chats word4096 blocks
 # judging: the reference, the new rule, the yardstick, the published rule; guided blocks after normal reading and after the new rule
 t120 1 all exact,b0.25
 t120 1 word1024 follow,exact

@@ -5,7 +5,8 @@
 # WAY    how the text is read: all; batch = all in batches of 256, which changes only the rounding; farN = --read-far N; limN = the same and no block
 #        counts more than 16 times; wordN = like limN, half of the far blocks chosen by the rare words they share with the batch; with _A-B at the end, e.g. far0_7-13, layers A to B look at everything
 # WHAT   who answers: exact = the normal attention, b0.25 = guided blocks; follow = how well the reply after reading all is still predicted
-# Or: t30 chats WAY replies = the 16 chats of 12000 to 30000 tokens (longe, longf, longc) with the 1.5B model, see read_replies.sh
+# Or: t30 chats WAY replies = the 16 chats of 12000 to 30000 tokens (longe, longf, longc) with the 1.5B model, see read_replies.sh; blocks instead of
+# replies = answered with 25% guided blocks
 # Or: speed 120 WAY ROUND = how long it takes to read the first 120000 tokens of text 1 with the 1.5B model, all of it on the card, keys and values F16
 # The attention, keys and values (Q8_0) of all layers are on the card; the feed-forward weights of the first layers stay with the processor.
 # Results: OUT, printed as SIZE TEXT WAY ..., and what is in long/replies.txt already does not run again. The commit of the engine is printed, and nothing
@@ -24,13 +25,14 @@ way() {                                                     # the environment fo
 }
 while read -r t i w what _; do
   if [ "$t" = t30 ]; then
-    f=$O/t30.$w; [ -f $f.ok ] || [ -f $f.bad ] && continue
-    [ $(cat $S/$K $O/replies.txt 2> /dev/null | grep -aE "^t30 long[efc] $w exact [0-9]" | sort -u | wc -l) -ge 16 ] && continue
+    c=exact; [ "$what" = blocks ] && c=b0.25; f=$O/t30.$w.$c; [ -f $f.ok ] || [ -f $f.bad ] && continue
+    [ $(cat $S/$K $O/replies.txt 2> /dev/null | grep -aE "^t30 long[efc] $w $c [0-9]" | sort -u | wc -l) -ge 16 ] && continue
     model15 || { echo "t30 $w: no model"; touch $f.bad; exit 0; }
     ninja -j 10 -C build-cuda llama-attn-cut > build-cuda.log 2>&1 || { echo "BUILD FAILED"; exit 1; }
-    s=$(date +%s); WAYS=$w MODEL=$Q bash $S/gpu/read_replies.sh $S longe:120 longf:250 longc:100 > $f 2>&1; n=$(grep -cE " $w exact " $f)
-    [ $n = 16 ] && touch $f.ok || { touch $f.bad; echo "t30 $w FAILED: $n of 16 replies"; }
-    echo "t30 chats $w: $(( $(date +%s) - s )) s, llama.cpp $(git rev-parse --short HEAD)"; sed "s/^/t30 /" $f | tee -a $O/replies.txt; exit 0
+    s=$(date +%s); WAYS=$w ANSWERS=$c MODEL=$Q bash $S/gpu/read_replies.sh $S longe:120 longf:250 longc:100 > $f 2>&1; n=$(grep -cE " $w $c " $f)
+    [ $c = exact ] || [ $(grep -cE "ATTN_BLOCKS read 0\.[0-4].*CUDA" $f) = 3 ] || { echo "t30 $w $c NOT AT WORK"; n=0; }
+    [ $n = 16 ] && touch $f.ok || { touch $f.bad; echo "t30 $w $c FAILED: $n of 16 replies"; }
+    echo "t30 chats $w $what: $(( $(date +%s) - s )) s, llama.cpp $(git rev-parse --short HEAD)"; sed "s/^/t30 /" $f | tee -a $O/replies.txt; exit 0
   fi
   if [ "$t" = speed ]; then
     f=$O/speed.$i.$w.$what; [ -f $f.ok ] || [ -f $f.bad ] && continue
