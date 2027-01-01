@@ -16,8 +16,8 @@ an RX 5700 XT. Other machines will differ.
 
 | Idea | Result | Finding |
 |---|---|---|
-| Guided random blocks: read a quarter of the past | Replies as good as with other rounding; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024 |
-| Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, with the facts of normal reading; 30000 in 9 minutes instead of 21 on a laptop, with a few lost | FND-0031, FND-0034, FND-0037, FND-0038 |
+| Guided random blocks: read a quarter of the past | Replies as good as with other rounding, up to 120000 tokens; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 8 times on a desktop processor, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024, FND-0041, FND-0043 |
+| Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, 30000 in 11 minutes instead of 21 on a laptop, with the facts of normal reading | FND-0034, FND-0037, FND-0038, FND-0040, FND-0043 |
 | Let the newest words of a chat lead its reply, too | They lead to 95% of what an answer needs, but the replies do not get better | FND-0036, FND-0039 |
 | Read a long prompt with random blocks only, each counting in full | No facts lost up to 30000 tokens, many at 120000 | FND-0030, FND-0032, FND-0037 |
 | Averages of far blocks, a fixed butterfly | Little or no gain on a finished model | FND-0028, FND-0029 |
@@ -73,6 +73,15 @@ reads and "Blocks, all" are exact:
 | Q8_0 | 59966 | 669-686 | 427-440 | 258-265 | 109-111 | - | - |
 | Q8_0 | 119932 | 1302-1374 | 769-782 | 487-498 | 168-185 | - | - |
 
+A desktop processor, AMD Ryzen 7 PRO 4750G, 8 threads, two rounds on a computer that also does other work (`time_processor.sh`, `long/replies.txt`):
+
+| Memory | Tokens before | Main project | Shared reads | Blocks, all | Blocks, 25% |
+|---|---|---|---|---|---|
+| F16 | 6833 | 72-95 | 64-87 | 71-80 | 58-69 |
+| F16 | 29983 | 685-703 | 149-156 | 136-151 | 80-88 |
+| F16 | 59966 | 1363-1369 | 257-265 | 268-276 | 105-115 |
+| F16 | 119932 | 2649-2820 | 457-474 | 452-492 | 157-161 |
+
 RTX 2060 with the whole model on the card:
 
 | Memory | Tokens before | Normal | Blocks, 25% | Blocks, 12.5% |
@@ -95,31 +104,43 @@ the past: the first 256 tokens, the newest 1024, and N from in between. Half of 
 read, so that a name which comes up again leads back to what was said about it. The others are random, the same number from every doubling of the
 distance, and count one over their probability, 16 times at most.
 
-From beginning to end, 1.5B model (`long/replies.txt`, `reading/time_reading.txt`):
+From beginning to end, 1.5B model (`long/replies.txt`, `reading/time_reading.txt`, `reading/time_reading_words.txt`). "Normal" is exact, with shared
+reads on a processor. On the laptop other programs used up to half a processor during the runs with far tokens, which once more took 9.0 minutes with the
+first version of the rule after 9.3 on the day before:
 
 | | Tokens | Normal | 4096 far tokens | 1024 far tokens |
 |---|---|---|---|---|
-| RTX 2060, everything on the card | 30000 | 13.1 s | 11.9 s | 9.4 s |
-| | 60000 | 41.9 s | 25.4 s | 18.8 s |
-| | 120000 | 149 s | 53 s | 38 s |
-| Laptop | 29982 | 21.0 min as llama.cpp does, 17.5 min with shared reads | | 9.3 min |
+| RTX 2060 | 30000 | 13.1 s | 11.9 s (1.1x) | 9.4 s (1.4x) |
+| RTX 2060 | 60000 | 41-42 s | 25 s (1.6x) | 19 s (2.2x) |
+| RTX 2060 | 120000 | 149 s | 53 s (2.8x) | 38 s (3.9x) |
+| Ryzen 7 PRO 4750G | 29982 | 5.5-5.6 min, main project 7.4-7.5 min | 3.6-3.7 min | 2.8-2.9 min |
+| Laptop | 29982 | 17.5 min, main project 21.0 min | 11.1 min | 8.8 min |
 
-What it costs: complete replies, read blind by two different models, Claude Opus 5.6 and Claude Sonnet 5.6. Points, of them, and how many replies
-keep the meaning of the normal one (`long/t30_tally.txt`, `long/both_tally.txt`, `long/unseen_tally.txt`):
+## Do the replies to long texts survive?
 
-| Read / answered | 16 chats of 12000 to 30000 tokens, 1.5B | Three texts of 60000, 7B | Three texts of 120000, 7B |
+Complete replies, read blind by two different models, Claude Opus 5.6 and Claude Sonnet 5.6, who agree on 410 of 420 counts of facts. Points, and how
+many replies keep the meaning of the normal one (`long/both_tally.txt`, `long/all_tally.txt`). None of the long texts shaped the rules, and the bar was
+written down before anybody read a reply: nine tenths of the points that other rounding gets (REQ-0024, REQ-0025).
+
+| Read / answered | 16 chats of 12000 to 30000 tokens, 1.5B model | Six texts of 60000 tokens, 7B model | Six texts of 120000 tokens, 7B model |
 |---|---|---|---|
-| everything / normal, other rounding | 49 of 64, 12.5 of 16 | 54 of 60, 11.5 of 15 | 49.5 of 61, 5 of 15 |
-| 4096 far tokens / normal | 50, 11 | 51, 6.5 | 53.5, 5 |
-| 1024 far tokens / normal | 45, 5.5 | 48, 6.5 | 47, 6 |
-| 1024, all at random with full weight / normal | 49, 8.5 | 47, 5.5 | 42.5, 2.5 |
-| everything / 25% guided blocks | 46, 10.5 | 52, 9.5 | 49.5, 5.5 |
-| 4096 far tokens / 25% guided blocks | 50, 9 | 51, 6.5 | 49, 4.5 |
+| everything / normal, other rounding | 49 of 64, 12 of 16 | 106 of 120, 20 of 30 | 102 of 121, 14 of 30 |
+| 4096 far tokens / normal | 50, 10.5 | 103, 11 | 108, 12 |
+| everything / 25% guided blocks | 46, 10.5 | 106, 17 | 98.5, 14 |
+| 4096 far tokens / 25% guided blocks | 50, 9 | 101.5, 12.5 | 99, 10.5 |
 
-With 4096 far tokens the replies hold the facts that other rounding holds, though they drift from the normal ones more often. One kind of
-question suffers: to collect four statements about one thing from all over a long text. There other rounding gets 22 of 24 points, 4096 far tokens
-18, 25% guided blocks 20, and both together 15. Letting the newest words of a chat lead its reply to such places was tried: they find them, but the
-replies do not get better (FND-0039). Three more texts of each length with new questions are being read.
+The replies keep the facts, though they drift from the normal ones more often than rounding makes them. Both methods together are weaker at one kind
+of question, to collect four statements about one thing from all over a long text: 34 of 48 points, each alone 39 and 40, other rounding 40. Letting
+the newest words of a chat lead its reply to such places was tried: they find them, but the replies do not get better (FND-0039).
+
+With fewer far tokens more is lost (`long/t30_tally.txt`, `long/unseen_tally.txt`, always answered with the normal attention):
+
+| How the text was read | 16 chats of 12000 to 30000 tokens | Three texts of 60000 | Three texts of 120000 |
+|---|---|---|---|
+| everything, other rounding | 49 of 64, 12.5 of 16 | 54 of 60, 11.5 of 15 | 49.5 of 61, 5 of 15 |
+| 4096 far tokens | 50, 11 | 51, 6.5 | 53.5, 5 |
+| 1024 far tokens | 45, 5.5 | 48, 6.5 | 47, 6 |
+| first version: 1024, all at random, each counting in full | 49, 8.5 | 47, 5.5 | 42.5, 2.5 |
 
 ## Files
 

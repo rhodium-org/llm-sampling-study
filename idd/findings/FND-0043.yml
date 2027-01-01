@@ -1,0 +1,26 @@
+uid: FND-0043
+type: finding
+status: proposed
+title: On a second processor the gains are larger for replies and the same for reading
+text: 'AMD Ryzen 7 PRO 4750G, 8 threads, 1.5B model as Q4_K_M, keys and values F16,
+  two rounds within 10% except after 6833 tokens, on a computer that also does other
+  work. Whole tokens in ms, as llama.cpp does, with shared reads, with 25% guided
+  blocks: after 29983 tokens 685-703, 149-156, 80-88; after 59966 1363-1369, 257-265,
+  105-115; after 119932 2649-2820, 457-474, 157-161. So 8, 12 and 17 times, most
+  of it from shared reads, which are exact. Reading 29982 tokens: 7.5 min as llama.cpp
+  does, 5.5 with shared reads, 3.7 with 4096 far tokens, 2.9 with 1024. The laptop
+  needs 21.0, 17.5, 11.1 and 8.8 minutes for the same: on both, 4096 far tokens take
+  about half the time of llama.cpp.'
+normative: true
+links:
+- target: REQ-0015
+  type: answers
+  stamp: sha256:af637c421dda62c8b543957fafb814edebbaf294c2db3bc44dad892620ce6fbe
+- target: REQ-0019
+  type: answers
+  stamp: sha256:50b11a40e27827df339f639e1415cc93bf4ffa9726e35c18c09db4c372bb5dec
+attrs:
+  outcome: holds
+  evidence: long/replies.txt (processor ...), time_processor.sh, reading/time_reading_words.txt,
+    reading/time_reading.txt
+  origin: ai
