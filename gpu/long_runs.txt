@@ -65,6 +65,8 @@ speed 60 all 2
 speed 30 word4096 2
 speed 30 word1024 2
 speed 30 all 2
+# the same without the card, on the processor of that computer, and whole tokens
+processor 1
 # three more texts per length, in the ways that matter
 t120 4 all exact,b0.25
 t120 4 word4096 follow,exact,b0.25
@@ -84,8 +86,6 @@ t120 6 batch follow,exact
 t60 6 all exact,b0.25
 t60 6 word4096 follow,exact,b0.25
 t60 6 batch follow,exact
-# the same without the card, on the processor of that computer, and whole tokens
-processor 1
 processor 2
 # how text 0 looks in the quick measure
 t120 0 far1024 follow
