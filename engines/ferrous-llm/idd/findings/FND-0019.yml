@@ -1,0 +1,28 @@
+uid: FND-0019
+type: finding
+status: proposed
+title: With 1024 random far tokens the facts stay within chance, but only half as
+  many replies keep their meaning
+text: The same 16 chats and readers. 41 of 64 points against 44 with other rounding,
+  6.5 of 16 replies with the meaning of the original's against 13.5 (p 0.03), quality
+  0.75 against 1.00, one reply broken. With nothing read between the start and the
+  newest 1024 tokens there are 44 points as well, but 6 replies keep their meaning
+  and 4 are broken. So up to this length facts alone do not tell how well a text
+  was read.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0007
+  type: answers
+  stamp: sha256:f16cef29cfb37b814a764582b34a261c0ddb3670ede4103d52dba9da413d6eaa
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: supports
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: 1ccc69fd-a1e6-4660-a601-1f2f0c882f2c

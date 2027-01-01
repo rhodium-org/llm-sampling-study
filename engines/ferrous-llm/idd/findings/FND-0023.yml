@@ -1,0 +1,27 @@
+uid: FND-0023
+type: finding
+status: proposed
+title: After reading with 1024 far tokens led by rare words, replies hold more facts
+  than after everything was read, and why is not known
+text: 55 of 64 points against 44 with other rounding, in eight of the 16 chats more
+  and in none fewer (p 0.008), quality 1.41 against 1.00. Only 7.5 of 16 replies
+  keep the meaning of the original's against 13.5 (p 0.02), which is below the limit,
+  partly because they name facts that it lacks. Nobody had expected this, it is one
+  of about two dozen comparisons on these sheets, and llama.cpp found nothing of
+  the kind on the same chats with the same model, 45 points against 49 (sampling-study
+  FND-0034). There 512 words lead a batch of 512 tokens, here 16 lead 16. Nothing
+  in the fork rests on it.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:QST-0005
+  type: answers
+  stamp: sha256:31a57d4140a450f9f85d644aebc5568521055bbc979ceb139b78995b943c0042
+attrs:
+  outcome: open
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: 2c5e55c6-9b18-40d4-8bcb-d992b1139ac1

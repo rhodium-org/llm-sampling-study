@@ -1,0 +1,30 @@
+uid: FND-0024
+type: finding
+status: proposed
+title: 4096 far tokens read 120000 tokens in 299 s instead of 679, but save nothing
+  below about 16000
+text: 'RTX 2060, 1.5B model, shared reads and --read-far 4096, s: 38 to 41 and 39
+  for 15969 tokens, 52 and 46 to 48 for 19341, 65 and 57 to 58 for 23325, 88 to 90
+  and 74 for 29982, 679 and 299 for 120000. There the speed stays at 400 tokens per
+  second, while with shared reads it falls from 355 in the first fifth to 118 in
+  the last. 1024 far tokens led by words take 68 s for 29982 tokens, the original
+  takes 272. On a laptop without a card a batch with 4096 far tokens takes 1.17 times
+  as long as with 1024, measured while other programs ran; from that, 30000 tokens
+  would take 38 minutes, with shared reads 49, with the loops of the original 98.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0006
+  type: answers
+  stamp: sha256:9f1da2205720a7c05467d19b7f66ce19a4d076f97fca197671d5c0a5d0e165c9
+- target: assessment:REQ-0002
+  type: answers
+  stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
+attrs:
+  outcome: supports
+  evidence: results/reading.txt, results/reading_120000.txt, results/batches_rtx2060.txt,
+    results/processor_far4096.txt, results/timing_rtx2060.txt
+  origin: ai
+key: 3a2cb946-819e-48ea-8589-ee5ed7cbf3e8

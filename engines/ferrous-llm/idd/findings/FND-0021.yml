@@ -1,0 +1,33 @@
+uid: FND-0021
+type: finding
+status: proposed
+title: In texts of 12000 to 30000 tokens a quarter of the past keeps the facts, but
+  misses the limit for the meaning
+text: 'The same 16 chats, everything read, answered with 25% guided blocks. 47 of
+  64 points against 44 with other rounding and quality 1.06 against 1.00, but 9.5
+  of 16 replies say the same as the original''s, with other rounding 13.5. The limit
+  written down before was three quarters of that, 10.1, so a quarter is not recommended
+  for such texts where the answer has to stay the same. What is lost is sameness,
+  not correctness: of the six replies that change their meaning more than rounding
+  does, two have more facts than those with other rounding, two fewer and two as
+  many. This difference alone could be chance (p 0.14), but the answers about whole
+  documents point the same way (2 of 6 kept against 4, FND-0003), and so does llama.cpp
+  (10.5 of 16 against 12, and 52% against 57% in longer texts; sampling-study FND-0035,
+  FND-0044).'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0003
+  type: answers
+  stamp: sha256:5a318080e0877f76b38e195c15f0faaf24bd52405e5368e54e28ed24cca9dc81
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: mixed
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: 0d9722f0-db86-4fec-9034-d33e02eb9dd9

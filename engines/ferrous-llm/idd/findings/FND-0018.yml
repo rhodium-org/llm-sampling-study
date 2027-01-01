@@ -1,0 +1,31 @@
+uid: FND-0018
+type: finding
+status: proposed
+title: With 4096 far tokens led by rare words, texts of up to 30000 tokens keep their
+  facts, and nearly as many replies their meaning as with other rounding
+text: 16 chats of 12000 to 30000 tokens, 1.5B model, answered with the attention
+  of the original, complete replies read blind by two different models who agree
+  on the meaning of 150 of 160. After reading with 4096 far tokens, half of them
+  by rare words, the replies hold 48 of 64 points, with other rounding 44, and 12
+  of 16 say the same as the reply of the original, with other rounding 13.5 (p 0.5).
+  Quality 1.16 against 1.00. Both limits written down before are met, nine tenths
+  of the facts and three quarters of the kept meanings. The reply of the original
+  has only 44 of 64 points itself, so a better reply counts as a change, too. Longer
+  texts were not judged in this engine.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0009
+  type: answers
+  stamp: sha256:c582670ac058b37fed8586cb41b14ed0c9139642ed73ea22e682620b411d2281
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: supports
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: f5a61ba4-7b7e-4d49-8e93-08990d94d7ad

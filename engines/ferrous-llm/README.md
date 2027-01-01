@@ -11,9 +11,9 @@ something else is said.
 | What | Result |
 |---|---|
 | Shared reads on a card | A token after 30000 others takes 7.5 ms instead of 193 on an RTX 2060, exact up to rounding. Reading 30000 tokens takes 88 s instead of 272 |
-| Guided blocks, a quarter read | 5.6 instead of 7.5 ms after 30000 tokens, 8.4 instead of 15.8 after 120000. Replies as good as with other rounding |
+| Guided blocks, a quarter read | 5.6 instead of 7.5 ms after 30000 tokens, 8.4 instead of 15.8 after 120000. As many facts as with other rounding, but after long texts fewer replies say the same as the original's: 9.5 of 16 against 13.5 |
 | Without a card, on a laptop | 309 ms with the loops of the original, 197 with shared reads, 109 with a quarter read, after 30000 tokens |
-| Far tokens for reading | 1024 of them at random: 66 instead of 88 s for 30000 tokens on the RTX 2060, 32 instead of 49 minutes on the laptop. Quality, also of those led by rare words: not judged yet |
+| Far tokens for reading | 4096, half of them by rare words: 74 instead of 88 s for 30000 tokens on the RTX 2060, 299 instead of 679 s for 120000, nothing below about 16000. Up to 30000 tokens as many facts, and 12 of 16 replies say the same as the original's against 13.5 |
 
 Nearly all of the gain on a card is exact. The original engine is fast in short chats and leaves most of the card idle in long ones. Since 2027-01-01
 shared reads are on by default in the fork, and `--no-attn-shared` brings back the original. The two methods that approximate need an option.
@@ -135,8 +135,9 @@ quality are the mean of both readers.
 | Blocks, 25% | 68 | 1.50 | 11.5 of 20 | 22.5 | 1.33 | 2 of 6 |
 | Blocks, 12.5% | 70.5 | 1.50 | 9 of 20 | 18 | 0.83 | 1 of 6 |
 
-With a quarter read, facts, quality and meaning are what other rounding gives. Answers about a whole document have as many points, but more often other
-ones than the original. With an eighth read those answers get worse: 95% of the resampled differences in quality lie between -0.92 and -0.17.
+With a quarter read, facts, quality and meaning are what other rounding gives in the 20 chats, of which 16 have 5000 to 7400 tokens. Answers about a whole
+document have as many points, but more often other ones than the original; after long texts it is the same (see "Replies after long texts"). With an eighth
+read those answers get worse: 95% of the resampled differences in quality lie between -0.92 and -0.17.
 
 The readers agree on the meaning of 125 of 130 replies, scored the same reply alike when it came twice (52 of 52), and found every hidden copy of the
 reference. The next word is the one of the original in 98.6% of 2921 places with other rounding, in 96.0% with a quarter read and in 92.7% with an
@@ -144,40 +145,75 @@ eighth. All replies are in `results/replies.txt`, all scores in `judge/tally.txt
 
 ## Reading long texts
 
-RTX 2060, one chat of 29982 tokens from beginning to end:
+RTX 2060, one text from beginning to end, seconds. `--read-far 4096`: every token sees the start, the newest 1024 tokens and 4096 from in between, half of
+them where its rare words were said before, the others random.
 
-| Way | Seconds | Tokens per second in each fifth of the text |
-|---|---|---|
-| Original engine | 272 | 303, 166, 111, 84, 67 |
-| Shared reads | 88 | 465, 388, 336, 302, 271 |
-| 1024 far tokens | 66 | 474, 473, 458, 444, 425 |
-| Start and newest only | 65 | 486, 483, 466, 453, 436 |
+| Tokens | Original engine | Shared reads | `--read-far 4096` |
+|---|---|---|---|
+| 15969 | 94 | 38-41 | 39 |
+| 19341 | | 52 | 46-48 |
+| 23325 | | 65 | 57-58 |
+| 29982 | 272 | 88-90 | 74 |
+| 120000, for speed only | | 679 | 299 |
 
-With far tokens a text of 120000 tokens was read in 274 s, at an even speed. The attention of a batch of 16 tokens then takes 2.4 ms at any length,
-instead of 26 ms with shared reads and 207 ms in the original at 30000 tokens. The other work of a batch takes about 31 ms and stays, which is why far
-tokens win less here than their attention alone would allow.
+So on this card the option saves nothing below about 16000 tokens, a tenth of the time at 20000, a sixth at 30000 and more than half at 120000. The speed no
+longer falls with the length: 400 tokens per second at the end of the longest text instead of 118. Even less reading saves little more: 1024 far tokens take
+66 to 68 s for 29982 tokens, the start and the newest alone 65. With 1024 the attention of a batch of 16 tokens takes 2.4 ms at any length, instead of 26 ms
+with shared reads and 207 ms in the original at 30000 tokens, but the other work of a batch takes about 31 ms and stays.
 
-16 long texts of 12000 to 30000 tokens are read in different ways and then answered with the attention of the original engine: everything with other
-rounding, the start and the newest tokens only, 1024 far tokens at random with and without a limit of 16 on what a drawn block counts, and 1024 and 4096
-with half of them chosen by rare words. The last two ways and the blind reading of the replies are still to come, so nothing is said here about quality
-yet. `--read-far` stands for the last two since 2027-01-01, after random blocks alone had lost facts in longer texts in llama.cpp.
+Without a card 30000 tokens would take 98 minutes with the loops of the original, 49 with shared reads, 38 with 4096 far tokens and 32 with 1024, calculated
+from single batches (`results/processor_laptop.txt`, `results/processor_far4096.txt`).
 
 In llama.cpp the words of a whole batch of 512 tokens lead to half of the far tokens. Here a batch has 16. On attention recorded in llama.cpp
 (`window.py`, one text, one draw) the error of a head's result is the same whether the newest 16 or up to 512 words lead. But the places that hold at
 least 5% of a token's attention are found more often with the batch's own 16, 30 to 74% of them, where random blocks find 5 to 37%. So the rule stays:
 the words of the batch.
 
+## Replies after long texts
+
+16 texts of 12000 to 30000 tokens, read in different ways and then answered. Eight have facts hidden in the text, four ask about everything that was read, four
+about facts at the start. The same two models read the complete replies, blind and without advice, and agree on the meaning of 150 of 160. Before the replies
+with `--read-far 4096` and with guided blocks existed, two limits were set against other rounding: nine tenths of the facts, and three quarters of the replies
+that say the same as the original's (`ferrous-fork` REQ-0034 to REQ-0036).
+
+| How the text was read | and answered | Facts, points of 64 | Quality 0-2 | Same meaning as the original's reply, of 16 | Within the limits |
+|---|---|---|---|---|---|
+| Original (reference) | Original | 44 | 0.97 | | |
+| Everything, other rounding | Original | 44 | 1.00 | 13.5 | |
+| `--read-far 4096` | Original | 48 | 1.16 | 12 | yes |
+| Everything, other rounding | Blocks, 25% | 47 | 1.06 | 9.5 | no |
+| `--read-far 4096` | Blocks, 25% | 49 | 1.19 | 10.5 | by less than half a chat |
+| 1024, half by rare words | Original | 55 | 1.41 | 7.5 | no |
+| 1024 at random | Original | 41 | 0.75 | 6.5 | no |
+| 1024 at random, counting 16 times at most | Original | 44 | 0.78 | 2.5 | no |
+| Start and newest only | Original | 44 | 0.84 | 6 | no |
+
+- **`--read-far 4096` holds.** As many facts, and nearly as many replies with the meaning of the original's as rounding alone leaves.
+- **A quarter of the past does not, for sameness.** The replies have as many facts and are as good, but more of them say something else. Alone, a difference of
+  this size could be chance (p 0.14). But the answers about whole documents above point the same way, and so does llama.cpp: 10.5 of 16 against 12 on these
+  texts, and 52% against 57% after texts of 60000 and 120000 tokens.
+- **Both together are no better than the quarter in them.** 10.5 and 9.5 cannot be told from each other. The limit of 10.1 happens to lie between them.
+- **Facts alone do not tell how well a text was read.** Up to this length the end of a text finds them even if nothing in between was read.
+- **The original's reply is no gold standard.** It has 44 of 64 points itself, so a reply that corrects it counts as one that says something else. That is the
+  case for 1024 far tokens by rare words: 55 points, in no chat fewer than with other rounding. Nobody had expected that, it is one of about two dozen
+  comparisons on these sheets, and in llama.cpp the same chats gave 45 points against 49. Why is not known, and nothing in the fork rests on it.
+
+All replies are in `results/reading.txt`. The texts read in the older ways were read on an RTX 3090, the others on an RTX 2060 ([judge](judge)).
+
 ## What did not carry over
 
 - **Guided blocks in chats of ordinary length on a card.** After 6000 tokens they save 0.2 of 5.3 ms. Looking back is so fast there that the other 5 ms
   hide it.
 - **Most of the gain of far tokens.** They cut the attention of a batch to a tenth, but this engine reads prompts in batches of 16 tokens with 31 ms of
-  other work each, so a text of 30000 tokens takes a quarter less time and not nine tenths.
+  other work each, so a text of 30000 tokens takes a sixth less time with 4096 far tokens, a quarter less with 1024, and not nine tenths.
 - **Larger batches.** Reading 32, 64 or 128 tokens at once is no faster: a text of 15969 tokens takes 41.5 s in batches of 16 and 40.4, 41.0 and 43.7 s in
   larger ones. So the matrix products cost about 2 ms per token however they are grouped. llama.cpp, with batches of 512, reads 30000 tokens in 13.1 s on the
   same card, this engine in 88.
+- **The advice to read a quarter of the past.** In texts of 12000 to 30000 tokens it misses the limit for the meaning of the replies here, and on a card it
+  saves only 0.7 to 1.9 of 5.8 to 7.5 ms per token there. That does not pay. Without a card a token takes 1.4 to 1.8 times as long without it, so there it
+  can be worth the price for somebody who wants speed.
 - **The judgement of far tokens led by rare words.** The rule is the same, but 16 words lead 16 tokens here and 512 lead 512 in llama.cpp. What was read
-  blind there does not count here, so the replies of this engine are judged by themselves.
+  blind there does not count here, so the replies of this engine were judged by themselves.
 - **"The batch that asks for output sees everything."** In llama.cpp that batch has up to 512 tokens and holds the question. Here it has 16, which is too
   few, so the last 256 tokens see everything.
 - **The bits of the original on a card.** Its kernel adds up four strands, and they are why it is slow. Shared reads add up in another order, so the last
@@ -189,15 +225,18 @@ the words of the batch.
 
 - One small model for the replies, two cards, one laptop. The larger model was only timed.
 - The readers of the replies are language models, and 26 and 16 chats cannot settle small differences.
-- Texts of more than 30000 tokens were only timed. In llama.cpp random far tokens lost facts in texts of 60000 and 120000 tokens, and those led by rare
-  words did not ([FND-0037](https://github.com/rhodium-org/llm-sampling-study/blob/ea10253/idd/findings/FND-0037.yml)).
+- Texts of more than 30000 tokens were only timed. In llama.cpp, with a 7B model and texts of 60000 and 120000 tokens, 4096 far tokens led by rare words
+  kept the facts, 211 of 241 points against 208 with other rounding, but only 38% of the replies said the same as the normal one, with other rounding 57%
+  ([FND-0040](https://github.com/rhodium-org/llm-sampling-study/blob/v1.2.1/idd/findings/FND-0040.yml),
+  [FND-0044](https://github.com/rhodium-org/llm-sampling-study/blob/v1.2.1/idd/findings/FND-0044.yml)). 1024 random ones lost facts there.
+- The comparisons of the long texts are many and not corrected for their number.
 - What the original project says about its own speed was not checked.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `base.sh`, `timing.sh`, `timing_split.sh` | the original engine first; then all ways in turns; then a larger model |
+| `base.sh`, `timing.sh`, `timing_split.sh` | the original engine first; then all ways in turns, a text of 120000 tokens and short chats; then a larger model |
 | `shapes.sh` | the attention alone in the shapes of nine common models, the original beside shared reads |
 | `processor.sh`, `processor_reading.sh` | whole tokens and batches on a computer without a card; a text read in one go |
 | `replies.sh`, `reading.sh` | replies in all ways from the same memory; replies after a text was read in different ways |

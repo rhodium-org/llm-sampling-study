@@ -1,5 +1,5 @@
 #!/bin/bash
-# Times on a card that nothing else uses, about 25 minutes. usage, from the top of the source tree: BASE=path/of/the/original timing.sh > timing.txt
+# Times on a card that nothing else uses, about 45 minutes. usage, from the top of the source tree: BASE=path/of/the/original timing.sh > timing.txt
 # BASE: the program built from the tag fork-base, which is ferrous-llm v0.4.1 with the command longchat and nothing else.
 S=$(cd "$(dirname "$0")/../.." && pwd) M=${MODEL:-/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf} B=${BIN:-target/release/ferrous-llm}
 say() { sleep 20; echo; echo "# $1 | $(date +%T) | $(nvidia-smi --query-gpu=name,temperature.gpu,clocks.sm,clocks.mem,utilization.gpu,memory.used --format=csv,noheader)"; }
@@ -15,5 +15,9 @@ for w in shared+far1024 shared+far0; do
 done
 say "longer than the model was trained for, for speed only: the long chats of this repository in a row"
 T=$(mktemp); cat $S/longc.txt $S/longe.txt | cut -d' ' -f2- | tr '\n' ' ' | awk '{ printf "120001"; for (i = 1; i <= 120001; ++i) printf " %s", $i; print "" }' > $T
-FERROUS_ANY_CTX=1 $B longchat --model $M --chats $T --read shared+far1024 --at 60000 --ways normal,shared,b0.25,b0.125 --rounds 2 --max-tokens 24 2>&1 | lines; rm $T
+FERROUS_ANY_CTX=1 $B longchat --model $M --chats $T --read shared+far1024 --at 60000 --ways normal,shared,b0.25,b0.125 --rounds 2 --max-tokens 24 2>&1 | lines
+say "the same text read with --read-far 4096 and with shared reads, for results/reading_120000.txt"
+for w in shared+far4096+max16+words shared; do FERROUS_ANY_CTX=1 $B longchat --model $M --chats $T --read $w --ways shared --max-tokens 8 2>&1 | lines; done; rm $T
+say "short chats, for results/short_chats_rtx2060.txt"
+$B longchat --model $M --chats $S/long.txt --step 99 --read shared --ways normal,shared --at 20,50,100,200,400 --rounds 5 --max-tokens 64 2>&1 | grep "^at "
 say "end"

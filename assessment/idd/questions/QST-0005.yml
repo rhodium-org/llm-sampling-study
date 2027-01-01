@@ -1,0 +1,12 @@
+uid: QST-0005
+type: question
+status: proposed
+title: Can a long text be read better with a few well chosen places than in full?
+text: In one engine replies held more facts after a reading with 1024 far tokens,
+  half of them by rare words, than after everything was read; in another with the
+  same model and chats they did not. Nobody had expected it, and only texts that
+  were not used yet can tell.
+normative: false
+attrs:
+  origin: ai
+key: cba151e6-cd9b-4d92-bebd-1950d3b48143

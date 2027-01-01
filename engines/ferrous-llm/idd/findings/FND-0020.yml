@@ -1,0 +1,27 @@
+uid: FND-0020
+type: finding
+status: proposed
+title: A limit on the weight of rare blocks made more replies drift, not fewer
+text: '1024 random far tokens, no block counting more than 16 times: 2.5 of 16 replies
+  keep the meaning of the original''s, with full weights 6.5 (p 0.13 between the
+  two), with other rounding 13.5. 44 of 64 points, with full weights 41. llama.cpp
+  found the same direction on these chats, 6 against 8.5 (sampling-study FND-0034).
+  The limit stays in --read-far, where half of the far tokens are chosen by words,
+  because that rule was judged as a whole.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0008
+  type: answers
+  stamp: sha256:5cacf657c2f768a1a622a727d96198193200c422336547490e1e8f211fec688b
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: contradicts
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: 49c6315b-58f6-4e22-98a0-23f0522abbb0

@@ -1,0 +1,28 @@
+uid: FND-0022
+type: finding
+status: proposed
+title: Both approximations together meet the limits by less than half a chat, which
+  is no better than a quarter alone
+text: 'Read with 4096 far tokens led by rare words and answered with 25% guided blocks:
+  49 of 64 points against 44 with other rounding, 10.5 of 16 replies keep their meaning
+  against 13.5, and the limit is 10.1. A quarter alone kept 9.5 and missed it. So
+  the rule draws its line between two results that are one chat apart and cannot
+  be told from each other (p 0.86). The fork recommends both together no more than
+  a quarter alone: the cost is that of the quarter.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:CLM-0010
+  type: answers
+  stamp: sha256:3ac77937997f37d2ecf024deac19a7c8c9a3c9ccfb6682389486c0135979cbd4
+- target: assessment:REQ-0003
+  type: answers
+  stamp: sha256:eae66c31026540363b33f80c210ce9e2cc4a09a41dda3796666edec1192faae2
+attrs:
+  outcome: supports
+  evidence: judge/tally.txt, judge/reading_1.txt, judge/reading_reader1.json, judge/reading_reader2.json,
+    results/reading.txt
+  origin: ai
+key: b8ebc195-de63-48c7-a255-fb3f0dbf61d5
