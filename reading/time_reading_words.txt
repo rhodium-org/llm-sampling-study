@@ -1,0 +1,6 @@
+laptop, 4096 far tokens: read 29982 tokens in 676.5 s
+laptop, 4096 far tokens: ATTN_READ 72 of 118 batches with lists, 0.2699 of the cells of these, a cell counted up to 16 times, 0 layers in full, 4608 blocks by words
+laptop, 4096 far tokens: DISTURBED, again, others used 0.65 processors, started 07:05
+laptop, 4096 far tokens: read 29982 tokens in 663.9 s
+laptop, 4096 far tokens: ATTN_READ 72 of 118 batches with lists, 0.2699 of the cells of these, a cell counted up to 16 times, 0 layers in full, 4608 blocks by words
+laptop, 4096 far tokens: quiet, others used 0.52 processors, started 08:18
