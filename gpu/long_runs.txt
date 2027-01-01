@@ -48,3 +48,22 @@ t120 0 far1024 follow
 t120 0 far4096 follow
 t120 0 batch follow
 t60 0 batch follow
+# how long reading takes on the card when the whole model fits on it: 1.5B model, in turns, twice
+speed 30 all 1
+speed 30 word1024 1
+speed 30 word4096 1
+speed 60 all 1
+speed 60 word1024 1
+speed 60 word4096 1
+speed 120 all 1
+speed 120 word1024 1
+speed 120 word4096 1
+speed 120 word4096 2
+speed 120 word1024 2
+speed 120 all 2
+speed 60 word4096 2
+speed 60 word1024 2
+speed 60 all 2
+speed 30 word4096 2
+speed 30 word1024 2
+speed 30 all 2
