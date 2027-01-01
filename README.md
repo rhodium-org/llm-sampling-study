@@ -48,6 +48,9 @@ rounding, and still changes the wording of most replies.
 | guided blocks, 12.5% | 50 | 1.44 | 14 | 0.62 | 22 | 0.58 | 86 | 0.50 |
 | 0.1% cut, sampled | 51 | 1.44 | 15 | 0.88 | 23 | 1.50 | 88 | 1.17 |
 
+Of the 26 replies with other rounding 12 say the same as the normal one, 12 differ in some content, 2 are broken; with a quarter read 12, 11 and 3, with
+an eighth 10.5, 12 and 3.5, with the cut 14, 11 and 1. What the readers were told, and what these steps mean, is in `readers.md`.
+
 With a quarter read no loss was found; with an eighth, answers got worse when the question needs the whole text. Both models say so. Intervals:
 `judgeblocks_tally.txt`, `readers_tally.txt`. There are only four chats near the model's limit of 32768 tokens, and one small model.
 
@@ -129,9 +132,16 @@ written down before anybody read a reply: nine tenths of the points that other r
 | everything / 25% guided blocks | 46, 10.5 | 106, 17 | 98.5, 14 |
 | 4096 far tokens / 25% guided blocks | 50, 9 | 101.5, 12.5 | 99, 10.5 |
 
-The replies keep the facts, though they drift from the normal ones more often than rounding makes them. Both methods together are weaker at one kind
-of question, to collect four statements about one thing from all over a long text: 34 of 48 points, each alone 39 and 40, other rounding 40. Letting
-the newest words of a chat lead its reply to such places was tried: they find them, but the replies do not get better (FND-0039).
+The replies keep the facts. Whether they also say the same as the normal reply is a stricter question, and there reading with far tokens does lose
+something. Over the twelve long texts 57% of the replies keep the meaning with other rounding. With guided blocks it is 52%, a difference that can be
+chance (p 0.19; the second reader alone sees more of it, p 0.03). After reading with 4096 far tokens it is 38%, alone and together with guided blocks,
+and that is more than chance (18 points fewer, 95% interval 5 to 32, p 0.014; together 4 to 33, p 0.016). Most of the others differ in some content
+and still answer in the same way. Broken, or saying something substantially different, are 0.5 of 60 replies with other rounding, 0.5 with far tokens,
+1 with guided blocks and 3.5 with both (FND-0044, `long/all_tally.txt`; the scale and the instructions of the readers: `readers.md`).
+
+Both methods together are weaker at one kind of question, to collect four statements about one thing from all over a long text: 34 of 48 points, each
+alone 39 and 40, other rounding 40. Letting the newest words of a chat lead its reply to such places was tried: they find them, but the replies do not
+get better (FND-0039).
 
 With fewer far tokens more is lost (`long/t30_tally.txt`, `long/unseen_tally.txt`, always answered with the normal attention):
 
@@ -151,6 +161,7 @@ With fewer far tokens more is lost (`long/t30_tally.txt`, `long/unseen_tally.txt
 | `run_elim.sh`, `ffn/`, `judge*/` | Output elimination, coarse weights, blind readings of short replies |
 | `track/`, `blocks/`, `shared/` | Where attention goes, reading in blocks, shared reads: each with its own README |
 | `run_replies.sh`, `replies/`, `judgeblocks/` | The long chats: replies, reading sheets, scores |
+| `readers.md`, `test_readers.py` | What the readers were told, word for word, and a check that no file of scores is missing |
 | `tallyreaders.py`, `readers_tally.txt` | Two different models as readers of the same sheets |
 | `long/`, `mklong120.py`, `long120.json`, `gpu/long_texts.sh` | Texts of 60000 and 120000 tokens with a 7B model: replies, sheets, scores |
 | `mkjudge120.py`, `tally120.py`, `mkjudge30.py`, `tally30.py` | Their sheets and scores, and the decisions that were written down before |

@@ -1,0 +1,20 @@
+uid: REQ-0027
+type: requirement
+status: proposed
+title: Publish what the readers were told, word for word
+text: For every published file of scores the repository holds the instructions its
+  reader got, word for word except for the names of folders, with the model that
+  read. The pages say what the three steps of the scale for meaning stand for and
+  give all three counts, so that a broken reply does not hide among those that only
+  differ. A change in the share of replies with the same meaning is given with an
+  interval, like the change in points.
+rationale: The instructions decide what a score means. Without them nobody can repeat
+  the reading or judge whether it was fair, and the scale was nowhere in the repository.
+  Points alone can hide that a reply says something else than the normal one.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:69ebf4b01c98886287573f87e5286710ad4c5f108facd19aa89319dff2bfa85f
+attrs:
+  origin: ai

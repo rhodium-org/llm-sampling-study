@@ -88,6 +88,13 @@ question: whole
 60000 tokens, 3 texts, 4096, half by rare words / normal, against other rounding, per question: facts -0.20 (-0.80 to +0.40), quality -0.10 (-0.53 to +0.37)
 60000 tokens, 3 texts, 4096, half by rare words / 25% guided blocks, against other rounding, per question: facts -0.20 (-0.73 to +0.27), quality -0.03 (-0.33 to +0.33)
 
+replies with the same meaning as the normal one, in percent of all, against other rounding over the same texts of all lengths; p from an exact sign-flip test over the texts:
+everything / 25% guided blocks: 50 against 55, -5 (-17 to +5), 6 texts; p 0.500, reader 1 alone 0.625, reader 2 alone 1.000
+1024 far tokens at random / normal: 27 against 55, -28 (-57 to -7), 6 texts; p 0.062, reader 1 alone 0.125, reader 2 alone 0.062
+1024, half by rare words / normal: 42 against 55, -13 (-40 to +13), 6 texts; p 0.438, reader 1 alone 0.500, reader 2 alone 0.500
+4096, half by rare words / normal: 38 against 55, -17 (-40 to +5), 6 texts; p 0.188, reader 1 alone 0.250, reader 2 alone 0.312
+4096, half by rare words / 25% guided blocks: 37 against 55, -18 (-43 to +5), 6 texts; p 0.250, reader 1 alone 0.250, reader 2 alone 0.312
+
 the new choice of far tokens replaces the published one: yes (95 against 89.5 points, t120_1, t120_2, t120_3, t60_1, t60_2, t60_3)
 reading with 4096 far tokens: 120000 tokens yes, 53.5 points, other rounding 49.5, 3 texts; 60000 tokens yes, 51 points, other rounding 54, 3 texts
 answering with 25% guided blocks: 120000 tokens yes, 49.5 points, other rounding 49.5, 3 texts; 60000 tokens yes, 52 points, other rounding 54, 3 texts

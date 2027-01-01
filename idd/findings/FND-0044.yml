@@ -1,0 +1,25 @@
+uid: FND-0044
+type: finding
+status: proposed
+title: After reading with far tokens fewer replies say the same as the normal one;
+  with guided blocks the loss can be chance
+text: Twelve texts of 60000 and 120000 tokens, 60 replies for each way, 7B model,
+  two readers. The meaning of the normal reply is kept by 57% with other rounding;
+  by 52% with 25% guided blocks, 5 points fewer, 95% interval 16 fewer to 4 more,
+  p 0.19, though the second reader alone sees 10 fewer, p 0.03; by 38% after reading
+  with 4096 far tokens, 18 fewer, 5 to 32, p 0.014; by 38% with both, 18 fewer, 4
+  to 33, p 0.016. The facts are as many as with other rounding. Most replies that
+  do not keep the meaning differ in some content and still answer in the same way;
+  broken or substantially different are 0.5 of 60 with other rounding, 1 with guided
+  blocks, 0.5 with far tokens and 3.5 with both. So far tokens pass the rule by points
+  that was written down before, and do not pass the stricter one that a reply should
+  say the same.
+normative: true
+links:
+- target: REQ-0022
+  type: answers
+  stamp: sha256:794d9d8d2e037c185f7ef2e6dac2e33661fc901a852e576d01df7991d130dc0d
+attrs:
+  outcome: mixed
+  evidence: long/all_tally.txt, tally120.py, readers.md
+  origin: ai

@@ -1,0 +1,15 @@
+uid: TEST-0029
+type: test
+status: proposed
+title: Every file of scores has its instructions
+text: test_readers.py collects the published files of scores and the ones readers.md
+  names, and stops if one is missing on either side, if a sheet does not exist, if
+  an instruction lacks the three steps for meaning, or if it holds the name of a
+  folder of the computer it was written on.
+normative: false
+links:
+- target: REQ-0027
+  type: verifies
+  stamp: sha256:3c96441a3dd62cb5bb93170cee337e521b74c5a1323ae6f502e357e48f2adbb8
+attrs:
+  origin: ai
