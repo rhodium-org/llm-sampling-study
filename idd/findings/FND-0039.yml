@@ -1,0 +1,25 @@
+uid: FND-0039
+type: finding
+status: proposed
+title: The newest words find the places an answer needs, but the replies do not get
+  better
+text: 'In the engine, with 32 blocks by the newest 128 words and the block after
+  each, 1.5% of a text of 120000 tokens and 3% of one of 60000 were read because
+  of words, at no cost in time. The two replies that had lost the most scattered
+  statements after both methods together, 3 of 8 found, now hold 4; the normal attention
+  after the same reading holds 6. On an unseen text of 120000 tokens the next word
+  is that of the normal attention in 97.2% of 1032 places, without the words in 97.3%.
+  So places that were not read are not what makes these replies worse. Guided blocks
+  follow the normal attention as closely after fast reading as after normal reading,
+  96.8 to 97.7% against 97.4 to 97.7%: two small deviations add up. Dropped, as written
+  down before; no readers were asked.'
+normative: true
+links:
+- target: REQ-0026
+  type: answers
+  stamp: sha256:b9b3ba4824b10807e6135f9d691cb4fe63633f66efac13cc519eae8522b987ea
+attrs:
+  outcome: fails
+  evidence: long/replies.txt (b0.25w), blocks/words.py; the engine at 04d3a03 with
+    LLAMA_ATTN_BLOCKS_WORDS
+  origin: ai

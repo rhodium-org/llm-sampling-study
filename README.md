@@ -18,7 +18,8 @@ an RX 5700 XT. Other machines will differ.
 |---|---|---|
 | Guided random blocks: read a quarter of the past | Replies as good as with other rounding; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024 |
 | Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, with the facts of normal reading; 30000 in 9 minutes instead of 21 on a laptop, with a few lost | FND-0031, FND-0034, FND-0037, FND-0038 |
-| The same with random blocks only, each counting in full | No facts lost up to 30000 tokens, many at 120000 | FND-0030, FND-0032, FND-0037 |
+| Let the newest words of a chat lead its reply, too | They lead to 95% of what an answer needs, but the replies do not get better | FND-0036, FND-0039 |
+| Read a long prompt with random blocks only, each counting in full | No facts lost up to 30000 tokens, many at 120000 | FND-0030, FND-0032, FND-0037 |
 | Averages of far blocks, a fixed butterfly | Little or no gain on a finished model | FND-0028, FND-0029 |
 | Read keys and values once for the heads that share them | No loss at all, 1.4 to 3 times faster on the processor | FND-0009 |
 | Sample the values of past tokens, score all keys | Good replies, less time on the processor, nothing on a card | FND-0006, FND-0007, FND-0008 |
@@ -117,8 +118,8 @@ keep the meaning of the normal one (`long/t30_tally.txt`, `long/both_tally.txt`,
 
 With 4096 far tokens the replies hold the facts that other rounding holds, though they drift from the normal ones more often. One kind of
 question suffers: to collect four statements about one thing from all over a long text. There other rounding gets 22 of 24 points, 4096 far tokens
-18, 25% guided blocks 20, and both together 15. Whether the newest words of a chat can lead its reply to such places is being tried (REQ-0026), and
-three more texts of each length with new questions are being read.
+18, 25% guided blocks 20, and both together 15. Letting the newest words of a chat lead its reply to such places was tried: they find them, but the
+replies do not get better (FND-0039). Three more texts of each length with new questions are being read.
 
 ## Files
 

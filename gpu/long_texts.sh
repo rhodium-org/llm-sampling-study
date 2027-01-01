@@ -4,7 +4,7 @@
 # Lines: SIZE TEXT WAY WHAT, e.g. t120 0 lim1024 follow,exact
 # WAY    how the text is read: all; batch = all in batches of 256, which changes only the rounding; farN = --read-far N; limN = the same and no block
 #        counts more than 16 times; wordN = like limN, half of the far blocks chosen by the rare words they share with the batch; with _A-B at the end, e.g. far0_7-13, layers A to B look at everything
-# WHAT   who answers: exact = the normal attention, b0.25 = guided blocks, b0.25w = and the blocks that hold the newest words of the chat; follow = how well the reply after reading all is still predicted
+# WHAT   who answers: exact = the normal attention, b0.25 = guided blocks, b0.25w = and the blocks that hold the newest words of the chat (only the engine at 04d3a03 can do that); follow = how well the reply after reading all is still predicted
 # Or: t30 chats WAY replies = the 16 chats of 12000 to 30000 tokens (longe, longf, longc) with the 1.5B model, see read_replies.sh; blocks instead of
 # replies = answered with 25% guided blocks
 # Or: speed 120 WAY ROUND = how long it takes to read the first 120000 tokens of text 1 with the 1.5B model, all of it on the card, keys and values F16
