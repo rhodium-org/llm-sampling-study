@@ -1,0 +1,55 @@
+# window.py on attention that llama.cpp recorded while it read chat 1 of longc.txt, Qwen2.5-1.5B-Instruct (Q4_K_M), layers 0, 4, ... 24, 8 groups of 16 tokens
+# after each length; one draw for every group, layer and key head. Error: |o' - o| / |o| of a head's result. Far keys: keys between start and newest that hold
+# at least 5% of a token's attention.
+
+| Tokens before | Far tokens | Way | Error, mean | 95% | Far keys found |
+|---|---|---|---|---|---|
+| 7000 | 0 | nothing between | 0.134 | 0.527 | 0% |
+| 7000 | 1024 | random | 0.072 | 0.305 | 16% |
+| 7000 | 1024 | random, limit 16 | 0.072 | 0.305 | 16% |
+| 7000 | 1024 | half by 16 words, limit 16 | 0.082 | 0.340 | 54% |
+| 7000 | 1024 | half by 32 words, limit 16 | 0.085 | 0.338 | 50% |
+| 7000 | 1024 | half by 64 words, limit 16 | 0.082 | 0.328 | 42% |
+| 7000 | 1024 | half by 128 words, limit 16 | 0.088 | 0.370 | 44% |
+| 7000 | 1024 | half by 256 words, limit 16 | 0.084 | 0.354 | 42% |
+| 7000 | 1024 | half by 512 words, limit 16 | 0.090 | 0.375 | 20% |
+
+| Tokens before | Far tokens | Way | Error, mean | 95% | Far keys found |
+|---|---|---|---|---|---|
+| 14000 | 0 | nothing between | 0.185 | 0.650 | 0% |
+| 14000 | 1024 | random | 0.137 | 0.550 | 6% |
+| 14000 | 1024 | random, limit 16 | 0.127 | 0.520 | 6% |
+| 14000 | 1024 | half by 16 words, limit 16 | 0.120 | 0.443 | 47% |
+| 14000 | 1024 | half by 32 words, limit 16 | 0.121 | 0.447 | 39% |
+| 14000 | 1024 | half by 64 words, limit 16 | 0.122 | 0.458 | 36% |
+| 14000 | 1024 | half by 128 words, limit 16 | 0.121 | 0.456 | 34% |
+| 14000 | 1024 | half by 256 words, limit 16 | 0.120 | 0.463 | 27% |
+| 14000 | 1024 | half by 512 words, limit 16 | 0.124 | 0.464 | 18% |
+| 14000 | 4096 | random | 0.076 | 0.341 | 37% |
+| 14000 | 4096 | random, limit 16 | 0.076 | 0.341 | 37% |
+| 14000 | 4096 | half by 16 words, limit 16 | 0.068 | 0.272 | 74% |
+| 14000 | 4096 | half by 32 words, limit 16 | 0.072 | 0.285 | 70% |
+| 14000 | 4096 | half by 64 words, limit 16 | 0.074 | 0.299 | 63% |
+| 14000 | 4096 | half by 128 words, limit 16 | 0.075 | 0.308 | 61% |
+| 14000 | 4096 | half by 256 words, limit 16 | 0.072 | 0.290 | 59% |
+| 14000 | 4096 | half by 512 words, limit 16 | 0.072 | 0.296 | 61% |
+
+| Tokens before | Far tokens | Way | Error, mean | 95% | Far keys found |
+|---|---|---|---|---|---|
+| 29000 | 0 | nothing between | 0.144 | 0.593 | 0% |
+| 29000 | 1024 | random | 0.108 | 0.459 | 5% |
+| 29000 | 1024 | random, limit 16 | 0.094 | 0.389 | 5% |
+| 29000 | 1024 | half by 16 words, limit 16 | 0.102 | 0.409 | 30% |
+| 29000 | 1024 | half by 32 words, limit 16 | 0.100 | 0.396 | 34% |
+| 29000 | 1024 | half by 64 words, limit 16 | 0.102 | 0.405 | 28% |
+| 29000 | 1024 | half by 128 words, limit 16 | 0.100 | 0.414 | 23% |
+| 29000 | 1024 | half by 256 words, limit 16 | 0.100 | 0.417 | 19% |
+| 29000 | 1024 | half by 512 words, limit 16 | 0.103 | 0.421 | 16% |
+| 29000 | 4096 | random | 0.066 | 0.288 | 19% |
+| 29000 | 4096 | random, limit 16 | 0.065 | 0.282 | 19% |
+| 29000 | 4096 | half by 16 words, limit 16 | 0.062 | 0.261 | 50% |
+| 29000 | 4096 | half by 32 words, limit 16 | 0.063 | 0.262 | 45% |
+| 29000 | 4096 | half by 64 words, limit 16 | 0.063 | 0.262 | 46% |
+| 29000 | 4096 | half by 128 words, limit 16 | 0.063 | 0.261 | 46% |
+| 29000 | 4096 | half by 256 words, limit 16 | 0.061 | 0.246 | 45% |
+| 29000 | 4096 | half by 512 words, limit 16 | 0.060 | 0.248 | 44% |

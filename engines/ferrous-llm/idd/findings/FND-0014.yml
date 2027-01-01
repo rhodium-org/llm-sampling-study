@@ -1,0 +1,30 @@
+uid: FND-0014
+type: finding
+status: proposed
+title: In batches of 16 tokens the words of the batch are enough to lead a reader
+  back
+text: 'In llama.cpp half of the far tokens are chosen by the rarest words of a batch
+  of 512 tokens; a batch of this engine has 16. Attention that llama.cpp recorded
+  after 7000, 14000 and 29000 tokens of one text, in groups of 16, with the words
+  of the newest 16, 32, 64, 128, 256 or 512 tokens: the error of a head''s result
+  differs by at most 0.008 between the windows, without a trend. Far keys that hold
+  at least 5% of a token''s attention are found most often with the batch''s own
+  words in four of five cases: 54, 47 and 30% with 1024 far tokens and 74 and 50%
+  with 4096, where random blocks find 16, 6, 5, 37 and 19%. So the rule stays as
+  it is. Whether the words pay is not settled by this: with 1024 far tokens the error
+  is lower than with random blocks and the same limit only at 14000 tokens, 0.120
+  against 0.127, and higher at 7000, 0.082 against 0.072, and at 29000, 0.102 against
+  0.094; with 4096 it is a little lower in both cases. One text, one draw, no replies.'
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:652b5c498ba7ab1775bb0199b36309c9a35c67ca20f6d8932d5003cf2decd3fd
+- target: assessment:REQ-0005
+  type: answers
+  stamp: sha256:f763b567245021fce7de5317cb1d48e2b931ee7b90e65e1a6ea41f5a18985275
+attrs:
+  outcome: mixed
+  evidence: window.py, results/window.txt
+  origin: ai
+key: 8271c149-3b5f-48b4-90c2-bd6df0f7963a

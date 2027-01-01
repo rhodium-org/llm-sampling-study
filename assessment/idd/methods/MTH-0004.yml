@@ -1,0 +1,23 @@
+uid: MTH-0004
+type: method
+status: proposed
+title: Rare words lead the reading of a long text
+text: While a long text is read with N far tokens, half of them are not random. They
+  are the blocks of 32 tokens between the first 256 and the newest 1024 tokens that
+  hold the rarest words of the batch which is being read. Every such word adds to
+  each block that holds it the fourth power of log(blocks / blocks that hold it).
+  The blocks with the largest sums are read, count once, and are the same in every
+  layer. The other half is random as in MTH-0003, drawn from the blocks that are
+  left, and none of them counts more than 16 times.
+rationale: Some facts need two places of a text that are far apart, and a rare word
+  that comes up again points to the first of them. Random blocks find such a place
+  only by chance, and a rarely drawn block with its full weight drowns everything
+  else.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+attrs:
+  origin: ai
+key: d20b0498-3d23-41aa-b645-faf874c18df5

@@ -158,6 +158,7 @@ last of these runs and the blind reading of the replies are still to come, so no
 | `processor.sh`, `processor_reading.sh` | whole tokens and batches on a computer without a card; a text read in one go |
 | `replies.sh`, `reading.sh` | replies in all ways from the same memory; replies after a text was read in different ways |
 | `same.sh`, `chat.sh` | does the fork write the words of the original when told to? the program as a person uses it |
+| `window.py` | which words should lead a batch of 16 tokens back, on attention recorded with `reading/record.cpp` of the branch `main` |
 | `report.py`, `report_processor.py`, `mksheets.py`, `tally.py` | tables from the timings; sheets for the blind readers; their scores |
 | `results/` | what the scripts printed: times, every reply, the tests |
 | `judge/` | the sheets, what the readers were told, their scores and the keys |

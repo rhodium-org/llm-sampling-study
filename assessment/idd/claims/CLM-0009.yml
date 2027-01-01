@@ -1,0 +1,21 @@
+uid: CLM-0009
+type: claim
+status: proposed
+title: With 4096 far tokens, half of them by rare words, a long text is read as well
+  as with other rounding
+text: Complete replies after such a reading get at least nine tenths of the points
+  for facts that replies get after a reading which differs in rounding only, in texts
+  of 12000 to 120000 tokens.
+rationale: The limit of nine tenths was written down before anybody had read a reply
+  of this kind, so that the result decides and not the reader of the result.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0004
+  type: about
+  stamp: sha256:8f36aaac8d9d2f1de56aee6b5a201cc4de0a96a28a0e058405324041ae6bdabf
+attrs:
+  origin: ai
+key: b9de8503-3f2e-45a8-9de5-f934551408ea
