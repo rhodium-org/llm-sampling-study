@@ -8,8 +8,8 @@ text: Complete replies after such a reading get at least nine tenths of the poin
   of 12000 to 120000 tokens. More of them than after other rounding say something
   else than the normal reply, mostly in a part of what they say; hardly any is broken.
 rationale: 'The first wording, as well as with other rounding, was too strong: in
-  llama.cpp 38% of 60 replies kept the meaning after twelve texts of 60000 and 120000
-  tokens, with other rounding 57% (sampling-study FND-0044). The limit for the facts
+  the first engine that was tried 38% of 60 replies kept the meaning after twelve
+  texts of 60000 and 120000 tokens, with other rounding 57%. The limit for the facts
   was written down before anybody had read a reply of this kind in the engine it
   decides about. An engine that recommends such a reading needs a limit for the meaning,
   too. Up to 30000 tokens facts alone cannot tell, because the end of a text, with

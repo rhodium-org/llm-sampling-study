@@ -103,8 +103,9 @@ engine has better code.
 
 One layer alone in the shapes of the nine models (`results/shapes_laptop.txt`): a batch of 16 tokens of a prompt is faster with shared reads in all of them and
 at every length, 1.1 to 4.4 times. One new token is 1.2 to 3.1 times as fast from 1000 tokens on where four or more query heads share a key head. Where two
-do, as in Qwen3-0.6B, both are level up to 2000 tokens, and shared reads win from 4000 on. Where none do, as in Llama 2, one token takes the loops of the
-original, which are faster then.
+do, it is about a tenth slower in short chats, up to 300 tokens in the shape of Qwen3-0.6B and up to 2000 in that of LFM2, at most 0.06 ms a layer
+(`results/shapes_laptop_two_heads.txt`), and 1.1 to 1.7 times as fast from 4000 on. Where none do, as in Llama 2, one token takes the loops of the original,
+which are faster then.
 
 A batch of 16 tokens of a prompt, ms:
 

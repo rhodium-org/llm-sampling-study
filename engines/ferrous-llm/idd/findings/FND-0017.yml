@@ -1,18 +1,21 @@
 uid: FND-0017
 type: finding
 status: proposed
-title: Without a card the default costs nothing that shows either, and pays where
-  three or more heads share
+title: Without a card the default pays where four or more heads share; where two
+  do it costs a little in short chats
 text: 'One layer on the processor of an Intel i5-8265U, 4 threads, the loops of the
   original beside shared reads, which give the same bits. A batch of 16 tokens of
   a prompt is faster with shared reads in the shapes of all nine models and at every
   length, 1.1 to 4.4 times. One token with four or more query heads on a key head:
   1.2 to 3.1 times as fast from 1000 tokens on, and before that at most 0.02 ms a
-  layer slower. With two query heads on a key head, as in Qwen3-0.6B and LFM2, one
-  token is level up to 2000 tokens, 0.8 to 1.3 times as fast with no trend, and 1.2
-  to 1.5 times as fast from 4000 on. With a key head for every query head, as in
-  Llama 2, nothing is shared and one token would take up to 1.8 times as long, so
-  the loops of the original stay there.'
+  layer slower. With two query heads on a key head one token is slower in short chats,
+  on a quiet laptop in each of three rounds: by about a tenth, up to 300 tokens in
+  the shape of Qwen3-0.6B and up to 2000 in that of LFM2, which is 0.003 to 0.06
+  ms a layer. From 2000 and 4000 tokens on it is 1.1 to 1.7 times as fast. Whole
+  tokens of these two were not timed. Their 28 and 6 layers with attention make that
+  half a millisecond of a token at most. With a key head for every query head, as
+  in Llama 2, nothing is shared and one token would take up to 1.8 times as long,
+  so the loops of the original stay there.'
 normative: true
 links:
 - target: INT-0001
@@ -25,7 +28,7 @@ links:
   type: answers
   stamp: sha256:6ff30ceb9aa0844db6327e722d0c64804c53efc3a18e171a5bcc1e4eea7dbd37
 attrs:
-  outcome: supports
+  outcome: mixed
   evidence: results/shapes_laptop.txt, results/shapes_laptop_two_heads.txt
   origin: ai
 key: 9b92308a-7f54-48dc-b06b-aabd3cf945a4
