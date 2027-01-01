@@ -1,0 +1,14 @@
+uid: TEST-0025
+type: test
+status: proposed
+title: The tally makes the decisions, not the writer
+text: tally120.py prints the three decisions from the scores of both readers. With
+  made-up scores in which one way after the other loses two points per question,
+  exactly the decision about that way turns to NO.
+normative: false
+links:
+- target: REQ-0024
+  type: verifies
+  stamp: sha256:08629dd36568653a5dc2e39895d250c4dbc225c2004d65edf51b6fb9b9d2fcb2
+attrs:
+  origin: ai
