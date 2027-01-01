@@ -8,6 +8,7 @@
 # Or: t30 chats WAY replies = the 16 chats of 12000 to 30000 tokens (longe, longf, longc) with the 1.5B model, see read_replies.sh; blocks instead of
 # replies = answered with 25% guided blocks
 # Or: speed 120 WAY ROUND = how long it takes to read the first 120000 tokens of text 1 with the 1.5B model, all of it on the card, keys and values F16
+# Or: processor ROUND = the same and whole tokens without the card, on the processor of this computer, see time_processor.sh
 # The attention, keys and values (Q8_0) of all layers are on the card; the feed-forward weights of the first layers stay with the processor.
 # Results: OUT, printed as SIZE TEXT WAY ..., and what is in long/replies.txt already does not run again. The commit of the engine is printed, and nothing
 # runs with a program that could not be built from it. NOT AT WORK = the log does not show that the method was used: such a run counts for nothing.
@@ -43,6 +44,15 @@ while read -r t i w what _; do
     u=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)
     env $V NGL=99 N_THREADS=8 LLAMA_ATTN_READ_STATS=1 $B $Q $f.txt f16 1 exact > $f 2>&1; r=$?
     { grep -aE "^read|^ATTN_READ" $f; echo "run with $u MiB of the card in use before, exit $r, llama.cpp $(git rev-parse --short HEAD), card $(nvidia-smi --query-gpu=temperature.gpu,clocks.sm --format=csv,noheader)"; } | sed "s/^/speed $i $w $what /" | tee -a $O/replies.txt
+    [ $r = 0 ] && touch $f.ok || touch $f.bad; exit 0
+  fi
+  if [ "$t" = processor ]; then
+    f=$O/processor.$i; [ -f $f.ok ] || [ -f $f.bad ] && continue
+    grep -qaE "^processor $i run " $S/$K && continue
+    model15 || { echo "processor: no model"; touch $f.bad; exit 0; }
+    ninja -j 10 -C build-cuda llama-attn-cut > build-cuda.log 2>&1 || { echo "BUILD FAILED"; exit 1; }
+    s=$(date +%s); TMPDIR=$O bash $S/time_processor.sh $PWD/$B $Q 8 > $f 2>&1; r=$?
+    { grep -aE "^read|^token" $f; echo "run $(( $(date +%s) - s )) s, exit $r, $(lscpu | sed -n 's/^Model name: *//p'), 8 threads, llama.cpp $(git rev-parse --short HEAD)"; } | sed "s/^/processor $i /" | tee -a $O/replies.txt
     [ $r = 0 ] && touch $f.ok || touch $f.bad; exit 0
   fi
   case $t in t120|t60) ;; *) continue;; esac
