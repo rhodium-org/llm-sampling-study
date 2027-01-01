@@ -1,13 +1,13 @@
 NVIDIA GeForce RTX 2060, 595.99.02, 6144 MiB, 0 MiB, 0 %
 CPU(s):                                  16
 Model name:                              AMD Ryzen 7 PRO 4750G with Radeon Graphics
-CPU(s) scaling MHz:                      83%
+CPU(s) scaling MHz:                      64%
 rustc 1.101.0 (4fe83d837 2026-12-22)
 Cuda compilation tools, release 12.8, V12.8.93
 /w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf: OK
-    Finished `release` profile [optimized] target(s) in 27.19s
-== 10:30:36 b3e926b read : half of the far tokens are where the rare words of a batch were said before, and no random block counts more than 16 times, as in the llama.cpp fork; --read-limit is gone (ferrous-fork REQ-0012, REQ-0027, REQ-0033, REQ-0034)
-    Finished `release` profile [optimized] target(s) in 33.56s
+    Finished `release` profile [optimized] target(s) in 26.16s
+== 11:50:46 10841e3 README : short chats, the shapes of other models, and the memory that shared reads need (ferrous-fork REQ-0025, REQ-0032)
+    Finished `release` profile [optimized] target(s) in 33.27s
 test attn::blocks::tests::a_drawn_block_counts_one_over_its_probability ... ok
 test attn::blocks::tests::blocks_are_chosen_as_in_the_llama_cpp_fork ... ok
 test attn::blocks::tests::four_at_once_add_up_like_one_at_a_time ... ok
@@ -20,6 +20,7 @@ test attn::read::tests::a_long_text_is_read_with_the_same_amount_as_a_short_one 
 test attn::read::tests::far_blocks_are_chosen_as_in_the_llama_cpp_fork ... ok
 test attn::tests::a_prompt_can_be_read_with_one_list_per_layer ... ok
 test attn::tests::chosen_blocks_match_double_precision_and_are_reported ... ok
+test attn::tests::model::a_batch_that_the_processor_cannot_read_is_refused ... ok
 test attn::tests::model::a_model_split_between_card_and_processor ... ok
 test attn::tests::model::a_model_with_experts ... ok
 test attn::tests::model::a_model_with_short_convolutions ... ok
@@ -60,4 +61,4 @@ test tests::test_strict_exact_q8_1_cpu_vs_gpu_parity ... ok
 test tests::test_tiered_lru_direct_nvme_and_ngram_spec ... ok
 test tests::test_tokenizer_pretokenize_and_chat_templates ... ok
 test tests::test_wave7a_fused_attn_indirect_moe_and_2row_vnni ... ok
-test result: ok. 52 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 60.60s
+test result: ok. 53 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 60.83s

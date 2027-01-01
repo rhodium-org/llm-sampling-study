@@ -1,0 +1,44 @@
+# batches of a prompt on the laptop, one chat of 15970 tokens: shared reads (normal), 1024 random far tokens, and --read-far 4096 (shared+far4096+max16+words).
+# Other programs ran at the same time: shared reads took 1.5 times as long as in processor_laptop.txt, so only the ratios within this file count.
+[attn] Shared reads in 0 layers on the card and 28 on the processor (as the original: --no-attn-shared), kernels ready in 0.00 s
+work read 1 up to 12000 Attention   : shared reads in 319 of 750 passes | far tokens: 431 of 750 batches read 27.3% of the past
+at normal 1 12000 1 206.06
+at shared+far1024 1 12000 1 167.33
+at shared+far4096+max16+words 1 12000 1 163.66
+batch normal 1 12000 1 2118.1 16
+batch shared+far1024 1 12000 1 1807.7 16
+batch shared+far4096+max16+words 1 12000 1 2022.5 16
+at normal 1 12000 2 164.20
+at shared+far1024 1 12000 2 188.55
+at shared+far4096+max16+words 1 12000 2 185.07
+batch normal 1 12000 2 2271.2 16
+batch shared+far1024 1 12000 2 1551.2 16
+batch shared+far4096+max16+words 1 12000 2 2126.0 16
+at normal 1 12000 3 171.68
+at shared+far1024 1 12000 3 161.68
+at shared+far4096+max16+words 1 12000 3 182.61
+batch normal 1 12000 3 2102.9 16
+batch shared+far1024 1 12000 3 1710.7 16
+batch shared+far4096+max16+words 1 12000 3 1953.4 16
+read 1 15969 1943.57 shared+far1024 | 8 8 8 8 8
+work read 1 Attention   : shared reads in 17 of 249 passes | far tokens: 232 of 249 batches read 16.8% of the past
+normal 1 15970 185.52 2 2 | 28715 389
+work shared+far1024 1 Attention   : shared reads in 2 of 2 passes | far tokens: 0 of 0 batches read 0.0% of the past
+shared+far1024 1 15970 188.92 2 2 | 28715 389
+work shared+far4096+max16+words 1 Attention   : shared reads in 2 of 2 passes | far tokens: 0 of 0 batches read 0.0% of the past, 0 blocks by words
+shared+far4096+max16+words 1 15970 215.49 2 2 | 28715 389
+normal 1 15970 186.23 2 2 | 28715 389
+shared+far1024 1 15970 213.29 2 2 | 28715 389
+shared+far4096+max16+words 1 15970 201.83 2 2 | 28715 389
+normal 1 15970 191.66 2 2 | 28715 389
+shared+far1024 1 15970 223.52 2 2 | 28715 389
+shared+far4096+max16+words 1 15970 219.87 2 2 | 28715 389
+batch normal 1 15969 1 2341.8 16
+batch shared+far1024 1 15969 1 1888.5 16
+batch shared+far4096+max16+words 1 15969 1 1931.0 16
+batch normal 1 15969 2 2867.6 16
+batch shared+far1024 1 15969 2 1531.6 16
+batch shared+far4096+max16+words 1 15969 2 2083.3 16
+batch normal 1 15969 3 2912.4 16
+batch shared+far1024 1 15969 3 1653.1 16
+batch shared+far4096+max16+words 1 15969 3 1875.6 16

@@ -1,0 +1,5 @@
+# RTX 2060, for speed only: a text of 120000 tokens, the long chats of this repository in a row, read with --read-far 4096 and with shared reads: read CHAT TOKENS SECONDS WAY | tokens per second in each fifth
+read 0 120000 299.47 shared+far4096+max16+words | 406 404 402 402 390
+work read 0 Attention   : shared reads in 719 of 7500 passes | far tokens: 6781 of 7500 batches read 8.3% of the past, 433691 blocks by words
+read 0 120000 679.41 shared | 355 236 177 141 118
+work read 0 Attention   : shared reads in 7500 of 7500 passes

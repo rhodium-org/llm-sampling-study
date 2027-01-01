@@ -29,4 +29,10 @@ agreed on the meaning of all 130 replies, which says that the model is steady an
 model about the scale and changed scores after it. Another model with the replies in another order agreed on 95 of 100 and 28 of 30. Since then the
 readers are two different models, each with a sheet of its own, and take no advice.
 
+The sheet `reading` came a day later, with 16 items and replies A to J. What its readers were told is in `reading_prompt.txt`, word for word, with FOLDER in
+place of the folder that held their sheet and nothing else. The ten replies of an item were not all written on the same card: the original, other rounding, the
+start and the newest only, and 1024 random far tokens with and without a limit on an RTX 3090; one reply of the original, those led by rare words and both ways with guided blocks on an
+RTX 2060. Shared reads round differently on the two, so here a reply with guided blocks and the one with other rounding do not come from the same memory. The
+replies after 4096 far tokens by rare words, from the RTX 2060, keep the meaning as often as rounding does, so there is no sign that the card matters.
+
 `tally.txt` is what `../tally.py` makes of it.

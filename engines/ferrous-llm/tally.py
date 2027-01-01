@@ -1,6 +1,6 @@
 """Scores of the blind reading. usage: tally.py > judge/tally.txt. Intervals: 95%, over the chats, for the difference to replies that differ from those of the
 original engine in rounding only (shared)."""
-import json, os, random
+import itertools, json, os, random
 J = os.path.join(os.path.dirname(os.path.abspath(__file__)), "judge"); random.seed(0)
 NAME = {"normal": "original, hidden copy", "shared": "everything, other rounding", "b0.25": "guided blocks, 25%", "b0.125": "guided blocks, 12.5%", "shared+far0": "start and newest only", "shared+far1024": "and 1024 at random",
         "shared+far1024+max16": "and 1024 at random, at most 16 times", "shared+far1024+max16+words": "and 1024, half by rare words", "shared+far4096+max16+words": "and 4096, half by rare words", "shared/b0.25": "everything, answered with guided blocks, 25%", "shared+far4096+max16+words/b0.25": "4096, half by rare words, and guided blocks, 25%"}
@@ -30,6 +30,11 @@ for sheet, twice, groups in (("facts", "b0.25", {"long": "16 chats of 5000 to 74
     every = [x for r in rows.values() for x in r]
     if len(rows) > 1: table("All together", every, versions)
     if sheet == "reading":                                  # REQ-0034 to REQ-0036 of the fork, written down before these replies existed
+        print("\nReplies that say the same as the reply of the original, of 16, by reader, and p of the difference to other rounding: an exact test that flips the signs of the\nchats. Seven comparisons, not corrected for their number.\n")
+        def p(d):
+            d = [x for x in d if x]; return sum(abs(sum(x if b else -x for x, b in zip(d, c))) >= abs(sum(d)) for c in itertools.product((0, 1), repeat=len(d))) / 2 ** len(d)
+        same = lambda v, j=None: [sum(s["meaning"] == 2 for s in (r[v] if j is None else r[v][j:j + 1])) for r in every]
+        for v in versions[1:]: print(f"- {NAME[v]}: {sum(same(v, 0))} and {sum(same(v, 1))}" + ("" if v == "shared" else f", p {max(p([a - b for a, b in zip(same(v), same('shared'))]), .001):.3f}".replace("p 0.001", "p at most 0.001")))
         facts, kept = [{v: f([s for r in every for s in r[v]]) / 2 for v in versions} for f in (lambda x: sum(s["facts"] for s in x), lambda x: sum(s["meaning"] == 2 for s in x))]; other = "shared"
         for new, what in (("shared+far4096+max16+words", "4096 far tokens, half of them by rare words,"), ("shared/b0.25", "Replies with a quarter of the past"), ("shared+far4096+max16+words/b0.25", "Both together")):
             if new in versions: print(f"\n{what} are recommended for texts of 12000 to 30000 tokens: {'yes' if facts[new] >= .9 * facts[other] and kept[new] >= .75 * kept[other] else 'no'}."
