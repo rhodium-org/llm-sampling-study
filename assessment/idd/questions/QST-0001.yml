@@ -2,7 +2,8 @@ uid: QST-0001
 type: question
 status: proposed
 title: Do larger models need more or less of the past?
-text: Quality was read on a model with 1.5 billion weights.
+text: A quarter was enough for models with 1.5 and with 7 billion weights. Larger
+  ones were not read.
 normative: false
 attrs:
   origin: ai

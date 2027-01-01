@@ -1,0 +1,26 @@
+uid: CLM-0010
+type: claim
+status: proposed
+title: Both together, 4096 far tokens and a quarter of the past, keep the facts of
+  a long text
+text: Replies that read a quarter of the past, in a chat that was read with 4096
+  far tokens, half of them by rare words, get at least nine tenths of the points
+  for facts that replies get with other rounding, in texts of 12000 to 120000 tokens.
+  Up to 30000 tokens they also keep the meaning of the normal reply in at least three
+  quarters as many chats.
+rationale: Somebody who wants speed turns both on, and two errors that are harmless
+  alone could add up. The limits are those of CLM-0009.
+normative: true
+links:
+- target: INT-0001
+  type: derives_from
+  stamp: sha256:a7f08a1d40cdaf536bbe0fbbad181cf097bf8c18ed114ec82428ad08ba37f7e0
+- target: MTH-0002
+  type: about
+  stamp: sha256:c1670ca922b29688858c4aa0da0218a48f7ddabd9f580e1fd2f054a503d6ac42
+- target: MTH-0004
+  type: about
+  stamp: sha256:8f36aaac8d9d2f1de56aee6b5a201cc4de0a96a28a0e058405324041ae6bdabf
+attrs:
+  origin: ai
+key: 015a808c-9810-4685-b175-354087f3b8ee
