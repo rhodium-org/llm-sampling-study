@@ -1,0 +1,22 @@
+uid: FND-0040
+type: finding
+status: proposed
+title: With 4096 far tokens, texts of 60000 and 120000 tokens keep their facts
+text: 'Six texts of each length that did not shape the rule, five questions each,
+  a 7B model, two different models as blind readers who agree on 410 of 420 counts
+  of facts. At 120000 tokens the replies hold 108 of 121 points, with other rounding
+  102; at 60000 tokens 103 of 120 against 106. Quality 1.33 against 1.30 and 1.30
+  against 1.43. Both lengths stay well above nine tenths, so 4096 is recommended.
+  The replies drift more than by rounding: the meaning of the normal reply is kept
+  by 12 and 11 of 30, with other rounding by 14 and 20. Questions that collect four
+  scattered statements about one thing get 39 of 48 points, with other rounding 40.'
+normative: true
+links:
+- target: REQ-0024
+  type: answers
+  stamp: sha256:289f4c92896ba830944fb802d741fe0ba77fe5609c8988f9aa5b2aeeb697cdef
+attrs:
+  evidence: long/all_tally.txt, long/unseen_sheet1_t120_1.txt and long/more_sheet1_t120_4.txt
+    with the other sheets, their keys and scores, long/replies.txt
+  outcome: holds
+  origin: ai

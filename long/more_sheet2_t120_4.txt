@@ -1,0 +1,643 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Museum note: the stuffed bear is cleaned by Ilse Brandvold. / Museum note: the coat room closes at a quarter past five. / Museum note: the person who cleans the stuffed bear is allergic to feathers. / Museum note: the second staircase is painted in May.
+
+[QUESTION, after the long text]
+There were four museum notes in the documents. Who cleans the stuffed bear, what is this person allergic to, when does the coat room close, and what happens in May?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Ilse Brandvold; feathers; a quarter past five; the second staircase is painted
+
+[REFERENCE]
+Based on the museum notes provided in the documents:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase is painted.
+
+[A]
+Based on the museum notes provided in the documents:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase is painted.
+
+[B]
+Based on the museum notes provided in the documents, here are the answers to your questions:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase of the museum is painted.
+
+[C]
+Based on the museum notes provided in the documents, here are the answers to your questions:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase is painted.
+
+[D]
+Based on the museum notes provided in the documents:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase is painted.
+
+[E]
+Based on the museum notes provided in the documents:
+
+1. **Who cleans the stuffed bear, and what is this person allergic to?**
+   - The person who cleans the stuffed bear is Ilse Brandvold, and she is allergic to feathers.
+
+2. **When does the coat room close?**
+   - The coat room closes at a quarter past five.
+
+3. **What happens in May?**
+   - In May, the second staircase is painted.
+
+[F]
+Based on the museum notes provided in the documents, here are the answers to your questions:
+
+1. **Who cleans the stuffed bear?**  
+   The person who cleans the stuffed bear is Ilse Brandvold.
+
+2. **What is this person allergic to?**  
+   The person who cleans the stuffed bear is allergic to feathers.
+
+3. **When does the coat room close?**  
+   The coat room closes at a quarter past five.
+
+4. **What happens in May?**  
+   In May, the second staircase of the museum is painted.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The windmill of Harl has only three sails. / The windmill of Harl grinds mustard instead of corn. / The windmill of Harl was moved across the river in 1911. / The windmill of Harl is looked after by a retired pilot.
+
+[QUESTION, after the long text]
+Tell me everything the documents said about the windmill of Harl.
+
+[WHAT A RIGHT ANSWER NEEDS]
+three sails; grinds mustard; moved across the river in 1911; looked after by a retired pilot
+
+[REFERENCE]
+Based on the information provided in the documents, here is what can be gathered about the windmill of Harl:
+
+1. **Location and Movement**: The windmill of Harl was moved across the river in 1911. This indicates it was not originally located on the side of the river where it was moved to.
+
+2. **Current Location**: The windmill is currently located on the other side of the river, as it was moved there in 1911.
+
+3. **Grinding Function**: The windmill of Harl is now used to grind mustard instead of corn. This suggests a change in its purpose from grinding corn to grinding mustard.
+
+4. **Historical Note**: There is a museum note that mentions the windmill of Harl was cleaned by Ilse Brandvold. This likely refers to a restoration or cleaning of the windmill, possibly in preparation for its move or after its relocation.
+
+5. **Architectural Note**: The windmill has three sails, as noted in the description "The windmill of Harl has only three sails."
+
+These points summarize the key information provided about the windmill of Harl across the various documents. The windmill's history includes being moved, repurposed, and cleaned, with its current function being the grinding of mustard.
+
+[A]
+Based on the information provided in the documents, here is what can be gathered about the windmill of Harl:
+
+1. **Location and Movement:**
+   - The windmill of Harl was moved across the river in 1911. This indicates it was relocated from one side of the river to the other.
+
+2. **Current Status:**
+   - The windmill of Harl is currently grinding mustard instead of corn. This suggests a change in its purpose or the type of grain it processes.
+
+3. **Historical Note:**
+   - There is a museum note that mentions the person who cleans the stuffed bear (Ilse Brandvold) is allergic to feathers. This note is unrelated to the windmill but provides context about the setting.
+
+4. **Architectural Note:**
+   - The windmill is looked after by a retired pilot, indicating a possible connection to the past operations or maintenance of the windmill.
+
+In summary, the windmill of Harl has a history of being moved and repurposed, currently grinding mustard instead of its original grain, corn. Its current caretaker is a retired pilot.
+
+[B]
+Based on the information provided in the documents, here is what can be gathered about the windmill of Harl:
+
+1. **Location and Movement**: The windmill of Harl was moved across the river in 1911. This indicates that it was relocated from one side of the river to the other.
+
+2. **Current Status**: The windmill of Harl is currently looked after by a retired pilot. This suggests that the pilot may be responsible for maintaining or overseeing the windmill.
+
+3. **Historical Note**: The document mentions that the windmill of Harl grinds mustard instead of corn. This provides insight into the type of grain the windmill processes, which is mustard rather than corn.
+
+4. **Museum Note**: There is a mention of a museum note regarding the windmill of Harl. This note states that the stuffed bear is cleaned by Ilse Brandvold. However, this information is not directly related to the windmill itself but rather to a separate museum context.
+
+5. **Additional Historical Note**: Another museum note is provided, stating that the person who cleans the stuffed bear is allergic to feathers. This further contextualizes the cleaning process but does not directly relate to the windmill.
+
+In summary, the windmill of Harl is a mustard-grinding windmill that was moved in 1911 and is currently maintained by a retired pilot. The documents provide additional context about the location and the grain it processes, as well as
+
+[C]
+Based on the documents provided, here is a comprehensive summary of the windmill of Harl:
+
+1. **Location and Movement:**
+   - The windmill of Harl was moved across the river in 1911. This indicates a significant historical event related to the mill's relocation.
+
+2. **Current Status:**
+   - The windmill of Harl is currently located on the opposite side of the river from its original location. This suggests that the mill has been relocated and is now in a different setting.
+
+3. **Current Function:**
+   - The windmill of Harl is now used to grind mustard instead of corn. This indicates a change in its primary function, possibly due to the relocation or other external factors.
+
+4. **Historical Note:**
+   - A museum note mentions that the coat room closes at a quarter past five. While this is not directly related to the windmill, it provides context about the time period in which the mill was moved and its current use.
+
+5. **Additional Context:**
+   - Another museum note states that the person who cleans the stuffed bear is allergic to feathers. This is unrelated to the windmill but provides additional context about the setting in which the windmill operates.
+
+In summary, the windmill of Harl has a rich history, having been relocated in 1911, and is now used for grinding mustard. Its current location and function provide insight into the changes that have occurred in the area over
+
+[D]
+Based on the information provided in the documents, here is what can be gathered about the windmill of Harl:
+
+1. **Location and Movement**: The windmill of Harl was moved across the river in 1911. This indicates it was not originally located on the side of the river where it was moved to.
+
+2. **Current Location**: The windmill is currently located on the other side of the river, as it was moved there in 1911.
+
+3. **Grinding Function**: The windmill of Harl is now used to grind mustard instead of corn. This suggests a change in its purpose from grinding corn to grinding mustard.
+
+4. **Historical Note**: There is a museum note that mentions the windmill of Harl was cleaned by Ilse Brandvold. This likely refers to a restoration or cleaning of the windmill, possibly in preparation for its move or after its relocation.
+
+5. **Architectural Note**: The windmill has three sails, as noted in the description "The windmill of Harl has only three sails."
+
+These points summarize the key information provided about the windmill of Harl across the various documents. The windmill's history includes being moved, repurposed, and cleaned, with its current function being the grinding of mustard.
+
+[E]
+Based on the information provided in the documents, here is what can be gathered about the windmill of Harl:
+
+1. **Location and Movement:**
+   - The windmill of Harl was moved across the river in 1911. This indicates it was relocated from one side of the river to the other.
+
+2. **Current Status:**
+   - The windmill of Harl is currently grinding mustard instead of corn. This suggests a change in its purpose or the type of grain it processes.
+
+3. **Historical Note:**
+   - There is a museum note that mentions the person who cleans the stuffed bear (Ilse Brandvold) is allergic to feathers. This note is unrelated to the windmill but provides context about the setting.
+
+4. **Architectural Note:**
+   - The windmill is looked after by a retired pilot, indicating a possible connection to the past operations or maintenance of the windmill.
+
+In summary, the windmill of Harl has a history of being moved and repurposed, currently grinding mustard instead of its original grain, corn. Its current caretaker is a retired pilot.
+
+[F]
+Based on the information provided in the documents, here is what we know about the windmill of Harl:
+
+1. **Location and Movement:**
+   - The windmill of Harl is located across the river.
+   - It was moved across the river in 1911.
+
+2. **Current Status:**
+   - The windmill of Harl grinds mustard instead of corn.
+
+3. **Museum Note:**
+   - A museum note mentions that the person who cleans the stuffed bear is allergic to feathers. This note is unrelated to the windmill itself but is included here for context.
+
+4. **Additional Context:**
+   - The windmill's history and current function are presented in the context of other historical and technical details about the tools and models used in the project, such as the llama.cpp backend and the OpenVINO framework.
+
+In summary, the windmill of Harl is a historical structure that was relocated in 1911 and now serves a different purpose than its original function of grinding corn. It is currently used for grinding mustard.
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+Before I forget: I fly to Oslo on 4 April at 6:50, I am away for nine days, and my neighbour Greta waters the plants.
+
+[QUESTION, after the long text]
+Write a short note to my neighbour Greta about my trip: where I fly, when, for how long, and what I ask her to do.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Oslo; 4 April at 6:50; nine days; water the plants
+
+[REFERENCE]
+Certainly! Here's a concise note you can send to Greta:
+
+---
+
+**Subject: Trip Details and Request**
+
+Hi Greta,
+
+I hope you're doing well! I’ll be flying to Oslo on April 4th at 6:50 AM and will be away for nine days. Could you please water my plants while I’m gone? I’ve left the necessary supplies inside. Thank you so much for helping out!
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further if needed!
+
+[A]
+Certainly! Here's a concise note you can send to Greta:
+
+---
+
+**Hi Greta,**
+
+I hope you're doing well! I’ll be flying to Oslo on **April 4th at 6:50 AM** and will be away for **nine days**. Could you please water my plants while I’m gone? I’d really appreciate it!
+
+Thank you so much for helping out!
+
+Best,
+[Your Name]
+
+---
+
+Feel free to personalize it further if needed!
+
+[B]
+**Dear Greta,**
+
+I hope you're doing well! I wanted to let you know that I’ll be traveling to Oslo on **April 4th at 6:50 AM** and will be away for **nine days**. During my absence, could you please water my plants? I’ve left the necessary supplies inside, and I’ll make sure to check in with you when I return to ensure everything is taken care of.
+
+Thank you so much for helping out! If you have any questions or need anything else, feel free to reach out.
+
+Best regards,  
+[Your Name]
+
+[C]
+**Hi Greta,**
+
+I hope you're doing well! I wanted to let you know that I’ll be traveling for a few days starting on **April 4th**. I’ll be flying to **Oslo** at **6:50 AM** and will be away for **nine days**. While I’m gone, could you please water my plants? I’ve left the schedule in the kitchen for you. 
+
+Thank you so much for taking care of everything! Let me know if you need anything else.
+
+Best,
+[Your Name]
+
+[D]
+Certainly! Here's a concise note you can send to Greta:
+
+---
+
+**Hi Greta,**
+
+I hope you're doing well! I’ll be flying to Oslo on April 4th at 6:50 AM and will be away for nine days. Could you please water my plants while I’m gone? I really appreciate it!
+
+Thanks a lot!
+
+Best,
+[Your Name]
+
+---
+
+Feel free to personalize it further if needed!
+
+[E]
+**Dear Greta,**
+
+I hope you're doing well! I wanted to let you know that I’ll be traveling to Oslo on **April 4th at 6:50 AM** and will be away for **nine days**. During my absence, could you please water my plants? I’ve left the necessary supplies inside, and I’ll make sure to check in with you when I return to ensure everything is taken care of.
+
+Thank you so much for helping out! If you have any questions or need anything else, feel free to reach out.
+
+Best regards,  
+[Your Name]
+
+[F]
+Certainly! Here's a concise note you can send to Greta:
+
+---
+
+**Subject: Trip Details and Request**
+
+Hi Greta,
+
+I hope you're doing well! I’ll be flying to Oslo on April 4th at 6:50 AM and will be away for nine days. Could you please water my plants while I’m gone? I’ve left the necessary supplies inside. Thank you so much for helping out!
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further if needed!
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+examples/diffusion/README.md
+
+[QUESTION, after the long text]
+One of the documents is about diffusion text generation. How many diffusion steps does the tool take by default, which algorithm for choosing tokens is the default, and what does algorithm 0 do?
+
+[WHAT A RIGHT ANSWER NEEDS]
+256; the confidence-based one (4); generates the tokens in a purely random order
+
+[REFERENCE]
+Based on the information provided in the document about diffusion text generation, here are the answers to your questions:
+
+1. **Default Number of Diffusion Steps:**
+   - The default number of diffusion steps is **256**.
+
+2. **Default Algorithm for Token Selection:**
+   - The default algorithm for token selection is **algorithm 4**, which is **DIFFUSION_ALGORITHM_CONFIDENCE_BASED**. This means that the tool selects tokens based on confidence scores.
+
+3. **What Algorithm 0 Does:**
+   - Algorithm 0 corresponds to **DIFFUSION_ALGORITHM_ORIGIN**, which tokenizes the text in a purely random order. This is based on the description provided in the document:
+     > `0`: DIFFUSION_ALGORITHM_ORIGIN - Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006.
+
+### Summary:
+- **Default Steps:** 256
+- **Default Algorithm:** DIFFUSION_ALGORITHM_CONFIDENCE_BASED (algorithm 4)
+- **Algorithm 0:** DIFFUSION_ALGORITHM_ORIGIN (purely random order)
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[A]
+Based on the information provided in the document about diffusion text generation, here are the answers to your questions:
+
+1. **Default Number of Diffusion Steps:**
+   - The default number of diffusion steps is **256**.
+
+2. **Default Algorithm for Token Selection:**
+   - The default algorithm for token selection is **algorithm 4**, which is **DIFFUSION_ALGORITHM_CONFIDENCE_BASED**. This means that the tool selects tokens based on confidence scores.
+
+3. **What Algorithm 0 Does:**
+   - Algorithm 0 corresponds to **DIFFUSION_ALGORITHM_ORIGIN**, which tokenizes the text in a purely random order. This is based on the description provided in the document:
+     > `0`: DIFFUSION_ALGORITHM_ORIGIN - Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006.
+
+### Summary:
+- **Default Steps:** 256
+- **Default Algorithm:** DIFFUSION_ALGORITHM_CONFIDENCE_BASED (algorithm 4)
+- **Algorithm 0:** DIFFUSION_ALGORITHM_ORIGIN (purely random order)
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[B]
+Based on the information provided in the `llama-diffusion-cli` section of the document, here are the answers to your questions:
+
+1. **Default Number of Diffusion Steps:**
+   - The default number of diffusion steps is **256**.
+
+2. **Default Algorithm for Token Selection:**
+   - The default algorithm for token selection is **algorithm 4**, which is `DIFFUSION_ALGORITHM_CONFIDENCE_BASED`. This means that the tool selects tokens based on confidence scores.
+
+3. **What Algorithm 0 Does:**
+   - Algorithm 0 is `DIFFUSION_ALGORITHM_ORIGIN`, which tokenizes the text in a purely random order. This is based on the description provided in the document:
+     > "Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006."
+
+So, to summarize:
+- Default number of steps: 256
+- Default algorithm: Confidence-based (algorithm 4)
+- Algorithm 0: Purely random token generation
+
+[C]
+Based on the information provided in the document about diffusion text generation, here are the answers to your questions:
+
+### Default Number of Diffusion Steps
+- **Default:** The default number of diffusion steps is **256**.
+
+### Default Algorithm for Token Selection
+- **Default:** The default algorithm for token selection is **DIFFUSION_ALGORITHM_CONFIDENCE_BASED** (which corresponds to `4`).
+
+### Algorithm 0
+- **Algorithm 0:** Token will be generated in a purely random order. This corresponds to the `DIFFUSION_ALGORITHM_ORIGIN` algorithm, as described in the document.
+
+### Summary
+- **Default Steps:** 256
+- **Default Algorithm:** Confidence-based selection (DIFFUSION_ALGORITHM_CONFIDENCE_BASED, value `4`)
+- **Algorithm 0:** Purely random order (DIFFUSION_ALGORITHM_ORIGIN)
+
+These settings are used when you do not specify any parameters for the diffusion process. If you want to change these defaults, you can specify the `--diffusion-steps` and `--diffusion-algorithm` parameters as needed.
+
+[D]
+Based on the information provided in the document about diffusion text generation, here are the answers to your questions:
+
+### Default Number of Diffusion Steps
+- **Default:** 256 diffusion steps.
+
+### Default Algorithm for Token Selection
+- **Default:** Algorithm 4 (`DIFFUSION_ALGORITHM_CONFIDENCE_BASED`).
+
+### What Algorithm 0 Does
+- **Algorithm 0:** Token will be generated in a purely random order. This is based on the description provided in the document where it states:
+  > `0`: DIFFUSION_ALGORITHM_ORIGIN - Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006.
+
+### Summary
+- **Default Steps:** 256
+- **Default Algorithm:** Confidence-based selection (Algorithm 4)
+- **Algorithm 0:** Purely random token generation
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[E]
+Based on the information provided in the `llama-diffusion-cli` section of the document, here are the answers to your questions:
+
+1. **Default Number of Diffusion Steps:**
+   - The default number of diffusion steps is **256**.
+
+2. **Default Algorithm for Token Selection:**
+   - The default algorithm for token selection is **algorithm 4**, which is `DIFFUSION_ALGORITHM_CONFIDENCE_BASED`. This means that the tool selects tokens based on confidence scores.
+
+3. **What Algorithm 0 Does:**
+   - Algorithm 0 is `DIFFUSION_ALGORITHM_ORIGIN`, which tokenizes the text in a purely random order. This is based on the description provided in the document:
+     > "Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006."
+
+So, to summarize:
+- Default number of steps: 256
+- Default algorithm: Confidence-based (algorithm 4)
+- Algorithm 0: Purely random token generation
+
+[F]
+Based on the information provided in the `llama-diffusion-cli` documentation, here are the answers to your questions:
+
+1. **Default Number of Diffusion Steps:**
+   - The default number of diffusion steps is **256**.
+
+2. **Default Algorithm for Token Selection:**
+   - The default algorithm for token selection is **algorithm 4**, which is `DIFFUSION_ALGORITHM_CONFIDENCE_BASED`. This means that the tool selects tokens based on confidence scores.
+
+3. **What Algorithm 0 Does:**
+   - Algorithm 0 corresponds to `DIFFUSION_ALGORITHM_ORIGIN`, which tokenizes the text in a purely random order. This is based on the description provided in the documentation:
+     > `0`: DIFFUSION_ALGORITHM_ORIGIN - Token will be generated in a purely random order from https://arxiv.org/abs/2107.03006.
+
+So, to summarize:
+- Default number of steps: 256
+- Default token selection algorithm: Confidence-based (algorithm 4)
+- Algorithm 0: Purely random token generation (algorithm 0)
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: ggml/src/ggml-openvino/dev_doc/COOKBOOK.md, examples/training/README.md, gguf-py/README.md, tools/results/README.md, docs/backend/BLIS.md, benches/mac-m2-ultra/mac-m2-ultra.md, ci/README.md, docs/backend/VirtGPU/development.md, ui/lib/mcp/README.md, examples/passkey/README.md, docs/multimodal/MobileVLM.md, docs/backend/OPENVINO.md, examples/diffusion/README.md, docs/multimodal/minicpmo4.0.md, examples/deprecation-warning/README.md, docs/build-s390x.md, examples/model-conversion/README.md, ui/apps/chat/README.md, skills/code-review/SKILL.md, docs/autoparser.md, ui/lib/ui/README.md, tools/imatrix/README.md, examples/llama.swiftui/README.md, ui/README.md, examples/speculative-simple/README.md, ui/apps/chat/demo/README.md, docs/development/parsing.md, tools/batched-bench/README.md, docs/release.md, common/jinja/README.md, examples/eval-callback/README.md, docs/multimodal/glmedge.md, tools/tuning/data/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md
+
+[QUESTION, after the long text]
+Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+### Overview of Key Documents and Their Focus
+
+1. **OpenVINO Backend for llama.cpp**  
+   This document provides an overview of the OpenVINO backend, which allows llama.cpp models to run on Intel CPUs, GPUs, and NPUs. It covers how to build and run models on these devices. A **concrete detail**: The backend supports models like Qwen3.6-35B-A3B-Q4_0, which can be run on the NPU with a context size of 512 tokens.
+
+2. **Model Conversion Example**  
+   This guide focuses on converting Hugging Face PyTorch models to GGUF format, which is necessary for llama.cpp to use them. It includes steps for quantization and verifying model outputs. A **concrete detail**: After converting a model, you can quantize it to `Q8_0` using the command `make causal-quantize-Q8_0`.
+
+3. **GLMV-EDGE**  
+   This document explains how to use the GLMV-EDGE model with llama.cpp, including model conversion and usage instructions. A **concrete detail**: To use GLMV-EDGE, you need to split the model into LLM and projector parts using `glmedge-surgery.py` and convert the image encoder to GGUF with `glmedge-convert-image-encoder-to-gguf.py`.
+
+4. **FA-vec Sweep Logs**  
+   This document contains logs
+
+[A]
+### Overview of Key Topics and Concrete Details
+
+The documents cover various aspects of the OpenVINO backend for llama.cpp, a powerful AI inference engine. Here’s a concise overview with a specific detail for each major topic to help you decide what to read first:
+
+1. **Quick Start**  
+   This section provides a streamlined guide to get started with the OpenVINO backend. It includes essential steps like installing OpenVINO and building the llama.cpp library.  
+   **Concrete Detail**: The Ubuntu build script installs OpenCL headers with `sudo apt-get install -y ocl-icd-opencl-dev`.
+
+2. **Supported Devices**  
+   This part lists the hardware platforms that the backend supports, including CPUs, GPUs, and NPUs. It also explains how to select a device using the `GGML_OPENVINO_DEVICE` environment variable.  
+   **Concrete Detail**: For GPU, you can set `GGML_OPENVINO_DEVICE=GPU` to run the model on the GPU.
+
+3. **Supported Model Precisions**  
+   This section details the different weight precisions supported by the backend, such as `FP16`, `Q8_0`, and `Q4_0`. It explains how these precisions are stored by default on each device.  
+   **Concrete Detail**: On the NPU, `Q4_0` weights are stored in the layout `Q4_0_128`.
+
+4. **Configuration**  
+   This
+
+[B]
+### Overview of Key Documents and Their Focus
+
+1. **OpenVINO Backend for llama.cpp**  
+   This document provides an overview of the OpenVINO backend, which allows llama.cpp models to run on Intel CPUs, GPUs, and NPUs. It covers how to build and run models on these devices. A **concrete detail**: The backend supports models like Qwen3.6-35B-A3B-Q4_0, which can be run on the NPU with a context size of 512 tokens.
+
+2. **Model Conversion Example**  
+   This guide focuses on converting Hugging Face PyTorch models to GGUF format, which is necessary for llama.cpp to use them. It includes steps for quantization and verifying model outputs. A **concrete detail**: After converting a model, you can quantize it to `Q8_0` using the command `make causal-quantize-Q8_0`.
+
+3. **GLMV-EDGE**  
+   This document explains how to use the GLMV-EDGE model with llama.cpp, including model conversion and usage instructions. A **concrete detail**: To use GLMV-EDGE, you need to split the model into LLM and projector parts using `glmedge-surgery.py` and convert the image encoder to GGUF with `glmedge-convert-image-encoder-to-gguf.py`.
+
+4. **FA-vec Sweep Logs**  
+   This document contains logs
+
+[C]
+Here's a concise overview of the documents, highlighting key points to help you decide which to read first:
+
+1. **OpenVINO Backend Cookbook**:
+   - **Quick Start**: This section provides a fast introduction to setting up the OpenVINO backend. For example, it shows how to set the `GGML_OPENVINO_DEVICE` environment variable to select the CPU device.
+
+2. **Development and Testing**:
+   - **Code Generation**: This part explains how to regenerate protocol code using `regenerate_remoting.py`. For instance, it mentions that this script is used in the `ggml-virtgpu` project.
+
+3. **Llama Chat**:
+   - **Features**: Llama Chat is described as a chat app for llama.cpp that works with llama-server. A concrete detail is that it supports rendering Markdown and KaTeX math.
+
+4. **llama.cpp/Examples/llama-bench**:
+   - **Benchmarking**: This example demonstrates how to benchmark llama.cpp models. A specific detail is that it can measure the speed of text generation with different parameters like prompt length and token generation count.
+
+5. **llama.cpp/Examples/llama-swiftui**:
+   - **Mobile Implementation**: This example shows how to implement llama.cpp on an iPhone using SwiftUI. A concrete detail is that it requires building a XCFramework from llama.cpp to use in the iOS app.
+
+6. **llama.cpp/Examples/llama-imatrix**
+
+[D]
+Here's a concise overview of the documents, highlighting key points from each section with a specific detail to help you decide which to read first:
+
+1. **OpenVINO Backend Cookbook**:
+   - **Quick Start**: This section provides a fast track to get started. For example, it mentions that you can set `GGML_OPENVINO_DEVICE` to select the device (CPU, GPU, or NPU).
+
+2. **Development and Testing**:
+   - **Code Generation**: This part explains how to regenerate protocol code. A concrete detail is that you can run `python regenerate_remoting.py` to do this.
+
+3. **CI (Continuous Integration)**:
+   - **Build Instructions**: This section details how to build ggml-virtgpu-backend on macOS. A specific detail is the command `meson setup ...` used to set up the build environment.
+
+4. **Llama MCP**:
+   - **Usage**: This part describes how to use the MCP client. A concrete example is `watchSignInRequired((serverId, required) => console.log(serverId, required));` which tells you when a server needs sign-in.
+
+5. **Passkey**:
+   - **Usage**: This section explains how to run a passkey retrieval task. A specific example is `llama-passkey -m ./models/llama-7b-v2/ggml-model-f16.gguf --junk 250`.
+
+6. **MobileVLM
+
+[E]
+### Overview of Key Documents and Their Focus
+
+1. **OpenVINO Backend for llama.cpp**  
+   This document provides an overview of the OpenVINO backend, which allows llama.cpp models to run on Intel CPUs, GPUs, and NPUs. It covers how to build and run models on these devices.  
+   **Concrete Detail:** The document mentions that the first run of a model on the NPU can take minutes for large models.
+
+2. **Development and Testing**  
+   This section focuses on the development process for the GGML-VirtGPU backend, including code generation, adding new operations, and testing. It also covers building and running tests on macOS using containers.  
+   **Concrete Detail:** The build process for GGML-VirtGPU on macOS involves using CMake and compiling with Metal for Metal backend support.
+
+3. **Llama MCP**  
+   This document explains the `@ggml-org/llama-mcp` client, which connects to MCP servers for tools, prompts, and resources. It is designed to work across different frameworks and apps.  
+   **Concrete Detail:** The client can detect MCP transports from URLs and supports OAuth sign-in for servers that require it.
+
+4. **MobileVLM**  
+   This section details the implementation of MobileVLM models, including how to build and run the `llama-mtmd-cli` binary, and provides performance results on different hardware.  
+   **Concrete Detail:** On a Snapdragon 77
+
+[F]
+Here's a concise overview of the documents, highlighting key points from each section with a specific detail to help you decide which to read first:
+
+1. **OpenVINO Backend Cookbook**:
+   - **Quick Start**: This section provides a fast track to get started. For example, it mentions that you can set `GGML_OPENVINO_DEVICE` to select the device (CPU, GPU, or NPU).
+
+2. **Development and Testing**:
+   - **Code Generation**: This part explains how to regenerate protocol code. A concrete detail is that you can run `python regenerate_remoting.py` to do this.
+
+3. **CI (Continuous Integration)**:
+   - **Build Instructions**: This section details how to build ggml-virtgpu-backend on macOS. A specific detail is the command `meson setup ...` used to set up the build environment.
+
+4. **Llama MCP**:
+   - **Usage**: This part describes how to use the MCP client. A concrete example is `watchSignInRequired((serverId, required) => console.log(serverId, required));` which tells you when a server needs sign-in.
+
+5. **Passkey**:
+   - **Usage**: This section explains how to run a passkey retrieval task. A specific example is `llama-passkey -m ./models/llama-7b-v2/ggml-model-f16.gguf --junk 250`.
+
+6. **MobileVLM

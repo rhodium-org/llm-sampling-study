@@ -1,0 +1,712 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Print shop slip: the wedding cards are for the baker's daughter. / Print shop slip: the blue ink arrives on the ninth. / Print shop slip: the customer for the wedding cards wants gold edges. / Print shop slip: the small press needs oil.
+
+[QUESTION, after the long text]
+The documents contained four slips of a print shop. For whom are the wedding cards, what does this customer want, when does the blue ink arrive, and what does the small press need?
+
+[WHAT A RIGHT ANSWER NEEDS]
+the baker's daughter; gold edges; on the ninth; oil
+
+[REFERENCE]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**
+   - The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**
+   - The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**
+   - The blue ink arrives on the ninth.
+
+4. **What does the small press need?**
+   - The small press needs oil.
+
+If you have any more questions or need further assistance, feel free to ask!
+
+[A]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**  
+   The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**  
+   The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**  
+   The blue ink arrives on the ninth.
+
+4. **What does the small press need?**  
+   The small press needs oil.
+
+If you have more questions or need further assistance, feel free to ask!
+
+[B]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**
+   - The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**
+   - The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**
+   - The blue ink arrives on the ninth.
+
+4. **What does the small press need?**
+   - The small press needs oil.
+
+If you have any more questions or need further assistance, feel free to ask!
+
+[C]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**  
+   The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**  
+   The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**  
+   The blue ink arrives on the ninth.
+
+4. **What does the small press need?**  
+   The small press needs oil.
+
+If you have more questions or need further assistance, feel free to ask!
+
+[D]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**  
+   The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**  
+   The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**  
+   The blue ink arrives on the ninth.
+
+4. **What does the small press need?**  
+   The small press needs oil.
+
+If you have more questions or need further assistance, feel free to ask!
+
+[E]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**
+   - The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**
+   - The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**
+   - The blue ink arrives on the ninth.
+
+4. **What does the small press need?**
+   - The small press needs oil.
+
+If you have any more questions or need further assistance, feel free to ask!
+
+[F]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom are the wedding cards?**
+   - The wedding cards are for the baker's daughter.
+
+2. **What does this customer want?**
+   - The customer for the wedding cards wants gold edges.
+
+3. **When does the blue ink arrive?**
+   - The blue ink arrives on the ninth.
+
+4. **What does the small press need?**
+   - The small press needs oil.
+
+If you have any more questions or need further assistance, feel free to ask!
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The research boat Pikkel dives to 900 metres. / The research boat Pikkel has room for two people and a dog. / The research boat Pikkel was built from an old water tank. / The research boat Pikkel is painted orange.
+
+[QUESTION, after the long text]
+What did you learn from the documents about the research boat Pikkel? Give me everything.
+
+[WHAT A RIGHT ANSWER NEEDS]
+dives to 900 metres; room for two people and a dog; built from an old water tank; painted orange
+
+[REFERENCE]
+Based on the documents provided, here is what I learned about the research boat Pikkel:
+
+1. **Construction**: The research boat Pikkel was built from an old water tank, indicating it was likely repurposed or modified for use as a boat.
+
+2. **Design and Capacity**: 
+   - It is designed to accommodate two people and a dog, suggesting it is a small, practical vessel for short trips or personal use.
+   - The boat has a specific room or area for a dog, indicating it was designed with pets in mind.
+
+3. **Painting and Identification**: 
+   - The boat is painted orange, which could be for visibility, branding, or aesthetic purposes.
+   - It has the name "Pikkel" painted on it, likely for identification.
+
+4. **Depth and Purpose**: 
+   - The boat dives to 900 meters, indicating it is a deep-sea research vessel capable of operating in very deep waters.
+   - It is used for research, possibly in oceanography, marine biology, or other deep-sea scientific studies.
+
+5. **Operational Details**: 
+   - The boat is equipped with a specific engine or propulsion system that allows it to reach depths of 900 meters, suggesting it has advanced technology for deep-sea exploration.
+   - It is capable of diving and returning to the surface, implying it is designed for repeated deep-sea missions.
+
+6. **Ownership and Usage**: 
+   - The boat
+
+[A]
+Based on the information provided in the documents, the research boat Pikkel has the following characteristics:
+
+1. **Construction**: The research boat Pikkel was built from an old water tank, indicating it was likely repurposed or modified from an existing structure.
+   
+2. **Capacity**: It has room for two people and a dog, suggesting it is a small, possibly recreational vessel designed for short trips or research activities.
+
+3. **Painting**: The boat is painted orange, which could be for visibility, branding, or to enhance its appearance.
+
+4. **Depth**: The boat dives to 900 meters, indicating it is equipped for deep-sea research or exploration, possibly for scientific studies or underwater operations.
+
+5. **Purpose**: The boat is used for research, as evidenced by its involvement in diving to significant depths and the mention of a research boat in the context.
+
+6. **Technology**: The boat likely incorporates modern technology for deep-sea exploration, such as advanced navigation systems and possibly specialized equipment for underwater research.
+
+In summary, Pikkel is a small, repurposed water tank converted into a research vessel, designed for deep-sea exploration and equipped for research activities.
+
+[B]
+Based on the documents provided, here is what I learned about the research boat Pikkel:
+
+1. **Construction**: The research boat Pikkel was built from an old water tank, indicating it was likely repurposed or modified for use as a boat.
+
+2. **Design and Capacity**: 
+   - It is designed to accommodate two people and a dog, suggesting it is a small, practical vessel for short trips or personal use.
+   - The boat has a specific room or area for a dog, indicating it was designed with pets in mind.
+
+3. **Painting and Identification**: 
+   - The boat is painted orange, which could be for visibility, branding, or aesthetic purposes.
+   - It has the name "Pikkel" painted on it, likely for identification.
+
+4. **Depth and Purpose**: 
+   - The boat dives to 900 meters, indicating it is a deep-sea research vessel capable of operating in very deep waters.
+   - It is used for research, possibly in oceanography, marine biology, or other deep-sea scientific studies.
+
+5. **Operational Details**: 
+   - The boat is equipped with a specific engine or propulsion system that allows it to reach depths of 900 meters, suggesting it has advanced technology for deep-sea exploration.
+   - It is capable of diving and returning to the surface, implying it is designed for repeated deep-sea missions.
+
+6. **Ownership and Usage**: 
+   - The boat
+
+[C]
+Based on the documents, here is what I learned about the research boat Pikkel:
+
+1. **Construction**: The research boat Pikkel was built from an old water tank. This suggests it was likely repurposed or modified from an existing structure, possibly for a more functional use as a boat.
+
+2. **Design and Functionality**: 
+   - It is a small boat, capable of carrying two people and a dog. This indicates it is designed for limited space and practicality, suitable for short trips or specific tasks.
+   - It has a capacity for two people and a dog, suggesting it is not a large vessel but is still functional for small groups.
+
+3. **Painting and Identification**: The boat is painted orange, which could serve multiple purposes:
+   - It may be for visibility in certain environments or conditions.
+   - It could also be a custom design or identifier for the boat.
+
+4. **Purpose**: The boat is described as a research vessel, indicating it was used for scientific or exploratory activities. This aligns with the mention of it diving to 900 meters, suggesting it was used for deep-sea research or exploration.
+
+5. **Depth Capability**: The boat can dive to 900 meters, which is significant for deep-sea research. This capability allows it to explore and study the deep ocean, which is crucial for understanding marine ecosystems, geology, and other scientific inquiries.
+
+6. **Deployment**: The boat is used for diving
+
+[D]
+Based on the information provided in the documents, the research boat Pikkel has the following characteristics:
+
+1. **Construction**: The boat was built from an old water tank, indicating it was likely repurposed or modified from an existing structure.
+2. **Design**: It is painted orange, which suggests a specific color scheme or branding for the boat.
+3. **Capacity**: The boat is designed to accommodate two people and a dog, indicating its size and intended use for small groups.
+4. **Purpose**: It is described as a research boat, implying it is used for scientific or exploratory activities, possibly in marine or environmental research.
+5. **Depth**: The boat dives to 900 meters, suggesting it is equipped for deep-sea research or exploration, which is quite significant as it indicates the boat can operate in very deep waters.
+
+These details paint a picture of a specialized research vessel designed for deep-sea exploration and capable of accommodating a small team, including a dog, for extended missions.
+
+[E]
+Based on the information provided in the documents, the research boat Pikkel has the following characteristics:
+
+1. **Construction**: The boat was built from an old water tank, indicating it was likely repurposed or modified from an existing structure.
+2. **Design**: It is painted orange, which suggests a specific color scheme or branding for the boat.
+3. **Capacity**: The boat is designed to accommodate two people and a dog, indicating its size and intended use for small groups.
+4. **Purpose**: It is described as a research boat, implying it is used for scientific or exploratory activities, possibly in marine or environmental research.
+5. **Depth**: The boat dives to 900 meters, suggesting it is equipped for deep-sea research or exploration, which is quite significant as it indicates the boat can operate in very deep waters.
+
+These details paint a picture of a specialized research vessel designed for deep-sea exploration and capable of accommodating a small team, including a dog, for extended missions.
+
+[F]
+Based on the documents, here is what I learned about the research boat Pikkel:
+
+1. **Construction**: The research boat Pikkel was built from an old water tank. This suggests it was likely repurposed or modified from an existing structure, possibly for a more functional use as a boat.
+
+2. **Appearance**: The boat is painted orange. This indicates a specific color choice that could serve various purposes, such as visibility, branding, or aesthetic preference.
+
+3. **Capacity**: Pikkel has room for two people and a dog. This suggests it is a small, personal boat designed for short trips or recreational use.
+
+4. **Depth**: Pikkel dives to 900 metres. This is likely a reference to its operational depth if it were a submersible or diving vessel, indicating it can operate in very deep waters.
+
+5. **Purpose**: The boat is described as a "research boat," implying it was used for scientific or exploratory missions. The depth capability and the presence of a dog suggest it might have been used for underwater research or exploration.
+
+6. **Name**: The boat is named "Pikkel," which is likely a unique identifier or a name chosen by its operators or owners.
+
+In summary, Pikkel appears to be a small, research-oriented boat with a specific operational depth, painted orange, and designed to accommodate two people and a dog. Its name and depth capabilities suggest it was used for deep-sea research or exploration.
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+By the way, my son Emil starts school on 7 September, his teacher is Mrs Achterberg, and he cannot eat nuts.
+
+[QUESTION, after the long text]
+Write a short note to the school about my son: his name, when he starts, who his teacher is, and what he cannot eat.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Emil; 7 September; Mrs Achterberg; no nuts
+
+[REFERENCE]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if there are any additional forms or information I need to provide.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+[A]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if you need any additional information.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Full Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+[B]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if there are any additional forms or information I need to provide.
+
+Thank you for your assistance!
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+[C]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if there are any additional forms or information you need.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Full Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+[D]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if there are any additional forms or information I need to provide.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+[E]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Dear School Administration,**
+
+I hope this message finds you well. My son, Emil, starts school on September 7th. He will be in the care of Mrs. Achterberg, and I just wanted to inform you that he cannot eat nuts. Please let me know if you need any further information.
+
+Thank you for your understanding and support.
+
+Warm regards,  
+[Your Full Name]
+
+---
+
+Feel free to personalize it as needed!
+
+[F]
+Certainly! Here’s a short note you can use for the school:
+
+---
+
+**Subject: New Student Information**
+
+Dear [School Administrator/Office],
+
+I hope this message finds you well. My name is [Your Name], and I am the parent of Emil, who starts school on September 7th. Emil will be in Mrs. Achterberg’s class, and I wanted to inform you that he cannot eat nuts. Please let me know if there are any additional forms or information I need to provide.
+
+Thank you for your assistance!
+
+Best regards,  
+[Your Name]
+
+---
+
+Feel free to personalize it further as needed!
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+tools/gguf-split/README.md
+
+[QUESTION, after the long text]
+One of the documents is about the tool that splits GGUF files. How many tensors go into each split at most by default, what has to be named to merge files again, and in which units can the maximum size be given?
+
+[WHAT A RIGHT ANSWER NEEDS]
+128; the first GGUF to merge and the merged one; M or G
+
+[REFERENCE]
+The document you're referring to is the **GGUF split Example**. Let's break down the key points regarding splitting and merging GGUF files:
+
+### Splitting GGUF Files
+
+1. **Default Maximum Tensors per Split:**
+   - By default, the maximum number of tensors in each split is **128**. This is controlled by the `--split-max-tensors` option.
+
+2. **Maximum Size per Split:**
+   - The maximum size per split can be specified in **M** (megabytes) or **G** (gigabytes). For example, you can specify `--split-max-size 500M` for 500 megabytes or `--split-max-size 2G` for 2 gigabytes.
+
+### Merging GGUF Files
+
+1. **Naming Requirement for Merging:**
+   - To merge multiple GGUF files, you only need to specify the **name of the first GGUF file** to merge. The CLI will automatically find and merge the other GGUF files within the same folder.
+
+2. **Units for Maximum Size:**
+   - When specifying the maximum size per split, you can use either **M** (megabytes) or **G** (gigabytes).
+
+### Summary
+
+- **Default Maximum Tensors per Split:** 128
+- **Maximum Size per Split:** Can be specified in **M** (megabytes) or **G** (gig
+
+[A]
+The document you're referring to is about the `ggml` library's tool for splitting and merging GGUF (GloVe GloVe Format) files. Let's break down the key points regarding splitting GGUF files:
+
+### Default Maximum Tensors per Split
+
+- **Default Maximum Tensors per Split**: By default, the tool splits the GGUF file such that each split contains at most **128 tensors**. This is a configurable parameter, but the default is set to 128 tensors per split.
+
+### Naming Files for Merging
+
+- **Naming Files for Merging**: When you split the GGUF file, the tool generates files with a specific naming convention. Each split file will have a name that includes the original file name and an index, e.g., `model_split_00001.gguf`, `model_split_00002.gguf`, etc. To merge these files back into a single GGUF file, you need to name the files in a sequential manner, starting from `model_split_00001.gguf` to `model_split_NN.gguf`, where `NN` is the last split number.
+
+### Maximum Size Units
+
+- **Maximum Size Units**: The maximum size for splitting can be specified in either **megabytes (M)** or **gigabytes (G)**. For example, you can specify the maximum size as `500M` (500 megabytes)
+
+[B]
+The document you're referring to is about the `gguf-py` tool that provides functionality to split and merge GGUF (GloVe-GPU File Format) files. Let's break down the key points regarding splitting GGUF files:
+
+### Default Maximum Tensors per Split
+
+- **Default Maximum Tensors per Split**: By default, the tool splits the GGUF file such that each split contains at most **128 tensors**. This is a configurable parameter, but the default is set to 128 tensors per split.
+
+### Naming Files for Merging
+
+- **Naming Files for Merging**: When you split a GGUF file, the tool generates files with a specific naming convention. Each split file will have a name that includes the original file name and a suffix indicating the split number. For example, if you split a file named `model.gguf`, the resulting split files might be named `model_split_000000.gguf`, `model_split_000001.gguf`, etc. The naming convention ensures that you can easily identify and merge the split files back into a single GGUF file.
+
+### Maximum Size Units
+
+- **Maximum Size Units**: The maximum size for each split can be specified in either **MiB (Megabytes)** or **GiB (Gigabytes)**. This allows you to control the size of each split file based on your storage constraints or performance considerations.
+
+### Command-Line Options
+
+Here
+
+[C]
+The document you're referring to is the **GGUF split Example**. Let's break down the key points regarding splitting and merging GGUF files:
+
+### Splitting GGUF Files
+
+1. **Default Maximum Tensors per Split:**
+   - By default, the maximum number of tensors in each split is **128**. This is controlled by the `--split-max-tensors` option.
+
+2. **Maximum Size per Split:**
+   - The maximum size per split can be specified in **M** (megabytes) or **G** (gigabytes). For example, you can specify `--split-max-size 500M` for 500 megabytes or `--split-max-size 2G` for 2 gigabytes.
+
+### Merging GGUF Files
+
+1. **Naming Requirement for Merging:**
+   - To merge multiple GGUF files, you only need to specify the **name of the first GGUF file** to merge. The CLI will automatically find and merge the other GGUF files within the same folder.
+
+2. **Units for Maximum Size:**
+   - When specifying the maximum size per split, you can use either **M** (megabytes) or **G** (gigabytes).
+
+### Summary
+
+- **Default Maximum Tensors per Split:** 128
+- **Maximum Size per Split:** Can be specified in **M** (megabytes) or **G** (gig
+
+[D]
+### GGUF Split Tool
+
+The document you referred to is about the `gguf-split` tool, which is used to split or merge GGUF (GloVe GloVe Unified Format) files. Below is a summary of the key points regarding the tool, specifically focusing on the default behavior for splitting tensors and the requirements for merging files again.
+
+---
+
+### **Default Behavior for Splitting Tensors**
+
+- **Maximum Tensors per Split**: By default, the `gguf-split` tool splits the GGUF file into multiple files, with each split containing up to **128 tensors**. This default value can be adjusted using the `--split-max-tensors` option.
+
+- **Splitting Maximum Size**: The maximum size of each split can be specified in **megabytes (M)** or **gigabytes (G)** using the `--split-max-size` option. For example:
+  - `--split-max-size 500M` (500 megabytes)
+  - `--split-max-size 2G` (2 gigabytes)
+
+### **Merging Files Again**
+
+To merge the split files back into a single GGUF file, you need to provide the name of the **first split file** (the one that was originally split from the original GGUF file). The tool will automatically find and merge the other split files based on this name.
+
+- **Command Example for Merging**:
+  ```bash
+  gguf-split --merge
+
+[E]
+The document you're referring to is the **GGUF split example**, which provides instructions on how to split and merge GGUF files. Let's break down the key points regarding splitting GGUF files:
+
+### Default Maximum Number of Tensors per Split
+
+By default, the maximum number of tensors in each split is **128**. This is specified by the option `--split-max-tensors`.
+
+### Naming Files for Merging
+
+To merge multiple GGUF files again, you only need to specify the **name of the first GGUF file** that you want to merge. The CLI will automatically find and merge the other GGUF files within the same folder. This is specified by the option `--merge`.
+
+### Maximum Size Units
+
+The maximum size for splitting can be specified in either **M** (megabytes) or **G** (gigabytes). For example, you can specify `--split-max-size 500M` for 500 megabytes or `--split-max-size 2G` for 2 gigabytes.
+
+### Summary
+
+- **Default maximum number of tensors per split:** 128
+- **To merge files:** Specify the name of the first GGUF file, and the CLI will find and merge the others.
+- **Maximum size units:** M (megabytes) or G (gigabytes).
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[F]
+The document you're referring to is about the `gguf-py` tool that provides functionality to split and merge GGUF (GloVe-GPU File Format) files. Let's break down the key points regarding splitting GGUF files:
+
+### Default Maximum Tensors per Split
+
+- **Default Maximum Tensors per Split**: By default, the tool splits the GGUF file such that each split contains at most **128 tensors**. This is a configurable parameter, but the default is set to 128 tensors per split.
+
+### Naming Files for Merging
+
+- **Naming Files for Merging**: When you split a GGUF file, the tool generates files with a specific naming convention. Each split file will have a name that includes the original file name and a suffix indicating the split number. For example, if you split a file named `model.gguf`, the resulting split files might be named `model_split_000000.gguf`, `model_split_000001.gguf`, etc. The naming convention ensures that you can easily identify and merge the split files back into a single GGUF file.
+
+### Maximum Size Units
+
+- **Maximum Size Units**: The maximum size for each split can be specified in either **MiB (Megabytes)** or **GiB (Gigabytes)**. This allows you to control the size of each split file based on your storage constraints or performance considerations.
+
+### Command-Line Options
+
+Here
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: examples/deprecation-warning/README.md, tools/results/README.md, examples/speculative-simple/README.md, examples/model-conversion/README.md, tools/batched-bench/README.md, examples/training/README.md, docs/build-s390x.md, docs/backend/OPENVINO.md, ui/apps/chat/README.md, tools/gguf-split/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md, docs/development/parsing.md, SECURITY.md, docs/multimodal/glmedge.md, docs/backend/CUDA-FEDORA.md, docs/multimodal/MobileVLM.md, tools/tuning/data/README.md, docs/multimodal/minicpmo4.0.md, tools/imatrix/README.md, docs/autoparser.md
+
+[QUESTION, after the long text]
+Name five different subjects that the documents dealt with, and give one concrete detail about each.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+Based on the provided documents, here are five different subjects they dealt with, along with one concrete detail from each:
+
+1. **Model Conversion and Quantization:**
+   - **Detail:** The documents mention that models need to be converted from `safetensors` format to `GGUF` Big-Endian for compatibility with IBM Z & LinuxONE systems.
+
+2. **Performance Optimization and SIMD Acceleration:**
+   - **Detail:** The documents discuss the use of IBM zDNN Accelerator, which provides acceleration using the IBM zAIU co-processor located in the Telum I and Telum II processors.
+
+3. **OpenVINO Backend Integration:**
+   - **Detail:** The documents describe how to build `llama.cpp` with the OpenVINO backend to run GGUF model files on Intel CPUs, GPUs, and NPUs.
+
+4. **Security and Vulnerability Reporting:**
+   - **Detail:** The documents outline the security policy for reporting vulnerabilities in the `llama.cpp` project, emphasizing the importance of reporting privately and giving maintainers time to fix issues.
+
+5. **MobileVLM Model Inference:**
+   - **Detail:** The documents provide instructions on how to build and run the `llama-mtmd-cli` binary for inference using the MobileVLM model on various hardware platforms, including Intel CPUs, NVIDIA GPUs, and ARM-based devices like the Orin.
+
+Each of these subjects covers a different aspect of the `llama
+
+[A]
+Based on the provided documents, here are five different subjects they dealt with, along with one concrete detail about each:
+
+1. **Model Conversion and Quantization:**
+   - **Detail:** The document mentions converting models from `safetensors` format to `GGUF` Big-Endian, such as converting the `granite-3.3-2b-instruct` model to `granite-3.3-2b-instruct-be.f16.gguf`.
+
+2. **Performance Optimization:**
+   - **Detail:** The document discusses performance tuning for IBM z17 systems, mentioning that GCC 15.1.0 is required for building with SIMD acceleration.
+
+3. **OpenVINO Backend Integration:**
+   - **Detail:** The document explains how to build `llama.cpp` with the OpenVINO backend and run models on different devices like CPU, GPU, and NPU.
+
+4. **Model Evaluation and Testing:**
+   - **Detail:** The document includes a section on running `llama-results` to compare the outputs of a model against a previous commit, using metrics like NMSE (Normalized Mean Squared Error).
+
+5. **MobileVLM Model Inference:**
+   - **Detail:** The document provides steps for running the `MobileVLM-1.7B` model on Android devices, including specifying the model path and image path for inference.
+
+These details cover various aspects of model management, performance optimization, and inference
+
+[B]
+Based on the provided documents, here are five different subjects they dealt with, along with one concrete detail for each:
+
+1. **Model Conversion and Quantization:**
+   - **Detail:** The documents mention that models need to be converted from `safetensors` format to `GGUF` Big-Endian for IBM Z & LinuxONE systems, and this process involves using scripts like `convert_hf_to_gguf.py`.
+
+2. **Performance Optimization and Tuning:**
+   - **Detail:** The documents discuss performance tuning for IBM zDNN Accelerator, including the use of SIMD acceleration and the importance of using BLAS for better performance.
+
+3. **OpenVINO Backend Integration:**
+   - **Detail:** The documents describe how to build and run llama.cpp with the OpenVINO backend, including setting up the environment and running models on different devices like CPUs, GPUs, and NPUs.
+
+4. **Security and Vulnerability Reporting:**
+   - **Detail:** The documents outline the security policy for llama.cpp, emphasizing the importance of reporting vulnerabilities privately and providing guidelines for secure model usage.
+
+5. **MobileVLM Model Inference and Conversion:**
+   - **Detail:** The documents provide steps for converting and running the MobileVLM-1.7B model, including using `llama-mtmd-cli` to perform inference and quantizing the model to `Q4_K` for better performance on mobile devices.
+
+These details cover a range of topics
+
+[C]
+Based on the provided documents, here are five different subjects that were dealt with, along with a concrete detail about each:
+
+1. **Model Conversion and Optimization**:
+   - **Detail**: The documents mention the conversion of models from HuggingFace PyTorch format to GGUF format, which is necessary for compatibility with the `llama.cpp` library. For example, the model `MobileVLM-1.7B` is converted to GGUF format using scripts like `convert_image_encoder_to_gguf.py`.
+
+2. **CUDA and GPU Setup**:
+   - **Detail**: The setup of CUDA on Fedora is discussed, including the installation of the CUDA toolkit and the configuration of the environment variables to ensure that the CUDA binaries are accessible. This is crucial for running models that leverage GPU acceleration, such as those mentioned in the documents.
+
+3. **Quantization and Precision**:
+   - **Detail**: The documents discuss the quantization of models to reduce memory usage and improve inference speed. For instance, the model `MobileVLM-1.7B` is quantized from `fp32` to `q4_k` using the `llama-quantize` tool. This process is essential for deploying models on devices with limited resources.
+
+4. **MobileVLM Model Inference**:
+   - **Detail**: The documents provide examples of how to run inference on the `MobileVLM-1.7B` model using the `llama-m
+
+[D]
+Based on the provided documents, here are five different subjects discussed along with a concrete detail from each:
+
+1. **CUDA Setup and Environment Configuration**:
+   - **Detail**: The guide mentions using the Fedora 41 CUDA repository to install CUDA on Fedora, which involves adding the NVIDIA CUDA repository to the DNF configuration and installing the CUDA meta-package using `sudo dnf install cuda`.
+
+2. **Model Conversion for MobileVLM**:
+   - **Detail**: For MobileVLM-1.7B, the process involves splitting the model into LLaMA and multimodel projector constituents using `llava_surgery.py`, and then converting the image encoder to GGUF using `convert_image_encoder_to_gguf.py` with the `--projector-type ldp` option.
+
+3. **Quantization and Model Optimization**:
+   - **Detail**: The documents mention quantizing the LLaMA part of the model from `fp32` to `q4_k` using the `llama-quantize` tool, which is crucial for reducing memory usage and improving inference speed.
+
+4. **Performance on Mobile Devices**:
+   - **Detail**: The MobileVLM-1.7B model shows different performance characteristics on various devices, such as the Snapdragon 778G, Snapdragon 888, and Intel Core i7-10750H. For instance, on the Snapdragon 778G, the model exhibits slower performance
+
+[E]
+Based on the provided documents, here are five different subjects discussed along with a concrete detail from each:
+
+1. **CUDA Setup and Environment Configuration**:
+   - **Detail**: The guide mentions using the Fedora 41 CUDA repository to install CUDA on Fedora, which involves adding the NVIDIA CUDA repository to the DNF configuration and installing the CUDA meta-package using `sudo dnf install cuda`.
+
+2. **Model Conversion for MobileVLM**:
+   - **Detail**: For MobileVLM-1.7B, the process involves splitting the model into LLaMA and multimodel projector constituents using `llava_surgery.py`, and then converting the image encoder to GGUF using `convert_image_encoder_to_gguf.py` with the `--projector-type ldp` option.
+
+3. **Quantization and Model Optimization**:
+   - **Detail**: The documents mention quantizing the LLaMA part of the model from `fp32` to `q4_k` using the `llama-quantize` tool, which is crucial for reducing memory usage and improving inference speed.
+
+4. **Performance on Mobile Devices**:
+   - **Detail**: The MobileVLM-1.7B model shows different performance characteristics on various devices, such as the Snapdragon 778G, Snapdragon 888, and Intel Core i7-10750H. For instance, on the Snapdragon 778G, the model exhibits slower performance
+
+[F]
+Based on the provided documents, here are five different subjects they dealt with, along with one concrete detail from each:
+
+1. **Model Conversion and Quantization:**
+   - **Detail:** The documents mention that models need to be converted from `safetensors` format to `GGUF` Big-Endian for compatibility with IBM Z & LinuxONE systems.
+
+2. **Performance Optimization and SIMD Acceleration:**
+   - **Detail:** The documents discuss the use of IBM zDNN Accelerator, which provides acceleration using the IBM zAIU co-processor located in the Telum I and Telum II processors.
+
+3. **OpenVINO Backend Integration:**
+   - **Detail:** The documents describe how to build `llama.cpp` with the OpenVINO backend to run GGUF model files on Intel CPUs, GPUs, and NPUs.
+
+4. **Security and Vulnerability Reporting:**
+   - **Detail:** The documents outline the security policy for reporting vulnerabilities in the `llama.cpp` project, emphasizing the importance of reporting privately and giving maintainers time to fix issues.
+
+5. **MobileVLM Model Inference:**
+   - **Detail:** The documents provide instructions on how to build and run the `llama-mtmd-cli` binary for inference using the MobileVLM model on various hardware platforms, including Intel CPUs, NVIDIA GPUs, and ARM-based devices like the Orin.
+
+Each of these subjects covers a different aspect of the `llama

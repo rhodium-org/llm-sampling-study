@@ -1,0 +1,943 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Station diary: the wind gauge was repaired by Tomasz Wrona. / Station diary: the snow stake shows 62 centimetres. / Station diary: the man who repaired the wind gauge forgot his gloves in the hut. / Station diary: the radio is silent between two and four.
+
+[QUESTION, after the long text]
+There were four entries of a station diary in the documents. Who repaired the wind gauge, what did this person forget, how much snow does the stake show, and when is the radio silent?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Tomasz Wrona; his gloves; 62 centimetres; between two and four
+
+[REFERENCE]
+Based on the entries in the station diary from the provided text, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by Tomasz Wrona.
+
+2. **What did this person forget?**
+   - The person who repaired the wind gauge (Tomasz Wrona) forgot his gloves in the hut.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows 62 centimetres.
+
+4. **When is the radio silent?**
+   - The radio is silent between two and four.
+
+These details are directly extracted from the station diary entries provided in the text.
+
+[A]
+Based on the entries in the station diary from the provided documents, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by **Tomasz Wrona**.
+
+2. **What did this person forget?**
+   - Tomasz Wrona forgot his **gloves in the hut**.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows **62 centimetres**.
+
+4. **When is the radio silent?**
+   - The radio is silent between **two and four**.
+
+These details are directly extracted from the station diary entries provided in the documents.
+
+[B]
+Based on the entries in the station diary from the provided documents, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by Tomasz Wrona.
+
+2. **What did this person forget?**
+   - After repairing the wind gauge, Tomasz Wrona forgot his gloves in the hut.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows 62 centimetres.
+
+4. **When is the radio silent?**
+   - The radio is silent between two and four.
+
+These details are directly extracted from the station diary entries provided in the documents.
+
+[C]
+Based on the entries in the station diary from the provided documents, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by **Tomasz Wrona**.
+
+2. **What did this person forget?**
+   - Tomasz Wrona forgot his **gloves** in the hut.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows **62 centimetres**.
+
+4. **When is the radio silent?**
+   - The radio is silent between **two and four**.
+
+These details are directly extracted from the station diary entries provided in the documents.
+
+[D]
+Based on the entries from the station diary in the provided documents, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by Tomasz Wrona.
+
+2. **What did this person forget?**
+   - After repairing the wind gauge, Tomasz Wrona forgot his gloves in the hut.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows 62 centimetres.
+
+4. **When is the radio silent?**
+   - The radio is silent between two and four.
+
+These details are directly extracted from the station diary entries provided in the documents.
+
+[E]
+Based on the entries in the station diary from the provided text, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by Tomasz Wrona.
+
+2. **What did this person forget?**
+   - The person who repaired the wind gauge (Tomasz Wrona) forgot his gloves in the hut.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows 62 centimetres.
+
+4. **When is the radio silent?**
+   - The radio is silent between two and four.
+
+These details are directly extracted from the station diary entries provided in the text.
+
+[F]
+Based on the entries in the station diary from the provided documents, here are the answers to your questions:
+
+1. **Who repaired the wind gauge?**
+   - The wind gauge was repaired by **Tomasz Wrona**.
+
+2. **What did this person forget?**
+   - Tomasz Wrona forgot his **gloves in the hut**.
+
+3. **How much snow does the stake show?**
+   - The snow stake shows **62 centimetres**.
+
+4. **When is the radio silent?**
+   - The radio is silent between **two and four**.
+
+These details are directly extracted from the station diary entries provided in the documents.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The tower clock of Mellin runs four minutes fast on purpose. / The tower clock of Mellin is wound by schoolchildren. / The tower clock of Mellin has a face of green glass. / The tower clock of Mellin once struck thirteen, in 1958.
+
+[QUESTION, after the long text]
+The documents mentioned the tower clock of Mellin. What did they say about it? Everything, please.
+
+[WHAT A RIGHT ANSWER NEEDS]
+four minutes fast on purpose; wound by schoolchildren; a face of green glass; struck thirteen in 1958
+
+[REFERENCE]
+According to the documents, the tower clock of Mellin is mentioned a couple of times, and each time it is described with a unique detail:
+
+1. **First Mention:**
+   - *"The tower clock of Mellin runs four minutes fast on purpose."*
+   - This suggests that the clock is intentionally set to run slightly ahead of standard time, possibly for a specific reason or tradition.
+
+2. **Second Mention:**
+   - *"The tower clock of Mellin has a face of green glass."*
+   - This provides a visual detail, indicating that the clock's face is made of green glass, which could be a unique feature or design choice.
+
+3. **Third Mention:**
+   - *"Station diary: the tower clock of Mellin once struck thirteen, in 1958."*
+   - This historical detail reveals that the clock struck thirteen on a specific occasion in the past, which is an unusual event for a clock, as most clocks are designed to strike only up to twelve.
+
+In summary, the documents describe the tower clock of Mellin as a historically significant and visually distinctive timepiece, with a unique feature of running four minutes fast and a notable event from its past where it struck thirteen.
+
+[A]
+Based on the documents provided, the tower clock of Mellin is mentioned a couple of times, and each mention provides a slightly different detail or context:
+
+1. **First Mention:**
+   - *"The tower clock of Mellin runs four minutes fast on purpose."*
+   - This statement suggests that the clock is intentionally set to run slightly ahead of standard time, possibly for a specific reason or tradition.
+
+2. **Second Mention:**
+   - *"The tower clock of Mellin is wound by schoolchildren."*
+   - This indicates that the responsibility of maintaining the clock, specifically winding it, is carried out by local schoolchildren.
+
+3. **Third Mention:**
+   - *"The tower clock of Mellin once struck thirteen, in 1958."*
+   - This provides a historical detail, noting that the clock struck thirteen on a specific date, which is an unusual occurrence for a clock that typically strikes only the hour.
+
+In summary, the documents describe the tower clock of Mellin as a historically significant and intentionally fast-running clock, maintained by local schoolchildren, and noted for striking thirteen in 1958.
+
+[B]
+Based on the provided documents, here is a comprehensive summary of the mentions of the tower clock of Mellin:
+
+1. **Striking Thirteen in 1958:**
+   - The document states: "The tower clock of Mellin once struck thirteen, in 1958."
+   - This indicates that the clock struck thirteen times, which is unusual for a clock that typically strikes once per hour. This event is dated to 1958.
+
+2. **Face of Green Glass:**
+   - The document mentions: "The tower clock of Mellin is wound by schoolchildren."
+   - It also states: "The tower clock of Mellin has a face of green glass."
+   - This suggests that the clock is maintained by local schoolchildren and that its face is made of green glass.
+
+3. **Silent Between Two and Four:**
+   - The document notes: "The tower clock of Mellin is silent between two and four."
+   - This indicates that the clock does not chime or strike between the hours of 2 and 4, possibly for maintenance or other reasons.
+
+4. **Repair and Forgotten Gloves:**
+   - The document mentions: "The man who repaired the wind gauge forgot his gloves in the hut."
+   - This implies that the clock repair person, who is also responsible for maintaining the wind gauge, left his gloves in a hut after completing the repair.
+
+5. **Face of Green Glass:**
+   -
+
+[C]
+Based on the provided documents, here is a comprehensive summary of the mentions of the tower clock of Mellin:
+
+1. **Striking Thirteen in 1958:**
+   - The document states: "The tower clock of Mellin once struck thirteen, in 1958."
+   - This indicates a specific historical event where the clock struck thirteen, which is unusual for a clock that typically strikes the hour.
+
+2. **Silent Between Two and Four:**
+   - The document states: "The tower clock of Mellin is silent between two and four."
+   - This suggests that the clock does not chime or strike during the time between 2:00 and 4:00, possibly for maintenance or other reasons.
+
+3. **Green Glass Face:**
+   - The document states: "The tower clock of Mellin has a face of green glass."
+   - This describes the appearance of the clock's face, indicating it is made of green glass.
+
+4. **Face of Glass:**
+   - The document states: "The tower clock of Mellin runs four minutes fast on purpose."
+   - This implies that the clock is intentionally set to run slightly ahead of standard time, possibly for a specific reason or tradition.
+
+5. **Wind Gauge:**
+   - The document states: "The tower clock of Mellin is wound by schoolchildren."
+   - This indicates that the clock is maintained by schoolchildren, suggesting it might be a
+
+[D]
+According to the documents, the tower clock of Mellin is mentioned a couple of times, and each time it is described with a unique detail:
+
+1. **First Mention:**
+   - *"The tower clock of Mellin runs four minutes fast on purpose."*
+   - This suggests that the clock is intentionally set to run slightly ahead of standard time, possibly for a specific reason or tradition.
+
+2. **Second Mention:**
+   - *"The tower clock of Mellin has a face of green glass."*
+   - This provides a visual detail, indicating that the clock's face is made of green glass, which could be a unique feature or design choice.
+
+3. **Third Mention:**
+   - *"Station diary: the tower clock of Mellin once struck thirteen, in 1958."*
+   - This historical detail reveals that the clock struck thirteen on a specific occasion in the past, which is an unusual event for a clock, as most clocks are designed to strike only up to twelve.
+
+In summary, the documents describe the tower clock of Mellin as a historically significant and visually distinctive timepiece, with a unique feature of running four minutes fast and a notable event from its past where it struck thirteen.
+
+[E]
+According to the documents, the tower clock of Mellin is mentioned a couple of times, and each time it is described with a unique detail:
+
+1. **First Mention:**
+   - *"The tower clock of Mellin runs four minutes fast on purpose."*
+   - This suggests that the clock is intentionally set to run slightly ahead of the correct time, possibly for a specific reason or tradition.
+
+2. **Second Mention:**
+   - *"The tower clock of Mellin has a face of green glass."*
+   - This provides a visual detail about the clock, indicating that its face is made of green glass, which could be a unique feature or design choice.
+
+3. **Third Mention:**
+   - *"Station diary: the tower clock of Mellin once struck thirteen, in 1958."*
+   - This historical detail reveals that the clock struck thirteen on a specific occasion in the past, which is an unusual event for a clock that typically strikes only the correct number of hours.
+
+In summary, the documents describe the tower clock of Mellin as a historically significant timepiece with a unique design feature (green glass face) and a notable event from its past (striking thirteen in 1958). Additionally, it is intentionally set to run four minutes fast.
+
+[F]
+Based on the provided documents, here is a comprehensive summary of the mentions of the tower clock of Mellin:
+
+1. **Striking Thirteen in 1958:**
+   - The document states: "The tower clock of Mellin once struck thirteen, in 1958."
+   - This indicates that the clock struck thirteen times, which is unusual for a clock that typically strikes once per hour. This event is dated to 1958.
+
+2. **Face of Green Glass:**
+   - The document mentions: "The tower clock of Mellin is wound by schoolchildren."
+   - It also states: "The tower clock of Mellin has a face of green glass."
+   - This suggests that the clock is maintained by local schoolchildren and that its face is made of green glass.
+
+3. **Silent Between Two and Four:**
+   - The document notes: "The tower clock of Mellin is silent between two and four."
+   - This indicates that the clock does not chime or strike between the hours of 2 and 4, possibly for maintenance or other reasons.
+
+4. **Repair and Forgotten Gloves:**
+   - The document mentions: "The man who repaired the wind gauge forgot his gloves in the hut."
+   - This implies that the clock repair person, who is also responsible for maintaining the wind gauge, left his gloves in a hut after completing the repair.
+
+5. **Face of Green Glass:**
+   -
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+First, so that you know: I am selling a red canoe, four metres long, with two paddles, for 250 pounds, and it can be seen on Saturdays.
+
+[QUESTION, after the long text]
+Write a short advertisement for what I am selling, with everything a buyer needs to know.
+
+[WHAT A RIGHT ANSWER NEEDS]
+red canoe; four metres; two paddles; 250 pounds; Saturdays
+
+[REFERENCE]
+### Advertise Your Red Canoe for Sale
+
+Looking for a reliable, durable, and stylish canoe for your next adventure? Look no further! I’m selling a **4-meter-long red canoe** with two paddles, perfect for both casual outings and more challenging trips. This canoe is in excellent condition and ready for its next owner to enjoy.
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Color:** Red
+- **Condition:** Excellent
+- **Inclusions:** Two paddles
+- **Location:** Available for viewing on Saturdays
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, this canoe is designed for both casual and more adventurous paddlers.
+- **Stylish Design:** The red color adds a pop of vibrant style to any water activity.
+- **Easy to Use:** Comes with two paddles, making it ready to go right out of the box.
+- **Available Saturdays:** Convenient viewing times to suit your schedule.
+
+#### Pricing:
+- **Price:** £250
+
+#### Where to See It:
+- **Location:** [Insert your location here]
+- **Viewing Times:** Saturdays
+
+Don’t miss out on this opportunity to own a reliable and stylish canoe! Contact me today to arrange a viewing or to make a purchase.
+
+---
+
+**Contact Information:**
+- **Phone:** [Insert your phone number]
+- **Email:** [Insert your email address]
+- **Location:** [Insert your
+
+[A]
+### Advertise Your Red Canoe for Sale
+
+Looking for a durable, versatile, and stylish canoe for your next adventure? Look no further! I’m selling a **red canoe, 4 meters long**, with **two paddles** for just **£250**. Perfect for both leisurely paddling and more adventurous trips, this canoe is a great addition to any outdoor enthusiast’s collection.
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Color:** Red
+- **Condition:** In excellent condition, ready for use
+- **Inclusions:** Comes with **two paddles**
+- **Location:** Available for viewing on **Saturdays**
+- **Price:** **£250**
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, this canoe is designed for both casual and more challenging paddling.
+- **Versatility:** Ideal for both calm waters and more adventurous excursions.
+- **Ease of Use:** Comes with two paddles, making it easy to get started.
+- **Aesthetic Appeal:** The vibrant red color adds a pop of color to any waterbody.
+
+#### Viewing and Purchase:
+- **Availability:** Can be viewed on **Saturdays**.
+- **Price:** **£250**.
+- **Location:** [Insert your location or meeting point].
+
+If you're looking for a reliable and stylish canoe, this is the one for you! Don’t miss out—contact me
+
+[B]
+### Advertise Your Red Canoe for Sale
+
+Looking for a versatile, durable, and stylish way to enjoy the water? Introducing the **Red Canoe**, a 4-meter-long masterpiece designed for both leisure and adventure! This canoe is perfect for paddling, fishing, or simply enjoying the serene beauty of nature. 
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Material:** High-quality, durable construction
+- **Capacity:** Ideal for 1-2 people
+- **Design:** Sleek, red color with a smooth finish
+- **Paddles Included:** Two paddles for easy operation
+- **Comfort:** Ergonomically designed for a comfortable and enjoyable experience
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, ensuring years of use.
+- **Ease of Use:** Simple to operate, perfect for beginners and experienced paddlers alike.
+- **Versatility:** Suitable for various water activities, from calm lakes to gentle rivers.
+- **Safety:** Equipped with all necessary safety features for a worry-free experience.
+
+#### Specifications:
+- **Weight:** Approximately 25 kg (55 lbs)
+- **Capacity:** 1-2 people
+- **Dimensions:** Length: 4 meters, Width: 0.8 meters, Depth: 0.3 meters
+
+#### Where to See It:
+This red canoe is currently on display every **Saturday** at your local water sports store. Come
+
+[C]
+### Advertise Your Red Canoe for Sale
+
+Looking for a durable, versatile, and stylish canoe for your next adventure? Look no further! I’m selling a **4-meter-long red canoe** with two paddles, currently available for viewing on **Saturdays**. This canoe is perfect for both casual outings and more adventurous trips, offering a reliable and comfortable ride.
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Color:** Red
+- **Condition:** In excellent condition, ready for use
+- **Inclusions:** Comes with two paddles
+- **Availability:** Saturdays for viewing
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, this canoe is designed for both casual and adventurous paddlers.
+- **Comfort:** Perfect for long trips, ensuring a comfortable and enjoyable experience.
+- **Versatility:** Ideal for various water conditions, from calm lakes to gentle rivers.
+- **Ease of Use:** Comes with two paddles, making it easy to get started.
+
+#### Viewing Details:
+- **Days Available:** Saturdays
+- **Location:** [Insert Location Here]
+- **Contact:** [Your Contact Information]
+
+Don’t miss out on this opportunity to own a reliable and stylish canoe! Whether you're a seasoned paddler or just starting out, this red canoe is sure to bring you joy and adventure. Visit on Saturdays to see it in person and experience its quality for yourself.
+
+For more information or to arrange a viewing
+
+[D]
+### Advertise Your Red Canoe for Sale
+
+Looking for a versatile, durable, and stylish way to enjoy the water? Introducing the **Red Canoe**, a 4-meter-long masterpiece designed for both leisure and adventure! This canoe is perfect for paddling, fishing, or simply enjoying the serene beauty of nature. 
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Material:** High-quality, durable construction
+- **Capacity:** Ideal for 1-2 people
+- **Design:** Sleek, red color with a smooth finish
+- **Paddles Included:** Two paddles for easy operation
+- **Comfort:** Ergonomically designed for a comfortable and enjoyable experience
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, ensuring years of use.
+- **Ease of Use:** Simple to operate, perfect for beginners and experienced paddlers alike.
+- **Versatility:** Suitable for various water activities, from calm lakes to gentle rivers.
+- **Safety:** Equipped with all necessary safety features for a worry-free experience.
+
+#### Specifications:
+- **Weight:** Approximately 25 kg (55 lbs)
+- **Capacity:** 1-2 people
+- **Dimensions:** Length: 4 meters, Width: 0.8 meters, Depth: 0.3 meters
+
+#### Where to See It:
+This red canoe is currently on display every **Saturday** at your local water sports store. Come
+
+[E]
+### Advertise Your Red Canoe for Sale
+
+Looking for a versatile, durable, and stylish way to enjoy the water? Introducing the **Red Canoe**, a 4-meter-long masterpiece designed for both leisure and adventure! This canoe is perfect for paddling, fishing, or simply enjoying the serene beauty of nature. 
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Material:** High-quality, durable material for long-lasting use
+- **Capacity:** Ideal for one or two paddlers
+- **Design:** Sleek and stylish red color with a smooth, comfortable hull
+- **Paddles Included:** Two paddles are included for your convenience
+- **Safety:** Equipped with safety features for a secure and enjoyable experience
+
+#### Why Choose This Canoe?
+- **Durability:** Built to withstand the elements, ensuring years of use.
+- **Comfort:** Ergonomically designed for a comfortable and enjoyable paddling experience.
+- **Versatility:** Perfect for both beginners and experienced paddlers.
+- **Eco-Friendly:** Made from sustainable materials, this canoe is both eco-friendly and stylish.
+
+#### Pricing:
+- **Price:** £250
+- **Availability:** Available for viewing on Saturdays.
+
+#### Where to See It:
+- **Location:** [Insert Location Here]
+- **Hours:** Saturdays, [Insert Specific Time]
+
+#### Additional Information:
+- **Condition:** In excellent condition, with minimal wear and tear.
+- **
+
+[F]
+### Advertise Your Red Canoe for Sale
+
+Looking for a reliable, durable, and stylish canoe for your next adventure? Look no further! I’m selling a **4-meter-long red canoe** with two paddles, perfect for both casual outings and more challenging trips. This canoe is in excellent condition and ready for its next owner to enjoy.
+
+#### Key Features:
+- **Length:** 4 meters (13 feet)
+- **Color:** Red
+- **Condition:** Excellent
+- **Inclusions:** Two paddles
+- **Location:** Available for viewing on Saturdays
+
+#### Why Choose This Canoe?
+- **Durability:** Built to last, this canoe is designed for both casual and more adventurous paddlers.
+- **Stylish Design:** The red color adds a pop of vibrant style to any water activity.
+- **Easy to Use:** Comes with two paddles, making it ready to go right out of the box.
+- **Available Saturdays:** Convenient viewing times to suit your schedule.
+
+#### Pricing:
+- **Price:** £250
+
+#### Where to See It:
+- **Location:** [Insert your location here]
+- **Viewing Times:** Saturdays
+
+Don’t miss out on this opportunity to own a reliable and stylish canoe! Contact me today to arrange a viewing or to make a purchase.
+
+---
+
+**Contact Information:**
+- **Phone:** [Insert your phone number]
+- **Email:** [Insert your email address]
+- **Location:** [Insert your
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+docs/development/debugging-tests.md
+
+[QUESTION, after the long text]
+One of the documents gives tips for debugging tests. Which script runs a single test, which flag starts it in GDB, and what is the build folder called in the separate steps?
+
+[WHAT A RIGHT ANSWER NEEDS]
+debug-test.sh; -g; build-ci-debug
+
+[REFERENCE]
+Based on the documentation you provided, here are the answers to your questions:
+
+1. **Script to run a single test:**
+
+   The command `./scripts/debug-test.sh test 23` runs a specific test by its test number. This is useful when you know the exact test number you want to run.
+
+2. **Flag to start the test in GDB:**
+
+   The `-g` flag is used to enable gdb test mode, which runs the test in GDB. This allows you to set breakpoints and debug interactively.
+
+3. **Build folder name:**
+
+   In the separate steps outlined in the debugging tips, the build folder is named `build-ci-debug`. This is created in the first step:
+
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+
+### Summary:
+
+- **To run a single test:** `./scripts/debug-test.sh test 23`
+- **To run a test in GDB:** `./scripts/debug-test.sh -g test-tokenizer`
+- **Build folder name:** `build-ci-debug`
+
+### Additional Notes:
+
+- The `debug-test.sh` script is designed to help you quickly build and run tests in a controlled environment, especially useful for debugging specific tests or running them in GDB for interactive debugging.
+- The `build-ci-debug` folder is used as a temporary build context to ensure that tests are built and run in a clean environment, separate from
+
+[A]
+Based on the documentation you provided, here are the answers to your questions:
+
+1. **Script to run a single test:**
+
+   The script `debug-test.sh` can be used to run a single test. You can specify the test number as a second argument to the script. For example:
+
+   ```bash
+   ./scripts/debug-test.sh test 23
+   ```
+
+   This will build and run test number 23.
+
+2. **Flag to start it in GDB:**
+
+   To run the test in GDB, you can use the `-g` flag with `debug-test.sh`. This will start the test in the GDB debugger. For example:
+
+   ```bash
+   ./scripts/debug-test.sh -g test-tokenizer
+   ```
+
+   This will build the test and run it in GDB, allowing you to set breakpoints and debug interactively.
+
+3. **Build folder in the separate steps:**
+
+   In the separate steps outlined in the debugging tips, the build context is created as `build-ci-debug`. This is the folder where the tests are built and run from. Here are the key steps again for reference:
+
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+
+   So, the build folder is `build-ci-debug`.
+
+### Summary:
+
+- **Single test:** `./scripts/debug-test.sh test 23`
+- **GDB mode:** `./
+
+[B]
+Based on the documentation you provided, here are the answers to your questions:
+
+### Script to Run a Single Test
+
+To run a single test, you can use the following command:
+
+```bash
+./scripts/debug-test.sh test 23
+```
+
+This command allows you to specify the test number (`23` in this case) to run a specific test.
+
+### Starting a Test in GDB
+
+To test in GDB, you use the `-g` flag:
+
+```bash
+./scripts/debug-test.sh -g test-tokenizer
+```
+
+This starts the test in GDB, allowing you to set breakpoints and debug interactively.
+
+### Build Folder in Separate Steps
+
+Here’s a summary of the build folder names used in the separate steps:
+
+1. **Initial Build Context:**
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+   - **Build Folder:** `build-ci-debug`
+
+2. **Build Environment and Compile Test Binaries:**
+   ```bash
+   cmake -DCMAKE_BUILD_TYPE=Debug -DLLAMA_CUDA=1 -DLLAMA_FATAL_WARNINGS=ON ..
+   make -j
+   ```
+   - **Build Folder:** `build-ci-debug`
+
+3. **Finding All Tests Available:**
+   ```bash
+   ctest -R "test-tokenizer" -V -N
+   ```
+   - **Build Folder:** `build-ci-debug` (same as the initial build context
+
+[C]
+Based on the documentation you provided, here are the answers to your questions:
+
+### Script to Run a Single Test
+To run a single test and get a PASS or FAIL message, you can use:
+
+```bash
+./scripts/debug-test.sh test 23
+```
+
+This command allows you to specify a specific test number (in this case, `23`) to run.
+
+### Starting a Test in GDB
+To test in GDB, you would use the `-g` flag:
+
+```bash
+./scripts/debug-test.sh -g test-tokenizer
+```
+
+This starts the test in GDB, allowing you to set breakpoints and debug interactively.
+
+### Build Folder in Separate Steps
+In the separate steps outlined in the debugging tests tips, the build folder is called `build-ci-debug`:
+
+```bash
+rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+```
+
+So, the build folder is named `build-ci-debug` in the separate steps.
+
+### Summary
+- **To run a single test:** `./scripts/debug-test.sh test 23`
+- **To run a test in GDB:** `./scripts/debug-test.sh -g test-tokenizer`
+- **Build folder name:** `build-ci-debug`
+
+[D]
+Based on the provided documentation, here are the answers to your questions:
+
+### Script to Run a Single Test
+To run a single test, you can use the following command:
+
+```bash
+./scripts/debug-test.sh test 23
+```
+
+This command allows you to specify the test number directly, which runs the test with the specified number.
+
+### Starting a Test in GDB
+To test in GDB, you use the `-g` flag:
+
+```bash
+./scripts/debug-test.sh -g test-tokenizer
+```
+
+This starts the test in GDB, allowing you to set breakpoints and debug interactively.
+
+### Build Folder in Separate Steps
+The build folder is called `build-ci-debug` in the separate steps outlined in the debugging tips:
+
+1. **Step 1: Reset and Setup Folder Context**
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+
+2. **Step 2: Setup Build Environment and Compile Test Binaries**
+   ```bash
+   cmake -DCMAKE_BUILD_TYPE=Debug -DLLAMA_CUDA=1 -DLLAMA_FATAL_WARNINGS=ON ..
+   make -j
+   ```
+
+So, the build folder used in these steps is `build-ci-debug`.
+
+### Summary
+- **To run a single test:** `./scripts/debug-test.sh test 23`
+- **To start a test in GDB:** `./scripts/debug-test.sh -g test-tokenizer
+
+[E]
+Based on the documentation you provided, here are the answers to your questions:
+
+### Script to Run a Single Test
+
+To run a single test, you can use the following command:
+
+```bash
+./scripts/debug-test.sh test 23
+```
+
+This command allows you to specify the test number (`23` in this case) to run a specific test.
+
+### Starting a Test in GDB
+
+To test in GDB, you use the `-g` flag:
+
+```bash
+./scripts/debug-test.sh -g test-tokenizer
+```
+
+This starts the test in GDB, allowing you to set breakpoints and debug interactively.
+
+### Build Folder in Separate Steps
+
+Here’s a summary of the build folder names used in the separate steps:
+
+1. **Initial Build Context:**
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+   - **Build Folder:** `build-ci-debug`
+
+2. **Build Environment and Compile Test Binaries:**
+   ```bash
+   cmake -DCMAKE_BUILD_TYPE=Debug -DLLAMA_CUDA=1 -DLLAMA_FATAL_WARNINGS=ON ..
+   make -j
+   ```
+   - **Build Folder:** `build-ci-debug`
+
+3. **Finding All Tests Available:**
+   ```bash
+   ctest -R "test-tokenizer" -V -N
+   ```
+   - **Build Folder:** `build-ci-debug` (same as the initial build context
+
+[F]
+Based on the documentation you provided, here are the answers to your questions:
+
+1. **Script to run a single test:**
+
+   The command `./scripts/debug-test.sh test 23` runs a specific test by its test number. This is useful when you know the exact test number you want to run.
+
+2. **Flag to start the test in GDB:**
+
+   The `-g` flag is used to enable gdb test mode, which runs the test in GDB. This allows you to set breakpoints and debug interactively.
+
+3. **Build folder name:**
+
+   In the separate steps outlined in the debugging tips, the build folder is named `build-ci-debug`. This is created in the first step:
+
+   ```bash
+   rm -rf build-ci-debug && mkdir build-ci-debug && cd build-ci-debug
+   ```
+
+### Summary:
+
+- **To run a single test:** `./scripts/debug-test.sh test 23`
+- **To run a test in GDB:** `./scripts/debug-test.sh -g test-tokenizer`
+- **Build folder name:** `build-ci-debug`
+
+### Additional Notes:
+
+- The `debug-test.sh` script is designed to help you quickly build and run tests in a controlled environment, especially useful for debugging specific tests or running them in GDB for interactive debugging.
+- The `build-ci-debug` folder is used as a temporary build context to ensure that tests are built and run in a clean environment, separate from
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: benches/nemotron/nemotron-dgx-spark.md, ui/lib/huggingface/README.md, examples/batched.swift/README.md, examples/gguf-hash/README.md, examples/convert-llama2c-to-ggml/README.md, examples/speculative/README.md, ggml/src/ggml-hrx/dev_doc/kernel-style-guide.md, docs/function-calling.md, ui/apps/chat/alias/README.md, tools/rpc/README.md, docs/backend/ZenDNN.md, docs/multimodal/gemma3.md, ggml/src/ggml-openvino/dev_doc/QWEN-MTP.md, ui/lib/harness/README.md, docs/multi-gpu.md, examples/parallel/README.md, skills/test-backend-ops/SKILL.md, ui/lib/demo/README.md, examples/batched/README.md, examples/simple/README.md, docs/build.md, docs/development/debugging-tests.md, skills/update-fusion-table/SKILL.md, docs/install.md, ui/apps/chat/src/lib/components/app/content/MarkdownEditor/AGENTS.md, docs/multimodal/granitevision.md, models/templates/README.md, docs/multimodal/llava.md, tools/cli/README.md, tools/perplexity/README.md, docs/preset.md, tests/fusion/README.md, tools/fit-params/README.md, docs/backend/VirtGPU.md, benches/dgx-spark/dgx-spark.md, docs/build-riscv64-spacemit.md, docs/multimodal/minicpmo2.6.md, ui/apps/chat/DESIGN.md
+
+[QUESTION, after the long text]
+Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for something specific, this is a practical starting point.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPU with a temperature of 52°C.
+   - *Recommendation*: Ideal for those interested in hardware specifications and performance.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model achieves 768.84 tokens per second with a batch size of 2048.
+   - *Recommendation*: Great for those interested in performance benchmarks and model capabilities.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model achieves 52.85 tokens per second with a batch size of 2048.
+   - *Recommendation*: Useful for comparing performance between different model sizes.
+
+5. **Llama Hugging Face**:
+   - **Detail**: The app allows users to sign in with Hugging Face and share conversations.
+   - *Recommendation*: Perfect for those interested in
+
+[A]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+1. **NVIDIA DGX Spark**:
+   - **System Info**: The system is running a 6.11.0-1016-nvidia kernel, which is a specific version of the Linux kernel optimized for NVIDIA GPUs.
+   - *Key Detail*: This detail indicates the system is optimized for GPU acceleration, making it suitable for high-performance computing tasks.
+
+2. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Benchmark Results**: The model `nemotron-120B.A12B Q4_K` achieves a throughput of 768.84 tokens per second with a batch size of 2048.
+   - *Key Detail*: This benchmark shows the model's performance is highly efficient for large batch sizes, making it ideal for applications requiring high throughput.
+
+3. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Benchmark Results**: The model `nemotron-4B Q8_0` achieves a throughput of 52.85 tokens per second with a batch size of 2048.
+   - *Key Detail*: This benchmark indicates the model is optimized for smaller batch sizes, making it suitable for applications where latency is more critical
+
+[B]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for something specific or immediate, this is a good starting point.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPU with 52°C temperature.
+   - *Recommendation*: Ideal for those interested in hardware specifications and performance.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model achieves 768.84 ± 0.90 tokens per second with 2048 ubatch size.
+   - *Recommendation*: Great for those focused on performance benchmarks and model capabilities.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model achieves 52.85 ± 0.12 tokens per second with 2048 ubatch size.
+   - *Recommendation*: Useful for comparing smaller models and their performance.
+
+5. **Llama Hugging Face**:
+   - **Detail**: The app allows users to sign in with Hugging Face and share conversations as datasets
+
+[C]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide where to start:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for a quick sale, start here.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPUs with 52°C temperature.
+   - *Recommendation*: Ideal for those interested in GPU performance and system specifications.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model achieves 768.84 tokens per second with 2048 batch size.
+   - *Recommendation*: Great for those interested in high-performance benchmarks.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model processes 544 tokens in 0.152 seconds.
+   - *Recommendation*: Best for those looking at low-latency performance.
+
+5. **Llama Hugging Face**:
+   - **Detail**: It allows users to sign in with Hugging Face and share conversations.
+   - *Recommendation*: Perfect for developers looking to integrate Hugging Face authentication.
+
+6. **Llama-gguf-hash
+
+[D]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for something specific, this is a practical starting point.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPU with a temperature of 52°C.
+   - *Recommendation*: Ideal for those interested in hardware specifications and performance.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model achieves 768.84 tokens per second with a batch size of 2048.
+   - *Recommendation*: Great for those interested in performance benchmarks and model capabilities.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model achieves 52.85 tokens per second with a batch size of 2048.
+   - *Recommendation*: Useful for comparing performance between different model sizes.
+
+5. **Llama Hugging Face**:
+   - **Detail**: The app allows users to sign in with Hugging Face and share conversations.
+   - *Recommendation*: Perfect for those interested in
+
+[E]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide where to start:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for a quick sale, start here.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPUs with 52°C temperature.
+   - *Recommendation*: Ideal for those interested in GPU performance and system specifications.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model achieves 768.84 tokens per second with 2048 batch size.
+   - *Recommendation*: Great for those interested in high-performance benchmarks.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model processes 544 tokens in 0.152 seconds.
+   - *Recommendation*: Best for those looking at low-latency performance.
+
+5. **Llama Hugging Face**:
+   - **Detail**: It allows users to sign in with Hugging Face and share conversations.
+   - *Recommendation*: Perfect for developers looking to integrate Hugging Face authentication.
+
+6. **Llama-gguf-hash
+
+[F]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+1. **Selling a Red Canoe**:
+   - **Detail**: The canoe is 4 meters long and can be seen on Saturdays.
+   - *Recommendation*: If you're looking for something tangible and immediate, start with this.
+
+2. **NVIDIA DGX Spark**:
+   - **Detail**: The system uses NVIDIA GB10 GPUs with 52°C temperature and 13.3.0-6ubuntu2~24.04 g++ version.
+   - *Recommendation*: Ideal for those interested in hardware specifications and performance.
+
+3. **ggml-org/Nemotron-3-Super-120B-GGUF**:
+   - **Detail**: The model supports up to 66,048 tokens in a batch with a batch size of 2048.
+   - *Recommendation*: Great for those interested in large language model performance metrics.
+
+4. **ggml-org/Nemotron-3-Nano-4B-GGUF**:
+   - **Detail**: The model supports up to 132,096 tokens in a batch with a batch size of 2048.
+   - *Recommendation*: Useful for those looking into smaller models and their capabilities.
+
+5. **Llama Hugging Face**:
+   - **

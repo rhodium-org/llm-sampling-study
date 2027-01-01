@@ -1,0 +1,23 @@
+uid: FND-0042
+type: finding
+status: proposed
+title: Both methods together hold nine tenths in long texts, and lose some statements
+  that are scattered
+text: 'The same twelve texts, read with 4096 far tokens and answered with 25% guided
+  blocks: 99 of 121 points at 120000 tokens against 102 with other rounding, 101.5
+  of 120 at 60000 against 106, so both together are recommended by the rule written
+  down before. They are weaker than each alone where a reply has to collect four
+  scattered statements about one thing: 34 of 48 points, fast reading alone 39, guided
+  blocks alone 40, other rounding 40, and 3 of these 12 replies are called broken.
+  On each of the four other kinds of question they are within one point of other
+  rounding.'
+normative: true
+links:
+- target: REQ-0025
+  type: answers
+  stamp: sha256:404883b16968137a46bc7ad83ee3f1f19df1e27b55e3c18f7ee61209b488c85c
+attrs:
+  evidence: long/all_tally.txt, long/unseen_sheet1_t120_1.txt and long/more_sheet1_t120_4.txt
+    with the other sheets, their keys and scores, long/replies.txt
+  outcome: mixed
+  origin: ai

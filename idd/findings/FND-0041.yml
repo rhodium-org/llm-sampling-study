@@ -1,0 +1,19 @@
+uid: FND-0041
+type: finding
+status: proposed
+title: A quarter of the past is enough at 60000 and 120000 tokens, too
+text: 'The same twelve texts, read as normal and answered with 25% guided blocks:
+  98.5 of 121 points at 120000 tokens against 102 with other rounding, 106 of 120
+  at 60000 against 106. The meaning of the normal reply is kept by 14 and 17 of 30
+  against 14 and 20, quality 1.37 and 1.43 against 1.30 and 1.43. Before, this was
+  known up to 30000 tokens and for a model with 1.5 billion weights only.'
+normative: true
+links:
+- target: REQ-0024
+  type: answers
+  stamp: sha256:289f4c92896ba830944fb802d741fe0ba77fe5609c8988f9aa5b2aeeb697cdef
+attrs:
+  evidence: long/all_tally.txt, long/unseen_sheet1_t120_1.txt and long/more_sheet1_t120_4.txt
+    with the other sheets, their keys and scores, long/replies.txt
+  outcome: holds
+  origin: ai
