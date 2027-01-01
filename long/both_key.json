@@ -1,0 +1,354 @@
+[
+ {
+  "set": "longe",
+  "chat": 0,
+  "order": [
+   [
+    "all/b0.25",
+    "word4096/exact",
+    "again",
+    "word4096/b0.25",
+    "batch/exact",
+    "all/exact"
+   ],
+   [
+    "all/b0.25",
+    "again",
+    "all/exact",
+    "word4096/exact",
+    "word4096/b0.25",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 1,
+  "order": [
+   [
+    "all/b0.25",
+    "batch/exact",
+    "again",
+    "all/exact",
+    "word4096/exact",
+    "word4096/b0.25"
+   ],
+   [
+    "all/b0.25",
+    "word4096/exact",
+    "again",
+    "word4096/b0.25",
+    "all/exact",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 2,
+  "order": [
+   [
+    "word4096/exact",
+    "all/b0.25",
+    "batch/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "again"
+   ],
+   [
+    "word4096/exact",
+    "all/b0.25",
+    "batch/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "again"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 3,
+  "order": [
+   [
+    "all/exact",
+    "batch/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "word4096/exact",
+    "again"
+   ],
+   [
+    "word4096/b0.25",
+    "word4096/exact",
+    "all/b0.25",
+    "again",
+    "batch/exact",
+    "all/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 4,
+  "order": [
+   [
+    "all/b0.25",
+    "word4096/exact",
+    "word4096/b0.25",
+    "all/exact",
+    "batch/exact",
+    "again"
+   ],
+   [
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "again",
+    "batch/exact",
+    "word4096/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 5,
+  "order": [
+   [
+    "again",
+    "word4096/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "batch/exact"
+   ],
+   [
+    "all/exact",
+    "word4096/exact",
+    "again",
+    "word4096/b0.25",
+    "all/b0.25",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 6,
+  "order": [
+   [
+    "all/b0.25",
+    "word4096/exact",
+    "again",
+    "batch/exact",
+    "word4096/b0.25",
+    "all/exact"
+   ],
+   [
+    "all/exact",
+    "all/b0.25",
+    "again",
+    "word4096/exact",
+    "word4096/b0.25",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longe",
+  "chat": 7,
+  "order": [
+   [
+    "word4096/exact",
+    "again",
+    "all/exact",
+    "word4096/b0.25",
+    "batch/exact",
+    "all/b0.25"
+   ],
+   [
+    "again",
+    "batch/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "word4096/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 0,
+  "order": [
+   [
+    "word4096/b0.25",
+    "batch/exact",
+    "all/exact",
+    "again",
+    "all/b0.25",
+    "word4096/exact"
+   ],
+   [
+    "all/exact",
+    "again",
+    "word4096/b0.25",
+    "word4096/exact",
+    "all/b0.25",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 1,
+  "order": [
+   [
+    "word4096/exact",
+    "all/exact",
+    "again",
+    "all/b0.25",
+    "word4096/b0.25",
+    "batch/exact"
+   ],
+   [
+    "again",
+    "batch/exact",
+    "word4096/exact",
+    "all/exact",
+    "all/b0.25",
+    "word4096/b0.25"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 2,
+  "order": [
+   [
+    "batch/exact",
+    "all/exact",
+    "all/b0.25",
+    "again",
+    "word4096/b0.25",
+    "word4096/exact"
+   ],
+   [
+    "batch/exact",
+    "again",
+    "word4096/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25"
+   ]
+  ]
+ },
+ {
+  "set": "longf",
+  "chat": 3,
+  "order": [
+   [
+    "again",
+    "all/b0.25",
+    "word4096/exact",
+    "word4096/b0.25",
+    "batch/exact",
+    "all/exact"
+   ],
+   [
+    "all/b0.25",
+    "word4096/b0.25",
+    "all/exact",
+    "again",
+    "batch/exact",
+    "word4096/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 0,
+  "order": [
+   [
+    "word4096/exact",
+    "all/exact",
+    "all/b0.25",
+    "word4096/b0.25",
+    "again",
+    "batch/exact"
+   ],
+   [
+    "again",
+    "all/b0.25",
+    "all/exact",
+    "batch/exact",
+    "word4096/exact",
+    "word4096/b0.25"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 1,
+  "order": [
+   [
+    "word4096/b0.25",
+    "all/exact",
+    "all/b0.25",
+    "word4096/exact",
+    "batch/exact",
+    "again"
+   ],
+   [
+    "word4096/b0.25",
+    "all/exact",
+    "all/b0.25",
+    "again",
+    "word4096/exact",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 2,
+  "order": [
+   [
+    "all/exact",
+    "all/b0.25",
+    "batch/exact",
+    "word4096/exact",
+    "word4096/b0.25",
+    "again"
+   ],
+   [
+    "word4096/exact",
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "again",
+    "batch/exact"
+   ]
+  ]
+ },
+ {
+  "set": "longc",
+  "chat": 3,
+  "order": [
+   [
+    "all/exact",
+    "word4096/b0.25",
+    "all/b0.25",
+    "batch/exact",
+    "word4096/exact",
+    "again"
+   ],
+   [
+    "all/exact",
+    "again",
+    "batch/exact",
+    "word4096/b0.25",
+    "word4096/exact",
+    "all/b0.25"
+   ]
+  ]
+ }
+]

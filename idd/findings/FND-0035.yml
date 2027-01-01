@@ -1,0 +1,21 @@
+uid: FND-0035
+type: finding
+status: proposed
+title: Up to 30000 tokens, reading faster and answering faster go together
+text: 'The 16 chats of 12000 to 30000 tokens with the 1.5B model, read blind by two
+  different models who agree on 94 of 96 meanings and on every count of facts. Points
+  of 64, quality and kept meanings of 16: everything read and answered with other
+  rounding 49, 1.09, 12; answered with 25% guided blocks 46, 0.94, 10.5; read with
+  4096 far tokens 50, 1.09, 10.5; read with 4096 far tokens and answered with 25%
+  guided blocks 50, 1.03, 9. All differences are within chance. Longer texts are
+  judged separately.'
+normative: true
+links:
+- target: REQ-0025
+  type: answers
+  stamp: sha256:404883b16968137a46bc7ad83ee3f1f19df1e27b55e3c18f7ee61209b488c85c
+attrs:
+  outcome: holds
+  evidence: long/both_tally.txt, long/both_sheet1.txt, long/both_reader1.json, long/both_reader2.json,
+    long/replies.txt
+  origin: ai
