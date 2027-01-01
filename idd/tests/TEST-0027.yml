@@ -1,0 +1,14 @@
+uid: TEST-0027
+type: test
+status: proposed
+title: The measure finds all sentences that an answer needs, and nothing by chance
+text: blocks/words.py stops if a hidden sentence is not in the text exactly as written.
+  With 4 blocks the share it finds is much lower than with 32, and with the words
+  of 512 tokens lower than with those of 128.
+normative: false
+links:
+- target: REQ-0026
+  type: verifies
+  stamp: sha256:ceb91d60228c1cd1eaddb333014e50c03b995fd58284002eb015f53d28703529
+attrs:
+  origin: ai
