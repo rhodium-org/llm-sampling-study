@@ -17,7 +17,8 @@ an RX 5700 XT. Other machines will differ.
 | Idea | Result | Finding |
 |---|---|---|
 | Guided random blocks: read a quarter of the past | Replies as good as with other rounding; tokens 2 times faster after 7000 tokens and 6 times after 30000 on a laptop, 1.2 to 1.6 times after 30000 on a graphics card | FND-0021, FND-0022, FND-0024 |
-| Random butterfly: read a long prompt with its start, the newest tokens and random blocks from every doubling of the distance | 30000 tokens in 9 minutes instead of 21 on a laptop; no facts lost, but replies differ more often than rounding makes them | FND-0028, FND-0030, FND-0031 |
+| Read a long prompt with its start, the newest tokens, the places where its rare words were mentioned before, and random blocks from every doubling of the distance | 120000 tokens in 53 seconds instead of 149 on a graphics card, with the facts of normal reading; 30000 in 9 minutes instead of 21 on a laptop, with a few lost | FND-0031, FND-0034, FND-0037, FND-0038 |
+| The same with random blocks only, each counting in full | No facts lost up to 30000 tokens, many at 120000 | FND-0030, FND-0032, FND-0037 |
 | Averages of far blocks, a fixed butterfly | Little or no gain on a finished model | FND-0028, FND-0029 |
 | Read keys and values once for the heads that share them | No loss at all, 1.4 to 3 times faster on the processor | FND-0009 |
 | Sample the values of past tokens, score all keys | Good replies, less time on the processor, nothing on a card | FND-0006, FND-0007, FND-0008 |
@@ -88,33 +89,36 @@ A token after an empty chat takes about 50 ms on the laptop and 5 ms on the card
 
 ## Reading a long text
 
-Reading 29982 tokens from beginning to end on the laptop, once each way:
+Normal reading costs the square of the length, 70% of it for looking back at 30000 tokens. With `--read-far N` every token sees a fixed amount of
+the past: the first 256 tokens, the newest 1024, and N from in between. Half of these are the blocks that hold the rarest words of what is being
+read, so that a name which comes up again leads back to what was said about it. The others are random, the same number from every doubling of the
+distance, and count one over their probability, 16 times at most.
 
-| | Time | |
-|---|---|---|
-| as llama.cpp does | 21.0 min | |
-| keys and values converted once for the heads that share them | 17.5 min | bit for bit the same |
-| `--read-far 1024` | 9.3 min | approximate |
-| `--read-far 0`: start and newest only | 8.0 min | approximate, not recommended |
+From beginning to end, 1.5B model (`long/replies.txt`, `reading/time_reading.txt`):
 
-Normal reading costs the square of the length, 70% of it for looking back at 30000 tokens. With a fixed amount of the past for each token the speed
-stays the same however long the text is.
+| | Tokens | Normal | 4096 far tokens | 1024 far tokens |
+|---|---|---|---|---|
+| RTX 2060, everything on the card | 30000 | 13.1 s | 11.9 s | 9.4 s |
+| | 60000 | 41.9 s | 25.4 s | 18.8 s |
+| | 120000 | 149 s | 53 s | 38 s |
+| Laptop | 29982 | 21.0 min as llama.cpp does, 17.5 min with shared reads | | 9.3 min |
 
-What that costs, 16 chats of 12000 to 30000 tokens read on a card in different ways and always answered with the normal attention (`reading/tally.txt`):
+What it costs: complete replies, read blind by two different models, Claude Opus 5.6 and Claude Sonnet 5.6. Points, of them, and how many replies
+keep the meaning of the normal one (`long/t30_tally.txt`, `long/both_tally.txt`, `long/unseen_tally.txt`):
 
-| How the text was read | Facts and points of 64 | Quality 0-2 | Meaning of the normal reply kept |
+| Read / answered | 16 chats of 12000 to 30000 tokens, 1.5B | Three texts of 60000, 7B | Three texts of 120000, 7B |
 |---|---|---|---|
-| everything | 46 | 1.06 | 16 of 16 |
-| everything, other rounding | 49 | 1.25 | 13 |
-| start and newest only | 47 | 0.97 | 4.5 |
-| and 1024 random far tokens | 48 | 1.06 | 9 |
-| and 4096 random far tokens | 46 | 1.12 | 10.5 |
+| everything / normal, other rounding | 49 of 64, 12.5 of 16 | 54 of 60, 11.5 of 15 | 49.5 of 61, 5 of 15 |
+| 4096 far tokens / normal | 50, 11 | 51, 6.5 | 53.5, 5 |
+| 1024 far tokens / normal | 45, 5.5 | 48, 6.5 | 47, 6 |
+| 1024, all at random with full weight / normal | 49, 8.5 | 47, 5.5 | 42.5, 2.5 |
+| everything / 25% guided blocks | 46, 10.5 | 52, 9.5 | 49.5, 5.5 |
+| 4096 far tokens / 25% guided blocks | 50, 9 | 51, 6.5 | 49, 4.5 |
 
-The table is by two readers of one model, Claude Opus 5.6. Claude Sonnet 5.6 gives the same picture: 46, 49, 47, 50 and 46 points, and 16, 13, 5,
-10 and 10 replies that keep the meaning (`readers_tally.txt`).
-
-**Not for much longer texts for now.** With a 7B model made for long texts, the first text of 120000 tokens lost facts after reading with 1024 and
-with 4096 far tokens; at 60000 tokens it lost a little (`long/replies.txt`). The cause and a better rule are being looked for.
+With 4096 far tokens the replies hold the facts that other rounding holds, though they drift from the normal ones more often. One kind of
+question suffers: to collect four statements about one thing from all over a long text. There other rounding gets 22 of 24 points, 4096 far tokens
+18, 25% guided blocks 20, and both together 15. Whether the newest words of a chat can lead its reply to such places is being tried (REQ-0026), and
+three more texts of each length with new questions are being read.
 
 ## Files
 
@@ -126,7 +130,9 @@ with 4096 far tokens; at 60000 tokens it lost a little (`long/replies.txt`). The
 | `track/`, `blocks/`, `shared/` | Where attention goes, reading in blocks, shared reads: each with its own README |
 | `run_replies.sh`, `replies/`, `judgeblocks/` | The long chats: replies, reading sheets, scores |
 | `tallyreaders.py`, `readers_tally.txt` | Two different models as readers of the same sheets |
-| `long/`, `mklong120.py`, `long120.json`, `gpu/long_texts.sh` | Texts of 60000 and 120000 tokens with a 7B model, in progress |
+| `long/`, `mklong120.py`, `long120.json`, `gpu/long_texts.sh` | Texts of 60000 and 120000 tokens with a 7B model: replies, sheets, scores |
+| `mkjudge120.py`, `tally120.py`, `mkjudge30.py`, `tally30.py` | Their sheets and scores, and the decisions that were written down before |
+| `blocks/words.py`, `server_read_check.py`, `time_processor.sh` | Where the newest words of a chat lead, reading in the real server, times on a computer without a card |
 | `time_blocks.sh`, `attn/` | Whole tokens on the processor |
 | `reading/`, `mkhidden.py`, `time_reading.sh` | Reading long texts: recorder, study of the rules, replies, scores, times |
 | `gpu/` | The kernels tried on graphics cards, and the timing on them |
