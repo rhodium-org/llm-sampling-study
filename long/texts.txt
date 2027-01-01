@@ -6,3 +6,9 @@ t60 0 59983 tokens, 30 documents, asked about docs/backend/AOCL.md d003982fbe1eb
 t60 1 59975 tokens, 25 documents, asked about tools/batched-bench/README.md cd1776b9e5ab2e07
 t60 2 59999 tokens, 22 documents, asked about examples/llama-eval/README.md e2b7c24932131f5d
 t60 3 59985 tokens, 19 documents, asked about docs/preset.md 35aec7a1b5988aa4
+t120 4 119969 tokens, 35 documents, asked about tools/batched-bench/README.md 74a8d2959b6fa952
+t120 5 119966 tokens, 38 documents, asked about examples/llama-eval/README.md 44642db29f24ea40
+t120 6 119949 tokens, 36 documents, asked about docs/preset.md bb9b1ad001702e44
+t60 4 59933 tokens, 17 documents, asked about docs/release.md 2fabc047fe9a9266
+t60 5 59984 tokens, 12 documents, asked about docs/llguidance.md 67773070349739fb
+t60 6 59929 tokens, 29 documents, asked about tools/rpc/README.md a1e85a2de0cf8001

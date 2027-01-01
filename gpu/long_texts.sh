@@ -12,7 +12,7 @@
 # Results: OUT, printed as SIZE TEXT WAY ..., and what is in long/replies.txt already does not run again. The commit of the engine is printed, and nothing
 # runs with a program that could not be built from it. NOT AT WORK = the log does not show that the method was used: such a run counts for nothing.
 S=$(cd "$(dirname "$0")/.." && pwd) O=${OUT:-out} B=build-cuda/bin/llama-attn-cut K=long/replies.txt; mkdir -p $O/texts
-[ -f $O/texts/long120.json ] || LLAMA_CPP=$PWD TOKENIZER=${TOKENIZER:-Qwen/Qwen2.5-7B-Instruct-1M} ${PY:-python3} $S/mklong120.py $O/texts 2> /dev/null
+[ -f $O/texts/t60_6.txt ] || LLAMA_CPP=$PWD TOKENIZER=${TOKENIZER:-Qwen/Qwen2.5-7B-Instruct-1M} ${PY:-python3} $S/mklong120.py $O/texts 2> /dev/null
 has() { cat $S/$K $O/replies.txt 2> /dev/null | grep -aE "^$1 $2 $3 $4 [0-9]" | sort -u | wc -l; }        # results of a way and an answerer
 model15() {                                                 # the 1.5B model, as Q
   Q=/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf; [ -f $Q ] || $(dirname $PY)/hf download Qwen/Qwen2.5-1.5B-Instruct-GGUF $(basename $Q) --revision 91cad51170dc346986eccefdc2dd33a9da36ead9 --local-dir $(dirname $Q) > /dev/null 2>&1

@@ -1,8 +1,9 @@
-"""Four chats of about 120000 tokens and four of 60000, five questions each, for a model that was trained for such lengths. The text is documentation of
-llama.cpp at a fixed commit; no document is in two texts of the same length, and nothing is repeated. In every chat: something the user said at the start, four
+"""Seven chats of about 120000 tokens and seven of 60000, five questions each, for a model that was trained for such lengths. The text is documentation of
+llama.cpp at a fixed commit; no document is in two of the texts 0 to 3 of the same length, and nothing is repeated. Texts 4 to 6 have the documents of 1 to 3
+in another order, with the planted sentences and the questions of the other length. In every chat: something the user said at the start, four
 notes hidden at 12, 37, 62 and 87% of the text, the third only understandable with the first, and four statements about one thing at 6, 28, 52 and 76%.
 Questions: all notes; everything about the thing; a message that needs the start; something the documentation says in the middle; the whole text.
-Writes OUT/t120_0.txt ... t60_3.txt, one line per question (number of tokens, tokens) for ASK=1 of llama-attn-cut, and OUT/long120.json. usage: mklong120.py OUT
+Writes OUT/t120_0.txt ... t60_6.txt, one line per question (number of tokens, tokens) for ASK=1 of llama-attn-cut, and OUT/long120.json. usage: mklong120.py OUT
 TOKENIZER: of the model that answers. The words are the same for all Qwen2.5 models, the standard system message is not."""
 import hashlib, json, os, random, subprocess, sys; from transformers import AutoTokenizer
 L, OUT, COMMIT = os.environ.get("LLAMA_CPP", "../llama.cpp"), sys.argv[1], "551ee81"; tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "Qwen/Qwen2.5-7B-Instruct-1M"))
@@ -62,22 +63,23 @@ def main():
     sets = [[] for _ in range(4)]
     for f in sorted(fs, key=lambda f: (-size[f], f)): min(sets, key=lambda s: sum(size[g] for g in s)).append(f)
     os.makedirs(OUT, exist_ok=True); meta = []
-    for k, (name, want) in enumerate([("t120", 120000), ("t60", 60000)]):
-        for i, s in enumerate(sets):
-            j = 4 * k + i; asked = ASKED[j][0]; assert asked in s; rest = [f for f in s if f != asked]; random.Random(100 + j).shuffle(rest); order, at = [], 0
+    size_of = [("t120", 120000), ("t60", 60000)]
+    for k, i, more in [(k, i, False) for k in (0, 1) for i in range(4)] + [(k, i, True) for k in (0, 1) for i in (1, 2, 3)]:
+            (name, want), s, q = size_of[k], sets[i], 1 - k if more else k; label = i + 3 if more else i             # q: whose sentences and questions
+            j = 4 * q + i; asked = ASKED[j][0]; assert asked in s; rest = [f for f in s if f != asked]; random.Random((200 if more else 100) + j).shuffle(rest); order, at = [], 0
             for f in rest:                                  # the asked document in the middle; a very long one never fills half of a text
                 if name == "t60" and size[f] > 20000: continue
                 if at >= .45 * want and asked not in order: order.append(asked); at += size[asked]
                 order.append(f); at += size[f]
             full = "\n\n".join(doc[f] for f in order); lines = [*zip((.12, .37, .62, .87), NOTES[j][0]), *zip((.06, .28, .52, .76), THING[j][0])]
             lo, hi = 0, len(full)
-            while hi - lo > 200: m = (lo + hi) // 2; lo, hi = (m, hi) if len(chat(START[j][0], plant(full[:m], lines), WHOLE[k])) <= want else (lo, m)
+            while hi - lo > 200: m = (lo + hi) // 2; lo, hi = (m, hi) if len(chat(START[j][0], plant(full[:m], lines), WHOLE[q])) <= want else (lo, m)
             text = plant(full[:lo], lines); used, at = [], 0
             for f in order: used += [f] * (at < lo); at += len(doc[f]) + 2
             assert asked in used[:-1] and all(text.count(x) == 1 for _, x in lines)
-            items = [("notes", " / ".join(NOTES[j][0]), *NOTES[j][1:]), ("thing", " / ".join(THING[j][0]), *THING[j][1:]), ("start", *START[j]), ("content", asked, *ASKED[j][1:]), ("whole", "documents: " + ", ".join(used), WHOLE[k], ["five subjects that are in the documents, each with a detail that is right"])]
-            with open(f"{OUT}/{name}_{i}.txt", "w") as out:
-                for kind, fact, q, need in items: ids = chat(START[j][0], text, q); print(len(ids), *ids, file=out); meta.append(dict(text=f"{name}_{i}", kind=kind, fact=fact, q=q, need=need, tokens=len(ids)))
-            print(name, i, len(ids), "tokens,", len(used), "documents, asked about", asked, hashlib.sha256(open(f"{OUT}/{name}_{i}.txt", "rb").read()).hexdigest()[:16])
+            items = [("notes", " / ".join(NOTES[j][0]), *NOTES[j][1:]), ("thing", " / ".join(THING[j][0]), *THING[j][1:]), ("start", *START[j]), ("content", asked, *ASKED[j][1:]), ("whole", "documents: " + ", ".join(used), WHOLE[q], ["five subjects that are in the documents, each with a detail that is right"])]
+            with open(f"{OUT}/{name}_{label}.txt", "w") as out:
+                for kind, fact, ask, need in items: ids = chat(START[j][0], text, ask); print(len(ids), *ids, file=out); meta.append(dict(text=f"{name}_{label}", kind=kind, fact=fact, q=ask, need=need, tokens=len(ids)))
+            print(name, label, len(ids), "tokens,", len(used), "documents, asked about", asked, hashlib.sha256(open(f"{OUT}/{name}_{label}.txt", "rb").read()).hexdigest()[:16])
     json.dump(meta, open(f"{OUT}/long120.json", "w"), indent=1)
 if __name__ == "__main__": main()

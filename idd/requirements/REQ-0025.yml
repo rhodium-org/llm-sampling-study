@@ -3,8 +3,8 @@ type: requirement
 status: proposed
 title: Judge reading with far tokens and answering with guided blocks together
 text: 'Chats read with 4096 far tokens, half of them by rare words, are also answered
-  with 25% guided blocks: the 16 chats of 12000 to 30000 tokens, and the three texts
-  of 120000 and of 60000 tokens that did not shape the rules. Two different models
+  with 25% guided blocks: the 16 chats of 12000 to 30000 tokens, and texts 1 to 6
+  of 120000 and of 60000 tokens, which did not shape the rules. Two different models
   read the replies blind, in sheets that also hold replies that differ in rounding
   only, each method alone, and a hidden copy of the normal reply. Both together are
   recommended for a length if they get at least nine tenths of the points that other

@@ -4,23 +4,25 @@ status: proposed
 title: Decide about the new choice of far tokens on texts that did not shape it
 text: The limit of 16 on the weight of a block and the half of the far tokens chosen
   by rare words were set on recorded attention, on the first text of 120000 and of
-  60000 tokens and on the 16 shorter chats. The other three texts decide, at both
-  lengths, read blind by two different models in sheets that hold all ways beside
-  each other. The new choice replaces the published one in the engine if with the
-  same 1024 far tokens it gets at least as many points over both lengths together.
+  60000 tokens and on the 16 shorter chats. The other texts decide, at both lengths,
+  read blind by two different models in sheets that hold all ways beside each other.
+  The new choice replaces the published one in the engine if with the same 1024 far
+  tokens it gets at least as many points over texts 1 to 3 at both lengths together.
   Reading with 4096 far tokens and answering with 25% guided blocks are each recommended
   for texts of these lengths if they get at least nine tenths of the points that
-  other rounding gets, at each of the two lengths. Otherwise the engine's page keeps
-  its warning and says what was lost.
+  other rounding gets over texts 1 to 6, at each of the two lengths. Otherwise the
+  engine's page keeps its warning and says what was lost.
 rationale: 'A choice judged on the texts it was made with looks better than it is.
   Written down on 1 January 2027 at 00:20, before a reader had seen any of these
-  replies. Known by then: the follow measure of the first of the three texts at both
-  lengths, where 4096 with words came before 1024 with words, and that before 1024
-  at random; and a first look at the replies to its 120000 tokens.'
+  replies. Known by then: the follow measure of text 1 at both lengths, where 4096
+  with words came before 1024 with words, and that before 1024 at random; and a first
+  look at the replies to its 120000 tokens. At 00:40 texts 4 to 6 were added, because
+  three texts leave wide margins: by then the scores for text 1 were known, those
+  for texts 2 and 3 were not, and no reply to them had been read.'
 normative: true
 links:
 - target: REQ-0022
   type: derives_from
-  stamp: sha256:5d92a1c786eec551ae6f3cf259a8bc636fbf2bf99af05ed40cd24a1ca2a1b4fb
+  stamp: sha256:794d9d8d2e037c185f7ef2e6dac2e33661fc901a852e576d01df7991d130dc0d
 attrs:
   origin: ai
