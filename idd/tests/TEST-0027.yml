@@ -9,6 +9,6 @@ normative: false
 links:
 - target: REQ-0026
   type: verifies
-  stamp: sha256:ceb91d60228c1cd1eaddb333014e50c03b995fd58284002eb015f53d28703529
+  stamp: sha256:b9b3ba4824b10807e6135f9d691cb4fe63633f66efac13cc519eae8522b987ea
 attrs:
   origin: ai

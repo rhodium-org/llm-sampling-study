@@ -4,7 +4,7 @@
 # Lines: SIZE TEXT WAY WHAT, e.g. t120 0 lim1024 follow,exact
 # WAY    how the text is read: all; batch = all in batches of 256, which changes only the rounding; farN = --read-far N; limN = the same and no block
 #        counts more than 16 times; wordN = like limN, half of the far blocks chosen by the rare words they share with the batch; with _A-B at the end, e.g. far0_7-13, layers A to B look at everything
-# WHAT   who answers: exact = the normal attention, b0.25 = guided blocks; follow = how well the reply after reading all is still predicted
+# WHAT   who answers: exact = the normal attention, b0.25 = guided blocks, b0.25w = and the blocks that hold the newest words of the chat; follow = how well the reply after reading all is still predicted
 # Or: t30 chats WAY replies = the 16 chats of 12000 to 30000 tokens (longe, longf, longc) with the 1.5B model, see read_replies.sh; blocks instead of
 # replies = answered with 25% guided blocks
 # Or: speed 120 WAY ROUND = how long it takes to read the first 120000 tokens of text 1 with the 1.5B model, all of it on the card, keys and values F16
@@ -13,16 +13,18 @@
 # Results: OUT, printed as SIZE TEXT WAY ..., and what is in long/replies.txt already does not run again. The commit of the engine is printed, and nothing
 # runs with a program that could not be built from it. NOT AT WORK = the log does not show that the method was used: such a run counts for nothing.
 S=$(cd "$(dirname "$0")/.." && pwd) O=${OUT:-out} B=build-cuda/bin/llama-attn-cut K=long/replies.txt; mkdir -p $O/texts
-[ -f $O/texts/t60_6.txt ] || LLAMA_CPP=$PWD TOKENIZER=${TOKENIZER:-Qwen/Qwen2.5-7B-Instruct-1M} ${PY:-python3} $S/mklong120.py $O/texts 2> /dev/null
+same() { [ -f $O/texts/$1_$2.txt ] && grep -q "^$1 $2 .* $(sha256sum < $O/texts/$1_$2.txt | cut -c1-16)$" $S/long/texts.txt; }      # is a text the one in the list of checksums?
+for t in t120 t60; do for i in 0 1 2 3 4 5 6; do same $t $i || { LLAMA_CPP=$PWD TOKENIZER=${TOKENIZER:-Qwen/Qwen2.5-7B-Instruct-1M} ${PY:-python3} $S/mklong120.py $O/texts 2> /dev/null; break 2; }; done; done
 has() { cat $S/$K $O/replies.txt 2> /dev/null | grep -aE "^$1 $2 $3 $4 [0-9]" | sort -u | wc -l; }        # results of a way and an answerer
 model15() {                                                 # the 1.5B model, as Q
   Q=/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf; [ -f $Q ] || $(dirname $PY)/hf download Qwen/Qwen2.5-1.5B-Instruct-GGUF $(basename $Q) --revision 91cad51170dc346986eccefdc2dd33a9da36ead9 --local-dir $(dirname $Q) > /dev/null 2>&1
   echo "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  $Q" | sha256sum -c --quiet
 }
 way() {                                                     # the environment for a way of reading, as V
-  case ${1%%_*} in all) V="A=1";; batch) V="READ_BATCH=256";; far*) V="READ_FAR=${1#far} LLAMA_ATTN_READ_LIMIT=0 LLAMA_ATTN_READ_WORDS=0";; lim*) V="READ_FAR=${1#lim} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0";;
-    word*) V="READ_FAR=${1#word} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0.5";; *) echo "$1?"; return 1;; esac
-  case $1 in *_*) V="${V/_${1#*_}/} LLAMA_ATTN_READ_FULL=${1#*_}";; esac
+  local z=${1%%_*}
+  case $z in all) V="A=1";; batch) V="READ_BATCH=256";; far*) V="READ_FAR=${z#far} LLAMA_ATTN_READ_LIMIT=0 LLAMA_ATTN_READ_WORDS=0";; lim*) V="READ_FAR=${z#lim} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0";;
+    word*) V="READ_FAR=${z#word} LLAMA_ATTN_READ_LIMIT=16 LLAMA_ATTN_READ_WORDS=0.5";; *) echo "$1?"; return 1;; esac
+  case $1 in *_*) V="$V LLAMA_ATTN_READ_FULL=${1#*_}";; esac
 }
 while read -r t i w what _; do
   if [ "$t" = t30 ]; then
@@ -56,6 +58,7 @@ while read -r t i w what _; do
     [ $r = 0 ] && touch $f.ok || touch $f.bad; exit 0
   fi
   case $t in t120|t60) ;; *) continue;; esac
+  same $t $i || { echo "$t $i: ANOTHER TEXT than in long/texts.txt"; continue; }
   f=$O/${t}_$i.$w.$what; [ -f $f.ok ] || [ -f $f.bad ] && continue
   C=$(echo ",$what," | sed 's/,follow,/,/; s/^,//; s/,$//; s/,/ /g'); done=1; for c in $C; do [ $(has $t $i $w $c) -ge 5 ] || done=; done
   case ",$what," in *,follow,*) [ $(has $t $i $w "follow exact") -ge 5 ] || done=;; esac
@@ -72,6 +75,7 @@ while read -r t i w what _; do
   case $w in far*) grep -qaE "^ATTN_READ [1-9]" $f || ok=;; lim*) grep -qaE "^ATTN_READ [1-9].* up to 16 times" $f || ok=;; word*) grep -qaE "^ATTN_READ [1-9].* [1-9][0-9]* blocks by words" $f || ok=;; esac
   case $w in *_*) grep -qaE "^ATTN_READ [1-9].* [1-9][0-9]* layers in full" $f || ok=;; esac
   case "$C" in *b0*) grep -qaE "ATTN_BLOCKS read 0\.[0-4].*CUDA" $f || ok=;; esac
+  case "$C" in *b0.*w*) grep -qaE "ATTN_BLOCKS read .* 0\.0*[1-9][0-9]* because of words" $f || ok=;; esac
   [ -n "$ok" ] && touch $f.ok || { touch $f.bad; echo "$t $i $w $what NOT AT WORK"; }
   echo "$t $i $w $what: $(( $(date +%s) - s )) s, feed-forward of $n layers on the processor, llama.cpp $(git rev-parse --short HEAD), up to $(sort -n $f.mem | tail -1) MiB, card $(nvidia-smi --query-gpu=temperature.gpu,clocks.sm --format=csv,noheader)"
   [ -n "$ok" ] && grep -aE "^read|^ATTN|^exact|^b0|^follow" $f | sed "s/^/$t $i $w /" | tee -a $O/replies.txt

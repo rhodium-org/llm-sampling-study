@@ -7,7 +7,7 @@ text: FOLDERS=DIR makes them, DIR/TEXT_reader1 and DIR/TEXT_reader2."""
 import json, os, random, re, subprocess, sys; from transformers import AutoTokenizer
 tok = AutoTokenizer.from_pretrained(os.environ.get("TOKENIZER", "Qwen/Qwen2.5-7B-Instruct-1M")); name, texts, ways = sys.argv[1], sys.argv[2].split(","), sys.argv[3:]; R = {}
 for l in open("long/replies.txt"):
-    m = re.match(r"(t\d+) (\d) (\S+) (exact|b[\d.]+) (\d+) \d+ [\d.]+ \d+ \d+ \|(.*)", l)
+    m = re.match(r"(t\d+) (\d) (\S+) (exact|b[\d.]+w?) (\d+) \d+ [\d.]+ \d+ \d+ \|(.*)", l)
     if m: R[f"{m[1]}_{m[2]}", int(m[5]), f"{m[3]}/{m[4]}"] = tok.decode([int(x) for x in m[6].split()], skip_special_tokens=True).strip()
 key = {}
 for t in texts:

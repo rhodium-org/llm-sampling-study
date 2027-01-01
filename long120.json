@@ -491,368 +491,367 @@
  {
   "text": "t120_4",
   "kind": "notes",
-  "fact": "Bakery slip: the rye bread is ordered by the hotel Aurora. / Bakery slip: the mixer needs a new belt. / Bakery slip: the customer for the rye bread pays only at the end of the quarter. / Bakery slip: the salt is delivered by bicycle.",
-  "q": "There were four bakery slips in the documents. Who orders the rye bread, when does this customer pay, what does the mixer need, and how is the salt delivered?",
+  "fact": "Museum note: the stuffed bear is cleaned by Ilse Brandvold. / Museum note: the coat room closes at a quarter past five. / Museum note: the person who cleans the stuffed bear is allergic to feathers. / Museum note: the second staircase is painted in May.",
+  "q": "There were four museum notes in the documents. Who cleans the stuffed bear, what is this person allergic to, when does the coat room close, and what happens in May?",
   "need": [
-   "hotel Aurora",
-   "end of the quarter",
-   "a new belt",
-   "by bicycle"
+   "Ilse Brandvold",
+   "feathers",
+   "a quarter past five",
+   "the second staircase is painted"
   ],
-  "tokens": 119973
+  "tokens": 119979
  },
  {
   "text": "t120_4",
   "kind": "thing",
-  "fact": "The violin maker Brandt uses varnish made from plums. / The violin maker Brandt works only by daylight. / The violin maker Brandt has built 212 violins. / The violin maker Brandt learned from his grandmother.",
-  "q": "What did the documents say about the violin maker Brandt? Tell me everything.",
+  "fact": "The windmill of Harl has only three sails. / The windmill of Harl grinds mustard instead of corn. / The windmill of Harl was moved across the river in 1911. / The windmill of Harl is looked after by a retired pilot.",
+  "q": "Tell me everything the documents said about the windmill of Harl.",
   "need": [
-   "varnish from plums",
-   "only by daylight",
-   "212 violins",
-   "learned from his grandmother"
+   "three sails",
+   "grinds mustard",
+   "moved across the river in 1911",
+   "looked after by a retired pilot"
   ],
-  "tokens": 119954
+  "tokens": 119958
  },
  {
   "text": "t120_4",
   "kind": "start",
-  "fact": "By the way, our dog is called Biscuit, she is nine years old, she must not have chicken, and she is afraid of thunder.",
-  "q": "Write a note for the dog sitter: the name and age of our dog, what she must not eat, and what she is afraid of.",
+  "fact": "Before I forget: I fly to Oslo on 4 April at 6:50, I am away for nine days, and my neighbour Greta waters the plants.",
+  "q": "Write a short note to my neighbour Greta about my trip: where I fly, when, for how long, and what I ask her to do.",
   "need": [
-   "Biscuit",
-   "nine years",
-   "no chicken",
-   "afraid of thunder"
+   "Oslo",
+   "4 April at 6:50",
+   "nine days",
+   "water the plants"
   ],
-  "tokens": 119968
+  "tokens": 119975
  },
  {
   "text": "t120_4",
   "kind": "content",
-  "fact": "tools/batched-bench/README.md",
-  "q": "One of the documents is about the tool batched-bench. What are its two modes, and what total speed do the sample results show for PP 128, TG 128 and 32 batches?",
+  "fact": "examples/diffusion/README.md",
+  "q": "One of the documents is about diffusion text generation. How many diffusion steps does the tool take by default, which algorithm for choosing tokens is the default, and what does algorithm 0 do?",
   "need": [
-   "prompt not shared",
-   "prompt is shared",
-   "670.96 t/s"
+   "256",
+   "the confidence-based one (4)",
+   "generates the tokens in a purely random order"
   ],
-  "tokens": 119984
+  "tokens": 119982
  },
  {
   "text": "t120_4",
   "kind": "whole",
-  "fact": "documents: ui/README.md, examples/passkey/README.md, tools/results/README.md, ui/lib/ui/README.md, examples/training/README.md, docs/backend/OPENVINO.md, tools/imatrix/README.md, docs/development/parsing.md, tools/tuning/data/README.md, benches/mac-m2-ultra/mac-m2-ultra.md, docs/backend/VirtGPU/development.md, gguf-py/README.md, docs/backend/CUDA-FEDORA.md, examples/eval-callback/README.md, docs/multimodal/minicpmo4.0.md, examples/model-conversion/README.md, ggml/src/ggml-openvino/dev_doc/COOKBOOK.md, tools/batched-bench/README.md, docs/build-s390x.md, common/jinja/README.md, examples/diffusion/README.md, ui/apps/chat/demo/README.md, skills/code-review/SKILL.md, examples/deprecation-warning/README.md, tools/gguf-split/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md, docs/autoparser.md, SECURITY.md, ui/lib/mcp/README.md, ui/apps/chat/README.md, examples/speculative-simple/README.md, docs/release.md, docs/backend/BLIS.md, ci/README.md, docs/multimodal/MobileVLM.md",
+  "fact": "documents: ggml/src/ggml-openvino/dev_doc/COOKBOOK.md, examples/training/README.md, gguf-py/README.md, tools/results/README.md, docs/backend/BLIS.md, benches/mac-m2-ultra/mac-m2-ultra.md, ci/README.md, docs/backend/VirtGPU/development.md, ui/lib/mcp/README.md, examples/passkey/README.md, docs/multimodal/MobileVLM.md, docs/backend/OPENVINO.md, examples/diffusion/README.md, docs/multimodal/minicpmo4.0.md, examples/deprecation-warning/README.md, docs/build-s390x.md, examples/model-conversion/README.md, ui/apps/chat/README.md, skills/code-review/SKILL.md, docs/autoparser.md, ui/lib/ui/README.md, tools/imatrix/README.md, examples/llama.swiftui/README.md, ui/README.md, examples/speculative-simple/README.md, ui/apps/chat/demo/README.md, docs/development/parsing.md, tools/batched-bench/README.md, docs/release.md, common/jinja/README.md, examples/eval-callback/README.md, docs/multimodal/glmedge.md, tools/tuning/data/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md",
   "q": "Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.",
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
+  ],
+  "tokens": 119975
+ },
+ {
+  "text": "t120_5",
+  "kind": "notes",
+  "fact": "Kitchen list: the big copper pot belongs to Aunt Perpetua. / Kitchen list: the cellar key hangs behind the clock. / Kitchen list: the owner of the big copper pot comes to fetch it on Thursday. / Kitchen list: there are nineteen jars of plum jam left.",
+  "q": "The documents contained four entries of a kitchen list. To whom does the big copper pot belong, when is it fetched, where is the cellar key, and how much plum jam is left?",
+  "need": [
+   "Aunt Perpetua",
+   "on Thursday",
+   "behind the clock",
+   "nineteen jars"
+  ],
+  "tokens": 119992
+ },
+ {
+  "text": "t120_5",
+  "kind": "thing",
+  "fact": "The parrot Admiral speaks two languages. / The parrot Admiral sleeps in a hat box. / The parrot Admiral was won in a card game. / The parrot Admiral is afraid of umbrellas.",
+  "q": "What did the documents say about the parrot Admiral? Tell me everything.",
+  "need": [
+   "speaks two languages",
+   "sleeps in a hat box",
+   "won in a card game",
+   "afraid of umbrellas"
   ],
   "tokens": 119969
  },
  {
   "text": "t120_5",
-  "kind": "notes",
-  "fact": "Observatory note: the small telescope is pointed at Saturn. / Observatory note: the dome is oiled every second month. / Observatory note: the planet the small telescope is pointed at is best seen at 3 in the morning. / Observatory note: visitors must leave their torches with Mrs Okafor.",
-  "q": "The documents contained four observatory notes. At which planet is the small telescope pointed, when is it best seen, how often is the dome oiled, and with whom do visitors leave their torches?",
-  "need": [
-   "Saturn",
-   "3 in the morning",
-   "every second month",
-   "Mrs Okafor"
-  ],
-  "tokens": 119976
- },
- {
-  "text": "t120_5",
-  "kind": "thing",
-  "fact": "The steam engine Clementine burns only birch. / The steam engine Clementine pulls seven carriages. / The steam engine Clementine has a bell from a ship. / The steam engine Clementine is driven by two sisters.",
-  "q": "The documents mentioned a steam engine named Clementine. Tell me everything they said about it.",
-  "need": [
-   "burns only birch",
-   "seven carriages",
-   "bell from a ship",
-   "driven by two sisters"
-  ],
-  "tokens": 119953
- },
- {
-  "text": "t120_5",
   "kind": "start",
-  "fact": "Our reading group meets on the first Thursday of the month at Ingrid's flat. The next book is Middlemarch, and Paul brings the cake.",
-  "q": "Write an invitation to a new member of our reading group: when and where we meet, what we read next, and who brings cake.",
+  "fact": "Some background: our village fair is on 21 August, the brass band plays at noon, and the cake stand is run by the fire brigade.",
+  "q": "Write a short announcement of our village fair with the date, the music and who runs the cake stand.",
   "need": [
-   "first Thursday of the month",
-   "Ingrid's flat",
-   "Middlemarch",
-   "Paul"
+   "21 August",
+   "brass band at noon",
+   "fire brigade"
   ],
-  "tokens": 119963
+  "tokens": 119975
  },
  {
   "text": "t120_5",
   "kind": "content",
-  "fact": "examples/llama-eval/README.md",
-  "q": "One of the documents is about llama-eval. What does SACB stand for, how many tasks does it have, and over how many repositories?",
+  "fact": "tools/server/bench/speed-bench/README.md",
+  "q": "One of the documents is about a client for SPEED-Bench. Which port does it use by default, what should its concurrency match, and after how many seconds does a request time out by default?",
   "need": [
-   "Simple Agent Coding Benchmark",
-   "60 tasks",
-   "three repositories"
+   "9931",
+   "the number of slots of the server (--np)",
+   "600"
+  ],
+  "tokens": 119994
+ },
+ {
+  "text": "t120_5",
+  "kind": "whole",
+  "fact": "documents: docs/backend/ET.md, docs/moe-cache.md, tools/mtmd/debug/mtmd-debug.md, docs/xcframework.md, examples/test-cmake/README.md, tools/mtmd/README.md, tools/mtmd/README-dev.md, docs/backend/OPENCL.md, docs/completions.md, examples/embedding/README.md, docs/multimodal/minicpmv4.0.md, docs/llguidance.md, docs/multimodal/tts.md, docs/backend/VirtGPU/configuration.md, tools/server/bench/README.md, docs/backend/SYCL.md, tools/server/bench/speed-bench/README.md, ggml/src/ggml-hrx/dev_doc/kernel-inventory.md, docs/multimodal/minicpmv4.6.md, docs/multimodal.md, docs/multimodal/minicpmv2.6.md, tools/tts/README.md, docs/development/HOWTO-add-model.md, tools/server/README-dev.md, tools/cvector-generator/README.md, examples/lookahead/README.md, docs/backend/snapdragon/windows.md, grammars/README.md, examples/ffn-coarse/README.md, examples/simple-cmake-pkg/README.md, ui/lib/voice/AGENTS.md, ggml/src/ggml-openvino/dev_doc/README.md, docs/tts-norm-patterns.md, docs/backend/snapdragon/README.md, ui/apps/chat/AGENTS.md, examples/llama-eval/README.md, tools/completion/README.md",
+  "q": "Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.",
+  "need": [
+   "five subjects that are in the documents, each with a detail that is right"
+  ],
+  "tokens": 119985
+ },
+ {
+  "text": "t120_6",
+  "kind": "notes",
+  "fact": "Station diary: the wind gauge was repaired by Tomasz Wrona. / Station diary: the snow stake shows 62 centimetres. / Station diary: the man who repaired the wind gauge forgot his gloves in the hut. / Station diary: the radio is silent between two and four.",
+  "q": "There were four entries of a station diary in the documents. Who repaired the wind gauge, what did this person forget, how much snow does the stake show, and when is the radio silent?",
+  "need": [
+   "Tomasz Wrona",
+   "his gloves",
+   "62 centimetres",
+   "between two and four"
+  ],
+  "tokens": 119973
+ },
+ {
+  "text": "t120_6",
+  "kind": "thing",
+  "fact": "The tower clock of Mellin runs four minutes fast on purpose. / The tower clock of Mellin is wound by schoolchildren. / The tower clock of Mellin has a face of green glass. / The tower clock of Mellin once struck thirteen, in 1958.",
+  "q": "The documents mentioned the tower clock of Mellin. What did they say about it? Everything, please.",
+  "need": [
+   "four minutes fast on purpose",
+   "wound by schoolchildren",
+   "a face of green glass",
+   "struck thirteen in 1958"
+  ],
+  "tokens": 119955
+ },
+ {
+  "text": "t120_6",
+  "kind": "start",
+  "fact": "First, so that you know: I am selling a red canoe, four metres long, with two paddles, for 250 pounds, and it can be seen on Saturdays.",
+  "q": "Write a short advertisement for what I am selling, with everything a buyer needs to know.",
+  "need": [
+   "red canoe",
+   "four metres",
+   "two paddles",
+   "250 pounds",
+   "Saturdays"
+  ],
+  "tokens": 119952
+ },
+ {
+  "text": "t120_6",
+  "kind": "content",
+  "fact": "docs/development/debugging-tests.md",
+  "q": "One of the documents gives tips for debugging tests. Which script runs a single test, which flag starts it in GDB, and what is the build folder called in the separate steps?",
+  "need": [
+   "debug-test.sh",
+   "-g",
+   "build-ci-debug"
+  ],
+  "tokens": 119971
+ },
+ {
+  "text": "t120_6",
+  "kind": "whole",
+  "fact": "documents: benches/nemotron/nemotron-dgx-spark.md, ui/lib/huggingface/README.md, examples/batched.swift/README.md, examples/gguf-hash/README.md, examples/convert-llama2c-to-ggml/README.md, examples/speculative/README.md, ggml/src/ggml-hrx/dev_doc/kernel-style-guide.md, docs/function-calling.md, ui/apps/chat/alias/README.md, tools/rpc/README.md, docs/backend/ZenDNN.md, docs/multimodal/gemma3.md, ggml/src/ggml-openvino/dev_doc/QWEN-MTP.md, ui/lib/harness/README.md, docs/multi-gpu.md, examples/parallel/README.md, skills/test-backend-ops/SKILL.md, ui/lib/demo/README.md, examples/batched/README.md, examples/simple/README.md, docs/build.md, docs/development/debugging-tests.md, skills/update-fusion-table/SKILL.md, docs/install.md, ui/apps/chat/src/lib/components/app/content/MarkdownEditor/AGENTS.md, docs/multimodal/granitevision.md, models/templates/README.md, docs/multimodal/llava.md, tools/cli/README.md, tools/perplexity/README.md, docs/preset.md, tests/fusion/README.md, tools/fit-params/README.md, docs/backend/VirtGPU.md, benches/dgx-spark/dgx-spark.md, docs/build-riscv64-spacemit.md, docs/multimodal/minicpmo2.6.md, ui/apps/chat/DESIGN.md",
+  "q": "Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.",
+  "need": [
+   "five subjects that are in the documents, each with a detail that is right"
   ],
   "tokens": 119965
  },
  {
-  "text": "t120_5",
-  "kind": "whole",
-  "fact": "documents: docs/backend/snapdragon/windows.md, docs/multimodal/tts.md, examples/ffn-coarse/README.md, tools/server/bench/speed-bench/README.md, docs/completions.md, docs/multimodal/minicpmv4.6.md, ggml/src/ggml-openvino/dev_doc/README.md, docs/moe-cache.md, examples/test-cmake/README.md, ui/lib/voice/AGENTS.md, docs/llguidance.md, examples/lookahead/README.md, examples/embedding/README.md, tools/cvector-generator/README.md, tools/completion/README.md, ui/apps/chat/AGENTS.md, docs/backend/VirtGPU/configuration.md, docs/development/HOWTO-add-model.md, examples/llama-eval/README.md, docs/backend/ET.md, tools/mtmd/debug/mtmd-debug.md, tools/tts/README.md, docs/multimodal/minicpmv2.6.md, tools/server/README-dev.md, docs/multimodal/minicpmv4.0.md, ggml/src/ggml-hrx/dev_doc/kernel-inventory.md, docs/backend/OPENCL.md, tools/mtmd/README.md, examples/simple-cmake-pkg/README.md, docs/tts-norm-patterns.md, examples/lookup/README.md, grammars/README.md, docs/xcframework.md, tools/mtmd/README-dev.md, docs/multimodal.md, tools/server/bench/README.md, docs/backend/snapdragon/README.md, docs/backend/SYCL.md",
-  "q": "Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.",
-  "need": [
-   "five subjects that are in the documents, each with a detail that is right"
-  ],
-  "tokens": 119966
- },
- {
-  "text": "t120_6",
-  "kind": "notes",
-  "fact": "Post office card: parcel 881 is for the clockmaker. / Post office card: the scales show 20 grams too much. / Post office card: the person who gets parcel 881 has moved to Harbour Street. / Post office card: the stamp with the heron is sold out.",
-  "q": "There were four post office cards in the documents. For whom is parcel 881, where has this person moved, what is wrong with the scales, and which stamp is sold out?",
-  "need": [
-   "the clockmaker",
-   "Harbour Street",
-   "20 grams too much",
-   "the one with the heron"
-  ],
-  "tokens": 119957
- },
- {
-  "text": "t120_6",
-  "kind": "thing",
-  "fact": "The garden of the consul has a hedge in the shape of a whale. / The garden of the consul opens on Sundays at ten. / The garden of the consul lost its fountain in a storm. / The garden of the consul is looked after by a former sailor.",
-  "q": "What did you learn from the documents about the garden of the consul? Give me everything.",
-  "need": [
-   "hedge shaped like a whale",
-   "opens on Sundays at ten",
-   "lost its fountain in a storm",
-   "looked after by a former sailor"
-  ],
-  "tokens": 119936
- },
- {
-  "text": "t120_6",
-  "kind": "start",
-  "fact": "For later: I lost a grey rucksack on the 17:42 train to Lund on Friday. There was a red thermos in it and a notebook with a squirrel on it.",
-  "q": "Write to the lost property office about what I lost: what it is, on which train and day, and what was in it.",
-  "need": [
-   "grey rucksack",
-   "17:42 train to Lund",
-   "Friday",
-   "red thermos",
-   "notebook with a squirrel"
-  ],
-  "tokens": 119945
- },
- {
-  "text": "t120_6",
-  "kind": "content",
-  "fact": "docs/preset.md",
-  "q": "One of the documents is about INI presets. What has to be created on Hugging Face to share a preset, and which context size does the example set for Qwen3.5-4B?",
-  "need": [
-   "an empty model repository with preset.ini in its root",
-   "262144"
-  ],
-  "tokens": 119960
- },
- {
-  "text": "t120_6",
-  "kind": "whole",
-  "fact": "documents: tests/fusion/README.md, skills/update-fusion-table/SKILL.md, docs/multimodal/granitevision.md, tools/cli/README.md, examples/batched.swift/README.md, examples/gguf-hash/README.md, tools/rpc/README.md, docs/multimodal/llava.md, models/templates/README.md, ui/apps/chat/src/lib/components/app/content/MarkdownEditor/AGENTS.md, benches/nemotron/nemotron-dgx-spark.md, ui/apps/chat/DESIGN.md, docs/development/token_generation_performance_tips.md, examples/batched/README.md, ui/lib/demo/README.md, docs/multimodal/minicpmo2.6.md, ui/lib/harness/README.md, ui/lib/huggingface/README.md, docs/multi-gpu.md, docs/preset.md, ggml/src/ggml-hrx/dev_doc/kernel-style-guide.md, examples/speculative/README.md, docs/backend/VirtGPU.md, docs/multimodal/gemma3.md, examples/convert-llama2c-to-ggml/README.md, docs/function-calling.md, tools/perplexity/README.md, docs/backend/ZenDNN.md, ui/apps/chat/alias/README.md, examples/parallel/README.md, docs/build.md, docs/install.md, examples/simple/README.md, ggml/src/ggml-openvino/dev_doc/QWEN-MTP.md, docs/development/debugging-tests.md, benches/dgx-spark/dgx-spark.md",
-  "q": "Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.",
-  "need": [
-   "five subjects that are in the documents, each with a detail that is right"
-  ],
-  "tokens": 119949
- },
- {
   "text": "t60_4",
   "kind": "notes",
-  "fact": "Library memo: the oldest atlas is kept in the tower room. / Library memo: the reading lamps were given by the Ferrante family. / Library memo: the room with the oldest atlas floods when it rains from the west. / Library memo: the catalogue is printed again in April.",
-  "q": "There were four library memos in the documents. Where is the oldest atlas, what is the danger there, who gave the reading lamps, and when is the catalogue printed again?",
+  "fact": "Print shop slip: the wedding cards are for the baker's daughter. / Print shop slip: the blue ink arrives on the ninth. / Print shop slip: the customer for the wedding cards wants gold edges. / Print shop slip: the small press needs oil.",
+  "q": "The documents contained four slips of a print shop. For whom are the wedding cards, what does this customer want, when does the blue ink arrive, and what does the small press need?",
   "need": [
-   "tower room",
-   "floods when it rains from the west",
-   "Ferrante family",
-   "April"
+   "the baker's daughter",
+   "gold edges",
+   "on the ninth",
+   "oil"
   ],
-  "tokens": 59951
+  "tokens": 60018
  },
  {
   "text": "t60_4",
   "kind": "thing",
-  "fact": "The bridge at Tarn is made of larch. / The bridge at Tarn may carry at most two horses at a time. / The bridge at Tarn was paid for by a widow. / The bridge at Tarn is closed at night by a gate.",
-  "q": "Tell me everything the documents said about the bridge at Tarn.",
+  "fact": "The research boat Pikkel dives to 900 metres. / The research boat Pikkel has room for two people and a dog. / The research boat Pikkel was built from an old water tank. / The research boat Pikkel is painted orange.",
+  "q": "What did you learn from the documents about the research boat Pikkel? Give me everything.",
   "need": [
-   "larch",
-   "two horses at a time",
-   "paid for by a widow",
-   "closed at night by a gate"
+   "dives to 900 metres",
+   "room for two people and a dog",
+   "built from an old water tank",
+   "painted orange"
   ],
-  "tokens": 59928
+  "tokens": 59998
  },
  {
   "text": "t60_4",
   "kind": "start",
-  "fact": "Some background: I look after a greenhouse with 35 tomato plants. The heating fails below 6 degrees, and the spare key is under the yellow pot.",
-  "q": "I'm away next week. Write a note to the neighbour who looks after my greenhouse: what is in it, what to watch for, and where the key is.",
+  "fact": "By the way, my son Emil starts school on 7 September, his teacher is Mrs Achterberg, and he cannot eat nuts.",
+  "q": "Write a short note to the school about my son: his name, when he starts, who his teacher is, and what he cannot eat.",
   "need": [
-   "35 tomato plants",
-   "heating fails below 6 degrees",
-   "under the yellow pot"
+   "Emil",
+   "7 September",
+   "Mrs Achterberg",
+   "no nuts"
   ],
-  "tokens": 59949
+  "tokens": 60009
  },
  {
   "text": "t60_4",
   "kind": "content",
-  "fact": "docs/release.md",
-  "q": "One of the documents describes the release process of llama.cpp. How old may the chosen commit be at most, what is the release artifact, and which build option gives a version without the -dev suffix?",
+  "fact": "tools/gguf-split/README.md",
+  "q": "One of the documents is about the tool that splits GGUF files. How many tensors go into each split at most by default, what has to be named to merge files again, and in which units can the maximum size be given?",
   "need": [
-   "at most 3 days older than the head of the branch",
-   "an annotated git tag",
-   "LLAMA_BUILD_IS_DEV=OFF"
+   "128",
+   "the first GGUF to merge and the merged one",
+   "M or G"
   ],
-  "tokens": 59956
+  "tokens": 60027
  },
  {
   "text": "t60_4",
   "kind": "whole",
-  "fact": "documents: examples/model-conversion/README.md, examples/llama.swiftui/README.md, docs/autoparser.md, docs/multimodal/MobileVLM.md, docs/backend/OPENVINO.md, docs/release.md, docs/multimodal/glmedge.md, ui/apps/chat/README.md, tools/tuning/data/README.md, tools/results/README.md, examples/training/README.md, docs/backend/CUDA-FEDORA.md, tools/imatrix/README.md, ui/lib/ui/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md, examples/speculative-simple/README.md, benches/mac-m2-ultra/mac-m2-ultra.md",
+  "fact": "documents: examples/deprecation-warning/README.md, tools/results/README.md, examples/speculative-simple/README.md, examples/model-conversion/README.md, tools/batched-bench/README.md, examples/training/README.md, docs/build-s390x.md, docs/backend/OPENVINO.md, ui/apps/chat/README.md, tools/gguf-split/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md, docs/development/parsing.md, SECURITY.md, docs/multimodal/glmedge.md, docs/backend/CUDA-FEDORA.md, docs/multimodal/MobileVLM.md, tools/tuning/data/README.md, docs/multimodal/minicpmo4.0.md, tools/imatrix/README.md, docs/autoparser.md",
   "q": "Name five different subjects that the documents dealt with, and give one concrete detail about each.",
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59933
+  "tokens": 59998
  },
  {
   "text": "t60_5",
   "kind": "notes",
-  "fact": "Orchard record: row 7 is planted with quinces. / Orchard record: the ladder was lent to the school. / Orchard record: the trees in row 7 are picked last, after the first frost. / Orchard record: the bees belong to Mr Adeyemi.",
-  "q": "The documents contained four orchard records. What grows in row 7, when is it picked, where is the ladder, and to whom do the bees belong?",
+  "fact": "Stable book: the grey mare is ridden by Yusuf Demir. / Stable book: the hay is stored above the cart shed. / Stable book: the rider of the grey mare must not jump until his knee has healed. / Stable book: the farrier comes every seventh week.",
+  "q": "There were four entries of a stable book in the documents. Who rides the grey mare, what must this person not do until when, where is the hay, and how often does the farrier come?",
   "need": [
-   "quinces",
-   "last, after the first frost",
-   "lent to the school",
-   "Mr Adeyemi"
+   "Yusuf Demir",
+   "not jump until his knee has healed",
+   "above the cart shed",
+   "every seventh week"
   ],
-  "tokens": 59999
+  "tokens": 59995
  },
  {
   "text": "t60_5",
   "kind": "thing",
-  "fact": "The robot Pim can climb stairs. / The robot Pim runs for five hours on one charge. / The robot Pim was taught to whistle by students. / The robot Pim must not get wet.",
-  "q": "What did you learn from the documents about the robot Pim? Give me everything.",
+  "fact": "The inn at Skarv serves only soup. / The inn at Skarv has six beds and one bathtub. / The inn at Skarv is reached by cable car. / The inn at Skarv belongs to three brothers.",
+  "q": "Tell me everything the documents said about the inn at Skarv.",
   "need": [
-   "climbs stairs",
-   "five hours on one charge",
-   "whistles, taught by students",
-   "must not get wet"
+   "serves only soup",
+   "six beds and one bathtub",
+   "reached by cable car",
+   "belongs to three brothers"
   ],
-  "tokens": 59983
+  "tokens": 59968
  },
  {
   "text": "t60_5",
   "kind": "start",
-  "fact": "Our choir sings on 19 December at 7 pm in St Anne's church. Tickets cost 12 pounds, and children under ten get in free.",
-  "q": "Please write a short notice for the village newsletter about our concert, with date, time, place and prices.",
+  "fact": "For later: the boiler in our cellar was checked on 12 November, it leaks at the left valve, and the plumber is called Ferro.",
+  "q": "Write a message to my landlord about the boiler: when it was checked, what is wrong, and who the plumber is.",
   "need": [
-   "19 December",
-   "7 pm",
-   "St Anne's church",
-   "12 pounds",
-   "under ten free"
+   "12 November",
+   "leaks at the left valve",
+   "Ferro"
   ],
-  "tokens": 59988
+  "tokens": 59979
  },
  {
   "text": "t60_5",
   "kind": "content",
-  "fact": "docs/llguidance.md",
-  "q": "One of the documents is about LLGuidance. What has to be installed to build with it, how must a grammar start to be passed to it, and how long does it take on average to compute a token mask?",
+  "fact": "docs/xcframework.md",
+  "q": "One of the documents is about the XCFramework. For which operating systems is it, which build does the example use, and what has to be changed for another version?",
   "need": [
-   "Rust compiler (and cargo)",
-   "%llguidance",
-   "50 microseconds"
+   "iOS, visionOS, tvOS and macOS",
+   "b5046",
+   "the URL and the checksum"
   ],
-  "tokens": 60011
+  "tokens": 59989
  },
  {
   "text": "t60_5",
   "kind": "whole",
-  "fact": "documents: docs/development/HOWTO-add-model.md, docs/backend/snapdragon/README.md, ui/lib/voice/AGENTS.md, docs/backend/OPENCL.md, docs/tts-norm-patterns.md, examples/test-cmake/README.md, tools/server/bench/speed-bench/README.md, docs/multimodal/tts.md, docs/llguidance.md, tools/mtmd/README-dev.md, docs/backend/SYCL.md, tools/server/bench/README.md",
+  "fact": "documents: examples/ffn-coarse/README.md, ui/lib/voice/AGENTS.md, tools/server/README-dev.md, examples/lookahead/README.md, docs/multimodal/minicpmv4.0.md, docs/backend/ET.md, examples/test-cmake/README.md, docs/multimodal.md, docs/tts-norm-patterns.md, ggml/src/ggml-hrx/dev_doc/kernel-inventory.md, grammars/README.md, examples/simple-cmake-pkg/README.md, docs/completions.md, docs/backend/SYCL.md, docs/xcframework.md, tools/mtmd/README.md, tools/server/bench/speed-bench/README.md, docs/llguidance.md, docs/moe-cache.md, tools/mtmd/debug/mtmd-debug.md, docs/backend/snapdragon/windows.md, examples/lookup/README.md, docs/backend/OPENCL.md",
   "q": "Name five different subjects that the documents dealt with, and give one concrete detail about each.",
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59984
+  "tokens": 59972
  },
  {
   "text": "t60_6",
   "kind": "notes",
-  "fact": "Theatre notice: the part of the queen is played by Solveig Aas. / Theatre notice: the trapdoor sticks in damp weather. / Theatre notice: the actress who plays the queen has a cold and may not speak before Saturday. / Theatre notice: the wigs are stored in box 23.",
-  "q": "There were four theatre notices in the documents. Who plays the queen, what is wrong with this person and until when, what is the trouble with the trapdoor, and where are the wigs?",
+  "fact": "Archive card: box 14 holds the letters of the glassblower. / Archive card: the lamp in the reading room flickers. / Archive card: the letters in box 14 may not be copied before 2031. / Archive card: the ladder is kept in the corridor on the left.",
+  "q": "The documents contained four archive cards. What does box 14 hold, what is forbidden until when, what is wrong in the reading room, and where is the ladder?",
   "need": [
-   "Solveig Aas",
-   "a cold, may not speak before Saturday",
-   "sticks in damp weather",
-   "box 23"
+   "the letters of the glassblower",
+   "copying them before 2031",
+   "the lamp flickers",
+   "in the corridor on the left"
   ],
-  "tokens": 59951
+  "tokens": 59982
  },
  {
   "text": "t60_6",
   "kind": "thing",
-  "fact": "The cheese from Vall ripens in a former mine. / The cheese from Vall is washed with cider. / The cheese from Vall won a prize in Lyon. / The cheese from Vall is wrapped in chestnut leaves.",
-  "q": "The documents mentioned a cheese from Vall. What did they say about it? Everything, please.",
+  "fact": "The potter Amadi fires her kiln with olive stones. / The potter Amadi signs every bowl with a small fish. / The potter Amadi sells nothing in winter. / The potter Amadi once repaired a bowl for a king.",
+  "q": "The documents mentioned a potter named Amadi. What did they say about her? Tell me everything.",
   "need": [
-   "former mine",
-   "washed with cider",
-   "prize in Lyon",
-   "chestnut leaves"
+   "fires her kiln with olive stones",
+   "signs every bowl with a small fish",
+   "sells nothing in winter",
+   "repaired a bowl for a king"
   ],
-  "tokens": 59930
+  "tokens": 59968
  },
  {
   "text": "t60_6",
   "kind": "start",
-  "fact": "My grandfather Tomas is 81, he takes a water tablet at 8 every morning, he is allergic to penicillin, and his doctor is Dr Lindqvist.",
-  "q": "Write a short card for the ambulance crew with my grandfather's name, age, medicine, allergy and doctor.",
+  "fact": "You should know that our chess club meets on Tuesdays at half past six in the old post office, beginners are welcome, and the fee is three pounds.",
+  "q": "Write a short poster for our chess club: day, time, place, who may come, and what it costs.",
   "need": [
-   "Tomas",
-   "81",
-   "water tablet at 8",
-   "allergic to penicillin",
-   "Dr Lindqvist"
+   "Tuesdays",
+   "half past six",
+   "old post office",
+   "beginners welcome",
+   "three pounds"
   ],
-  "tokens": 59933
+  "tokens": 59971
  },
  {
   "text": "t60_6",
   "kind": "content",
-  "fact": "tools/rpc/README.md",
-  "q": "One of the documents is about the RPC backend. Where should the RPC server never be run, which build option is needed, and which port does it use in the example?",
+  "fact": "tools/perplexity/README.md",
+  "q": "One of the documents is about perplexity. Is a lower or a higher value better, which test set do contributors use by convention, and how large is the file of logits for LLaMA 2?",
   "need": [
-   "on an open network or in a sensitive environment",
-   "GGML_RPC=ON",
-   "50052"
+   "lower",
+   "Wikitext-2",
+   "11 GiB"
   ],
-  "tokens": 59946
+  "tokens": 59989
  },
  {
   "text": "t60_6",
   "kind": "whole",
-  "fact": "documents: ggml/src/ggml-hrx/dev_doc/kernel-style-guide.md, examples/batched.swift/README.md, ui/apps/chat/alias/README.md, examples/convert-llama2c-to-ggml/README.md, ggml/src/ggml-openvino/dev_doc/QWEN-MTP.md, docs/build-riscv64-spacemit.md, examples/speculative/README.md, docs/preset.md, examples/parallel/README.md, skills/test-backend-ops/SKILL.md, docs/development/debugging-tests.md, tests/fusion/README.md, ui/lib/harness/README.md, docs/install.md, docs/multimodal/minicpmo2.6.md, tools/fit-params/README.md, docs/multi-gpu.md, benches/nemotron/nemotron-dgx-spark.md, tools/rpc/README.md, skills/update-fusion-table/SKILL.md, docs/backend/VirtGPU.md, ui/lib/huggingface/README.md, examples/batched/README.md, tools/perplexity/README.md, docs/multimodal/gemma3.md, tools/cli/README.md, models/templates/README.md, docs/backend/ZenDNN.md, examples/gguf-hash/README.md",
+  "fact": "documents: examples/parallel/README.md, models/templates/README.md, tests/fusion/README.md, docs/multimodal/minicpmo2.6.md, ggml/src/ggml-openvino/dev_doc/QWEN-MTP.md, docs/build.md, ui/apps/chat/DESIGN.md, tools/perplexity/README.md, skills/test-backend-ops/SKILL.md, benches/nemotron/nemotron-dgx-spark.md, docs/development/token_generation_performance_tips.md, tools/rpc/README.md, ui/lib/huggingface/README.md, docs/install.md, docs/function-calling.md",
   "q": "Name five different subjects that the documents dealt with, and give one concrete detail about each.",
   "need": [
    "five subjects that are in the documents, each with a detail that is right"
   ],
-  "tokens": 59929
+  "tokens": 59965
  }
 ]

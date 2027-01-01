@@ -1,7 +1,7 @@
 """Scores of the blind reading of replies to long texts by two readers, two different models. usage: tally120.py NAME TEXT,TEXT... [NAME TEXT,TEXT...]
 Reads long/NAME_key.json and long/NAME_reader1_TEXT.json, long/NAME_reader2_TEXT.json; a table shows the ways that all its texts have. The intervals (95%) are
 for the difference to replies that differ in rounding only (batch/exact); texts are drawn first, then questions, because the questions about one text share one
-reading. At the end the decisions of REQ-0024 and REQ-0025 of the study's graph, which were written before the scores they are about."""
+reading. At the end the decisions of REQ-0024, REQ-0025 and REQ-0026 of the study's graph, which were written before the scores they are about."""
 import json, random, sys; random.seed(0); I = []; same = {"meaning": 0, "facts": 0, "quality": 0}; n = 0; REF, YARD = "all/exact", "batch/exact"
 for name, texts in zip(sys.argv[1::2], sys.argv[2::2]):
     K = json.load(open(f"long/{name}_key.json"))
@@ -15,7 +15,9 @@ for name, texts in zip(sys.argv[1::2], sys.argv[2::2]):
                 n += 1
                 for f in same: same[f] += a[w][f] == b[w][f]
 NAME = {REF: "everything / normal, hidden copy", YARD: "everything, other rounding / normal", "all/b0.25": "everything / 25% guided blocks", "far1024/exact": "1024 far tokens at random / normal",
-        "word1024/exact": "1024, half by rare words / normal", "word4096/exact": "4096, half by rare words / normal", "word4096/b0.25": "4096, half by rare words / 25% guided blocks"}
+        "word1024/exact": "1024, half by rare words / normal", "word4096/exact": "4096, half by rare words / normal", "word4096/b0.25": "4096, half by rare words / 25% guided blocks",
+        "all/b0.25w": "everything / 25% guided blocks with words", "word4096/b0.25w": "4096, half by rare words / 25% guided blocks with words"}
+for r in I: assert set(r["got"]) <= set(NAME), ("a way without a name", set(r["got"]) - set(NAME))
 def ways(rows): return [w for w in NAME if all(w in r["got"] for r in rows)]
 def points(rows, w): return sum(s["facts"] for r in rows for s in r["got"][w]) / 2
 def table(rows, title):
@@ -48,3 +50,5 @@ if part: a, b = points(part, "word1024/exact"), points(part, "far1024/exact"); p
 for w, what in (("word4096/exact", "reading with 4096 far tokens"), ("all/b0.25", "answering with 25% guided blocks"), ("word4096/b0.25", "both together")):
     got = [(z, points(r, w), points(r, YARD), count(r)) for z in sizes for r in [[r for r in I if r["size"] == z]]]
     print(f"{what}: " + "; ".join(f"{z[1:]}000 tokens {yes(a >= .9 * b)}, {a:g} points, other rounding {b:g}, {c}" for z, a, b, c in got))
+led = [r for r in I if "word4096/b0.25w" in r["got"]]
+if led: a, b = points(led, "word4096/b0.25w"), points(led, "word4096/b0.25"); print(f"words also lead the reply, both methods together: {yes(a >= b)} on long texts ({a:g} against {b:g} points, {', '.join(texts(led))})")

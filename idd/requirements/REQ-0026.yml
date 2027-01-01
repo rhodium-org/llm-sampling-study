@@ -5,20 +5,26 @@ title: Let the newest words of a chat lead its reply to what it needs, and judge
   that on unseen texts
 text: 'First without the engine, on the texts that the rules were found with: how
   much of the sentences an answer needs lies in the blocks that hold the rarest of
-  the newest words, for several windows and numbers of blocks. Then in the engine:
-  on texts 4 to 6 at 120000 and at 60000 tokens, which were not read before, replies
-  with 25% guided blocks are also written with 32 blocks chosen by the newest 128
-  words, after normal reading and after reading with 4096 far tokens. Two different
-  models read them blind beside the replies without the words. The words become the
-  default for guided blocks if both methods together get at least as many points
-  with them as without, over these texts at both lengths together.'
-rationale: On the first two of the unseen texts, reading with 4096 far tokens and
+  the newest words, for several windows and numbers of blocks. Then in the engine,
+  with 32 blocks chosen by the newest 128 words. On texts 1 and 2, where both methods
+  together lost scattered statements: if those replies do not get them back, the
+  idea is dropped. Then on texts 4 to 6 at 120000 and at 60000 tokens, whose hidden
+  notes, things and questions no rule has seen, after normal reading and after reading
+  with 4096 far tokens, and on the 16 chats of 12000 to 30000 tokens. Two different
+  models read the replies blind beside those without the words. The words become
+  the default for guided blocks if, with both methods together, the replies with
+  them get at least as many points as those without over texts 4 to 6 at both lengths,
+  and at least nine tenths of the points of other rounding on the 16 chats.'
+rationale: 'On the first two of the unseen texts, reading with 4096 far tokens and
   answering with 25% guided blocks got 66 of 80 points, other rounding 67.5, but
   only 9 of 16 on the questions that collect scattered statements about one thing,
   where other rounding got 15 and each method alone 13 and 14. Guided blocks find
   such places only if attention was there lately or by chance. The same rare words
-  that lead a reader back can lead a writer. Written down on 1 January 2027 at 02:30,
-  before the engine could do it and before texts 4 to 6 were read by any method.
+  that lead a reader back can lead a writer. Written down on 1 January 2027 at 02:30
+  and made stricter at 03:05 after a review of the plan, before the engine could
+  do it on a card: texts 1 to 3 showed the loss and can no longer judge, so texts
+  4 to 6 got notes and questions of their own, and shorter chats were added because
+  the rule would apply to them too.'
 normative: true
 links:
 - target: REQ-0025

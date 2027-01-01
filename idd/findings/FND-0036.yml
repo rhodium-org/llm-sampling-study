@@ -10,12 +10,13 @@ text: 'While the normal replies to three questions about a text of 120000 tokens
   after each. 16 blocks contain 93%, 8 blocks 82%. With the newest 512 words it is
   54%: the words of the text before the question crowd out those of the question.
   Counting how often a word comes up changes nothing at 128. These questions name
-  what they ask for; a question in other words than the text would gain less.'
+  what they ask for; a question in other words than the text would gain less. It
+  does not show how much of these sentences guided blocks read without the words.'
 normative: true
 links:
 - target: REQ-0026
   type: answers
-  stamp: sha256:ceb91d60228c1cd1eaddb333014e50c03b995fd58284002eb015f53d28703529
+  stamp: sha256:b9b3ba4824b10807e6135f9d691cb4fe63633f66efac13cc519eae8522b987ea
 attrs:
   outcome: holds
   evidence: blocks/words.py, blocks/words.txt
