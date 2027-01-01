@@ -1,5 +1,5 @@
 #!/bin/bash
-# Without an option, does the fork write the same replies as the original engine, word for word? usage, from the top of the source tree:
+# Told to, does the fork write the same replies as the original engine, word for word? The way normal of longchat, on a card. usage, from the top of the source tree:
 # BASE=path/of/the/original same.sh. BASE: the program built from the tag fork-base, which is ferrous-llm v0.4.1 with the command longchat only.
 S=$(cd "$(dirname "$0")/../.." && pwd) M=${MODEL:-/w/gguf/qwen2.5-1.5b-instruct-q4_k_m.gguf} B=${BIN:-target/release/ferrous-llm}
 run() { $1 longchat --model $M --chats $S/$2.txt --step $3 --max-tokens 100 ${4:-} 2> /dev/null | grep "^normal" | sed -E 's/^normal ([0-9]+) ([0-9]+) .*\|/chat \1, \2 tokens:/'; }

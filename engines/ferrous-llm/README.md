@@ -14,7 +14,8 @@ measured, how, and by which script. The model is Qwen2.5-1.5B-Instruct (Q4_K_M) 
 | Without a card, on a laptop | 309 ms with the loops of the original, 197 with shared reads, 109 with a quarter read, after 30000 tokens |
 | Random far tokens for reading | 66 instead of 88 s for 30000 tokens on the RTX 2060, 32 instead of 49 minutes on the laptop. Quality: not judged yet |
 
-Nearly all of the gain on a card is exact. The original engine is fast in short chats and leaves most of the card idle in long ones.
+Nearly all of the gain on a card is exact. The original engine is fast in short chats and leaves most of the card idle in long ones. Since 2027-01-01
+shared reads are on by default in the fork, and `--no-attn-shared` brings back the original. The two methods that approximate need an option.
 
 ## Where the time goes
 
@@ -153,9 +154,10 @@ last of these runs and the blind reading of the replies are still to come, so no
 | File | What it is |
 |---|---|
 | `base.sh`, `timing.sh`, `timing_split.sh` | the original engine first; then all ways in turns; then a larger model |
-| `processor.sh` | whole tokens and batches on a computer without a card |
+| `shapes.sh` | the attention alone in the shapes of nine common models, the original beside shared reads |
+| `processor.sh`, `processor_reading.sh` | whole tokens and batches on a computer without a card; a text read in one go |
 | `replies.sh`, `reading.sh` | replies in all ways from the same memory; replies after a text was read in different ways |
-| `same.sh`, `chat.sh` | is the fork without options the original? the program as a person uses it |
+| `same.sh`, `chat.sh` | does the fork write the words of the original when told to? the program as a person uses it |
 | `report.py`, `report_processor.py`, `mksheets.py`, `tally.py` | tables from the timings; sheets for the blind readers; their scores |
 | `results/` | what the scripts printed: times, every reply, the tests |
 | `judge/` | the sheets, what the readers were told, their scores and the keys |
