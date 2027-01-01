@@ -9,11 +9,12 @@ text: 'In the engine, with 32 blocks by the newest 128 words and the block after
   statements after both methods together, 3 of 8 found, now hold 4; the normal attention
   after the same reading holds 6. On an unseen text of 120000 tokens the next word
   is that of the normal attention in 97.2% of 1032 places after normal reading, without
-  the words in 97.3%; after fast reading in 96.8% of 981, without the words in 96.1%,
-  a difference of 7 places. So places that were not read are not what makes these
-  replies worse. Guided blocks follow the normal attention about as closely after
-  fast reading as after normal reading, 96.8 to 97.7% against 97.4 to 97.7%: two
-  small deviations add up. Dropped, as written down before; no readers were asked.'
+  the words in 97.3%; after reading with 4096 far tokens in 96.8% of 981, without
+  the words in 96.1%, a difference of 7 places. So places that were not read are
+  not what makes these replies worse. Guided blocks follow the normal attention about
+  as closely after reading with far tokens as after normal reading, 96.8 to 97.7%
+  against 97.4 to 97.7%: two small deviations add up. Dropped, as written down before;
+  no readers were asked.'
 normative: true
 links:
 - target: REQ-0026

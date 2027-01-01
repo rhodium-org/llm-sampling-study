@@ -1,0 +1,15 @@
+uid: TEST-0028
+type: test
+status: proposed
+title: Every tally holds the scores of both models side by side
+text: tallyreaders.py, tally30.py and tally120.py stop if a sheet has no scores from
+  both readers or if they counted a different number of facts to find, print how
+  often the two models agree, and give their points in columns of their own. The
+  pages name the models.
+normative: false
+links:
+- target: REQ-0023
+  type: verifies
+  stamp: sha256:a419c135c56648d2097f1a6938710a38cfcc1c76bfbe1789ff511e44bc705e58
+attrs:
+  origin: ai
