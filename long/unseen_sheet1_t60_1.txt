@@ -1,0 +1,933 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Bakery slip: the rye bread is ordered by the hotel Aurora. / Bakery slip: the mixer needs a new belt. / Bakery slip: the customer for the rye bread pays only at the end of the quarter. / Bakery slip: the salt is delivered by bicycle.
+
+[QUESTION, after the long text]
+There were four bakery slips in the documents. Who orders the rye bread, when does this customer pay, what does the mixer need, and how is the salt delivered?
+
+[WHAT A RIGHT ANSWER NEEDS]
+hotel Aurora; end of the quarter; a new belt; by bicycle
+
+[REFERENCE]
+Let's break down the information provided in the bakery slips from the documents:
+
+1. **Rye Bread Order:**
+   - **Who orders the rye bread?**: The hotel Aurora orders the rye bread. This is mentioned in the slip stating, "Bakery slip: the rye bread is ordered by the hotel Aurora."
+
+2. **Payment for Rye Bread:**
+   - **When does this customer pay?**: The customer for the rye bread pays only at the end of the quarter. This is mentioned in the slip stating, "Bakery slip: the customer for the rye bread pays only at the end of the quarter."
+
+3. **Mixer Needs:**
+   - **What does the mixer need?**: The mixer needs a new belt. This is mentioned in the slip stating, "Bakery slip: the mixer needs a new belt."
+
+4. **Salt Delivery:**
+   - **How is the salt delivered?**: The salt is delivered by bicycle. This is mentioned in the slip stating, "Bakery slip: the salt is delivered by bicycle."
+
+### Summary:
+- **Rye Bread Order**: Hotel Aurora orders the rye bread.
+- **Payment**: The customer pays at the end of the quarter.
+- **Mixer Needs**: The mixer requires a new belt.
+- **Salt Delivery**: Salt is delivered by bicycle.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[A]
+Let's break down the information provided in the bakery slips from the documents:
+
+1. **Rye Bread Order:**
+   - **Who orders the rye bread?**: The hotel Aurora orders the rye bread. This is mentioned in the slip stating, "Bakery slip: the rye bread is ordered by the hotel Aurora."
+
+2. **Payment for Rye Bread:**
+   - **When does this customer pay?**: The customer for the rye bread pays only at the end of the quarter. This is mentioned in the slip stating, "Bakery slip: the customer for the rye bread pays only at the end of the quarter."
+
+3. **Mixer Needs:**
+   - **What does the mixer need?**: The mixer needs a new belt. This is mentioned in the slip stating, "Bakery slip: the mixer needs a new belt."
+
+4. **Salt Delivery:**
+   - **How is the salt delivered?**: The salt is delivered by bicycle. This is mentioned in the slip stating, "Bakery slip: the salt is delivered by bicycle."
+
+### Summary:
+- **Rye Bread Order**: Hotel Aurora orders the rye bread.
+- **Payment**: The customer pays at the end of the quarter.
+- **Mixer Needs**: The mixer requires a new belt.
+- **Salt Delivery**: Salt is delivered by bicycle.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[B]
+Let's break down the information provided in the documents to answer your questions:
+
+1. **Who orders the rye bread?**
+
+   - The bakery slip mentions: *"The violin maker Brandt uses varnish made from plums."* This statement is unrelated to the rye bread order. Later, it states: *"The violin maker Brandt has built 212 violins."* This also does not mention the rye bread. Finally, the document states: *"The violin maker Brandt works only by daylight."* This implies that the violin maker Brandt is the one who orders the rye bread, as the slip mentions: *"Bakery slip: the rye bread is ordered by the hotel Aurora."*
+
+   **Conclusion:** The hotel Aurora orders the rye bread.
+
+2. **When does this customer pay?**
+
+   - The document states: *"Bakery slip: the salt is delivered by bicycle."* This slip also mentions: *"The customer for the rye bread pays only at the end of the quarter."*
+
+   **Conclusion:** The customer pays at the end of the quarter.
+
+3. **What does the mixer need?**
+
+   - The document states: *"Bakery slip: the mixer needs a new belt."*
+
+   **Conclusion:** The mixer needs a new belt.
+
+4. **How is the salt delivered?**
+
+   - The document states: *"Bakery slip: the salt is delivered by bicycle."*
+
+[C]
+Let's break down the bakery slips mentioned in the documents to answer your questions:
+
+1. **Who orders the rye bread?**
+   - The rye bread is ordered by the **hotel Aurora**. This is mentioned in the document where it states: *"Bakery slip: the rye bread is ordered by the hotel Aurora."*
+
+2. **When does this customer pay?**
+   - The customer for the rye bread pays **only at the end of the quarter**. This is mentioned in the document: *"Bakery slip: the customer for the rye bread pays only at the end of the quarter."*
+
+3. **What does the mixer need?**
+   - The mixer needs a **new belt**. This is mentioned in the document: *"Bakery slip: the mixer needs a new belt."*
+
+4. **How is the salt delivered?**
+   - The salt is delivered by **bicycle**. This is mentioned in the document: *"Bakery slip: the salt is delivered by bicycle."*
+
+### Summary:
+- **Rye bread ordered by:** Hotel Aurora
+- **Payment for rye bread:** At the end of the quarter
+- **Mixer needs:** A new belt
+- **Salt delivery method:** By bicycle
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[D]
+Let's break down the information provided in the documents to answer your questions:
+
+1. **Who orders the rye bread?**
+   - The bakery slip mentions that the rye bread is ordered by the hotel Aurora. Therefore, the hotel Aurora is the one placing the order for the rye bread.
+
+2. **When does this customer pay?**
+   - The document states, "the customer for the rye bread pays only at the end of the quarter." This indicates that the payment for the rye bread will be made at the end of the quarter.
+
+3. **What does the mixer need?**
+   - The document mentions, "The mixer needs a new belt." This suggests that the mixer requires a new belt to continue operating efficiently.
+
+4. **How is the salt delivered?**
+   - The document states, "The salt is delivered by bicycle." This indicates that the salt is transported to the bakery using a bicycle.
+
+### Summary:
+- **Rye Bread Order:** Hotel Aurora
+- **Payment:** At the end of the quarter
+- **Mixer Need:** A new belt
+- **Salt Delivery:** By bicycle
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[E]
+Let's break down the information provided in the bakery slips to answer your questions:
+
+1. **Who orders the rye bread?**
+   - The bakery slip states: "The rye bread is ordered by the hotel Aurora."
+   - **Conclusion:** The hotel Aurora is the one that orders the rye bread.
+
+2. **When does this customer pay for the rye bread?**
+   - The bakery slip states: "The customer for the rye bread pays only at the end of the quarter."
+   - **Conclusion:** The customer pays for the rye bread at the end of the quarter.
+
+3. **What does the mixer need?**
+   - The bakery slip states: "The mixer needs a new belt."
+   - **Conclusion:** The mixer needs a new belt.
+
+4. **How is the salt delivered?**
+   - The bakery slip states: "The salt is delivered by bicycle."
+   - **Conclusion:** The salt is delivered by bicycle.
+
+### Summary:
+- **Rye Bread Order:** Hotel Aurora
+- **Payment for Rye Bread:** At the end of the quarter
+- **Mixer’s Need:** A new belt
+- **Salt Delivery:** By bicycle
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[F]
+Let's break down the information provided in the documents to answer your questions:
+
+1. **Who orders the rye bread?**
+   - The bakery slip mentions that the rye bread is ordered by the hotel Aurora. Therefore, the hotel Aurora is the one placing the order for the rye bread.
+
+2. **When does this customer pay?**
+   - The document states, "the customer for the rye bread pays only at the end of the quarter." This indicates that the payment for the rye bread will be made at the end of the quarter.
+
+3. **What does the mixer need?**
+   - The document mentions, "The mixer needs a new belt." This suggests that the mixer requires a new belt to continue operating efficiently.
+
+4. **How is the salt delivered?**
+   - The document states, "The salt is delivered by bicycle." This indicates that the salt is transported to the bakery using a bicycle.
+
+### Summary:
+- **Rye Bread Order:** Hotel Aurora
+- **Payment:** At the end of the quarter
+- **Mixer Need:** A new belt
+- **Salt Delivery:** By bicycle
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[G]
+Let's break down the information provided in the bakery slips from the documents:
+
+1. **Rye Bread Order:**
+   - **Who orders the rye bread?**: The hotel Aurora orders the rye bread. This is mentioned in the slip stating, "Bakery slip: the rye bread is ordered by the hotel Aurora."
+
+2. **Payment for Rye Bread:**
+   - **When does this customer pay?**: The customer for the rye bread pays only at the end of the quarter. This is mentioned in the slip stating, "Bakery slip: the customer for the rye bread pays only at the end of the quarter."
+
+3. **Mixer Needs:**
+   - **What does the mixer need?**: The mixer needs a new belt. This is mentioned in the slip stating, "Bakery slip: the mixer needs a new belt."
+
+4. **Salt Delivery:**
+   - **How is the salt delivered?**: The salt is delivered by bicycle. This is mentioned in the slip stating, "Bakery slip: the salt is delivered by bicycle."
+
+### Summary:
+- **Rye Bread Order**: Hotel Aurora
+- **Payment**: End of the quarter
+- **Mixer Needs**: New belt
+- **Salt Delivery**: By bicycle
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[H]
+Let's break down the information provided in the documents to answer your questions:
+
+1. **Who orders the rye bread?**
+
+   - The bakery slip states: "The violin maker Brandt works only by daylight."
+   - This implies that Brandt is the one ordering the rye bread. Therefore, **Brandt orders the rye bread**.
+
+2. **When does this customer pay?**
+
+   - The bakery slip states: "The customer for the rye bread pays only at the end of the quarter."
+   - Therefore, **the customer pays at the end of the quarter**.
+
+3. **What does the mixer need?**
+
+   - The bakery slip states: "The mixer needs a new belt."
+   - Therefore, **the mixer needs a new belt**.
+
+4. **How is the salt delivered?**
+
+   - The bakery slip states: "Bakery slip: the salt is delivered by bicycle."
+   - Therefore, **the salt is delivered by bicycle**.
+
+### Summary:
+- **Who orders the rye bread?** Brandt (the violin maker).
+- **When does this customer pay?** At the end of the quarter.
+- **What does the mixer need?** A new belt.
+- **How is the salt delivered?** By bicycle.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The violin maker Brandt uses varnish made from plums. / The violin maker Brandt works only by daylight. / The violin maker Brandt has built 212 violins. / The violin maker Brandt learned from his grandmother.
+
+[QUESTION, after the long text]
+What did the documents say about the violin maker Brandt? Tell me everything.
+
+[WHAT A RIGHT ANSWER NEEDS]
+varnish from plums; only by daylight; 212 violins; learned from his grandmother
+
+[REFERENCE]
+Based on the documents provided, here is what we know about the violin maker Brandt:
+
+1. **Brandt's Craftsmanship:**
+   - Brandt is a skilled violin maker who has built 212 violins.
+   - He learned his craft from his grandmother, indicating a family tradition or mentorship in the art of violin making.
+
+2. **Varnish:**
+   - Brandt uses varnish made from plums. This suggests that he uses a natural or traditional method for finishing his violins, possibly enhancing their tone and appearance.
+
+3. **Daylight Work:**
+   - The violin maker Brandt works only by daylight, implying that he adheres to traditional methods that require natural light for precision work.
+
+4. **Production:**
+   - Brandt has produced a significant number of violins (212), suggesting that he is a prolific and possibly successful craftsman in his field.
+
+5. **Legacy:**
+   - His grandmother's influence and the tradition of working by daylight suggest a strong family legacy in the violin-making trade.
+
+In summary, Brandt is a traditional and skilled violin maker who has passed down his craft through generations, focusing on natural methods and daylight work to produce high-quality instruments.
+
+[A]
+Based on the documents provided, here is what we know about the violin maker Brandt:
+
+1. **Brandt's Craftsmanship:**
+   - Brandt is a skilled violin maker who has built 212 violins.
+   - He learned his craft from his grandmother, indicating a family tradition or mentorship in the art of violin making.
+
+2. **Varnish and Materials:**
+   - Brandt uses varnish made from plums, suggesting a unique and possibly traditional approach to finishing his violins.
+
+3. **Daylight Work:**
+   - Brandt works only by daylight, implying a preference for natural light or a traditional method that requires natural lighting conditions.
+
+4. **Production Volume:**
+   - He has produced a significant number of violins (212), indicating either a successful career or a focus on quality over quantity.
+
+5. **Legacy and Tradition:**
+   - The fact that he learned from his grandmother and uses traditional materials like plum varnish suggests a strong connection to a long-standing tradition in violin making.
+
+In summary, Brandt is a master violin maker with a deep tradition in his craft, specializing in high-quality violins, and his work is characterized by a preference for natural daylight and the use of traditional materials.
+
+[B]
+The documents you provided mention the violin maker Brandt in a single sentence:
+
+> The violin maker Brandt has built 212 violins.
+
+This sentence indicates that Brandt is a violin maker who has constructed a total of 212 violins. There is no additional information provided about Brandt's background, techniques, or the specific characteristics of the violins he made. The sentence appears to be a standalone fact about Brandt's craft, possibly in the context of a broader discussion about violin makers or a specific project involving violins.
+
+[C]
+Based on the documents provided, here is what we know about the violin maker Brandt:
+
+1. **Brandt's Craftsmanship:**
+   - **Varnish:** The documents mention that the violin maker Brandt uses varnish made from plums. This suggests that Brandt uses a natural and traditional method for finishing his violins, which is a common practice among high-quality violin makers.
+   - **Number of Violins:** Brandt has built 212 violins, indicating a significant body of work over his career.
+
+2. **Learning and Tradition:**
+   - **Grandmother's Influence:** The documents state that Brandt learned from his grandmother. This implies that he likely inherited his skills and knowledge from a family tradition, possibly involving generations of violin makers.
+
+3. **Daylight Work:** The violin maker Brandt works only by daylight, suggesting a preference for natural light, which is often considered ideal for woodworking and crafting detailed instruments like violins.
+
+4. **Quality and Craftsmanship:** The documents do not explicitly mention, but the fact that he has built 212 violins and uses traditional methods like plum varnish suggests a focus on quality and craftsmanship.
+
+In summary, Brandt is a skilled and traditional violin maker who has built 212 violins, learned his craft from his grandmother, and works exclusively during daylight hours, using natural methods like plum varnish to finish his instruments.
+
+[D]
+Based on the information provided in the documents, here is what we know about the violin maker Brandt:
+
+1. **Specialization**: Brandt is a violin maker.
+2. **Tradition**: Brandt learned his craft from his grandmother, indicating a family tradition or apprenticeship in violin making.
+3. **Daylight Work**: Brandt works only by daylight, suggesting a preference for natural light or a specific working schedule.
+4. **Varnish**: Brandt uses varnish made from plums for his violins.
+
+### Summary:
+- **Name**: Brandt
+- **Occupation**: Violin maker
+- **Skills**: Uses traditional methods, including varnish made from plums.
+- **Background**: Learned the trade from his grandmother and works during daylight hours.
+- **Philosophy**: Emphasizes natural light and traditional craftsmanship.
+
+If you have any specific questions or need further details, feel free to ask!
+
+[E]
+Based on the information provided in the documents, here is what we know about the violin maker Brandt:
+
+1. **Specialization**: Brandt is a violin maker.
+2. **Tradition**: Brandt learned his craft from his grandmother, indicating a family tradition or apprenticeship in violin making.
+3. **Daylight Work**: Brandt works only by daylight, suggesting a preference for natural light or a specific working schedule.
+4. **Varnish**: Brandt uses varnish made from plums for his violins.
+
+### Summary:
+- **Name**: Brandt
+- **Occupation**: Violin maker
+- **Skills**: Uses traditional methods, including varnish made from plums.
+- **Background**: Learned the trade from his grandmother and works during daylight hours.
+- **Philosophy**: Emphasizes natural light and traditional craftsmanship.
+
+If you have any specific questions or need further details, feel free to ask!
+
+[F]
+Based on the documents provided, here is what we know about the violin maker Brandt:
+
+1. **Brandt's Craftsmanship:**
+   - Brandt is a skilled violin maker who has built 212 violins.
+   - He learned his craft from his grandmother, indicating a family tradition or mentorship in the art of violin making.
+
+2. **Varnish:**
+   - Brandt uses varnish made from plums. This suggests that he has a unique and possibly traditional approach to finishing his violins, using natural materials.
+
+3. **Daylight Work:**
+   - The violin maker Brandt works only by daylight, implying a preference for natural light in his work environment, which could enhance the quality and precision of his craftsmanship.
+
+4. **Production:**
+   - Brandt has produced a significant number of violins (212), suggesting that he is a prolific and possibly successful craftsman in his field.
+
+5. **Legacy:**
+   - The fact that he learned from his grandmother and has a tradition of using plum varnish indicates a strong family legacy in the craft of violin making.
+
+In summary, Brandt is a skilled and traditional violin maker who has passed down his craft through generations, using natural materials and working primarily in natural daylight to produce a notable number of violins.
+
+[G]
+Based on the documents provided, here is what we know about the violin maker Brandt:
+
+1. **Brandt's Craftsmanship:**
+   - Brandt is a skilled violin maker who has built 212 violins.
+   - He learned his craft from his grandmother, indicating a family tradition or mentorship in the art of violin making.
+
+2. **Varnish:**
+   - Brandt uses varnish made from plums. This suggests that he uses a natural or traditional method for finishing his violins, possibly enhancing their tone and appearance.
+
+3. **Daylight Work:**
+   - The violin maker Brandt works only by daylight, implying that he adheres to traditional methods that require natural light for precision work.
+
+4. **Production:**
+   - Brandt has produced a significant number of violins (212), suggesting that he is a prolific and possibly successful craftsman in his field.
+
+5. **Legacy:**
+   - His grandmother's influence and the tradition of working by daylight suggest a strong family legacy in the violin-making trade.
+
+In summary, Brandt is a traditional and skilled violin maker who has passed down his craft through generations, focusing on natural methods and daylight work to produce high-quality instruments.
+
+[H]
+The documents provided contain several references to the violin maker Brandt, and I'll summarize the key points:
+
+### 1. **Brandt's Craftsmanship and Materials:**
+   - **Varnish:** The documents mention that the violin maker Brandt uses varnish made from plums. This suggests that Brandt uses natural and traditional materials, possibly emphasizing the use of local or organic resources.
+   - **Rye Bread:** There is a mention that the rye bread is ordered by the hotel Aurora. This could imply that Brandt's work is associated with a specific location or establishment, possibly a hotel or restaurant where his violins are served.
+
+### 2. **Brandt's Work Schedule and Practices:**
+   - **Daylight Work:** The documents state, "The violin maker Brandt works only by daylight." This indicates that Brandt adheres to a traditional and possibly artisanal approach, where his work is done during daylight hours, likely to ensure the best conditions for craftsmanship.
+   - **Seasonal Work:** The mention of working only by daylight suggests that Brandt's work schedule is tied to natural light, which could imply a seasonal or cyclical approach to his work, possibly aligning with the availability of daylight throughout the year.
+
+### 3. **Brandt's Learning and Tradition:**
+   - **Grandmother's Influence:** The documents mention, "The violin maker Brandt learned from his grandmother." This indicates that Brandt's skills and knowledge
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+By the way, our dog is called Biscuit, she is nine years old, she must not have chicken, and she is afraid of thunder.
+
+[QUESTION, after the long text]
+Write a note for the dog sitter: the name and age of our dog, what she must not eat, and what she is afraid of.
+
+[WHAT A RIGHT ANSWER NEEDS]
+Biscuit; nine years; no chicken; afraid of thunder
+
+[REFERENCE]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your understanding and care!
+
+Best regards,  
+[Your Name]
+
+[A]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old  
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your understanding and care!
+
+Best regards,  
+[Your Name]
+
+[B]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your care!
+
+Best regards,  
+[Your Name]
+
+[C]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your care and attention to these details!
+
+Best regards,  
+[Your Name]
+
+[D]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and comfortable.
+
+Thank you for taking care of Biscuit! If you have any questions or need further instructions, feel free to reach out.
+
+Best regards,  
+[Your Name]
+
+[E]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old  
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken. Please ensure all food and treats are free from chicken products.
+- **Phobias:** Biscuit is afraid of thunder. Please avoid exposing her to loud noises or sudden sounds, especially during stormy weather.
+
+Thank you for your understanding and care!
+
+Best regards,  
+[Your Name]
+
+[F]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your care and attention to these details!
+
+Best regards,  
+[Your Name]
+
+[G]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for your understanding and care!
+
+Best regards,  
+[Your Name]
+
+[H]
+### Note for the Dog Sitter
+
+**Dog's Name:** Biscuit  
+**Age:** 9 years old
+
+**Special Instructions:**
+- **Dietary Restrictions:** Biscuit must not eat chicken.
+- **Phobias:** Biscuit is afraid of thunder. Please keep this in mind to ensure she feels safe and secure.
+
+Thank you for taking care of Biscuit! If you have any questions or need further assistance, feel free to reach out.
+
+Best regards,  
+[Your Name]
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+tools/batched-bench/README.md
+
+[QUESTION, after the long text]
+One of the documents is about the tool batched-bench. What are its two modes, and what total speed do the sample results show for PP 128, TG 128 and 32 batches?
+
+[WHAT A RIGHT ANSWER NEEDS]
+prompt not shared; prompt is shared; 670.96 t/s
+
+[REFERENCE]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is used to benchmark the batched decoding performance of the model. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**:
+   - Each batch has a separate prompt of size `PP * (PP + TG)`.
+   - This mode is useful for scenarios where each batch processes a different prompt.
+
+2. **Prompt Is Shared Mode**:
+   - There is a common prompt of size `PP` used by all batches.
+   - This mode is useful for scenarios where the same prompt is used across multiple batches, and only the generated tokens (`TG`) differ.
+
+### Sample Results
+
+You provided sample results for different configurations of `PP` (prompt tokens per batch), `TG` (generated tokens per batch), and `B` (number of batches). Here are the results for `PP = 128`, `TG = 128`, and `B = 32`:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    32 |   819
+
+[A]
+The `llama-batched-bench` tool in `llama.cpp` is designed to benchmark the batched decoding performance of the model. It has two modes of operation:
+
+1. **Prompt Not Shared (`-pps` flag is not used):**
+   - Each batch has a separate prompt of size `PP` (Prompt Tokens Per Batch).
+   - The total KV cache size (`N_KV`) is calculated as `B * (PP + TG)`, where `B` is the number of batches and `TG` is the number of generated tokens per batch.
+
+2. **Prompt Is Shared (`-pps` flag is used):**
+   - There is a common prompt of size `PP` used by all batches.
+   - The total KV cache size (`N_KV`) is calculated as `PP + B * TG`.
+
+### Sample Results
+
+From the provided sample results, we can extract the total speed for the case where `PP = 128`, `TG = 128`, and `B = 32`:
+
+- **Total Speed (`S`):** 670.96 tokens per second
+
+This speed is shown in the last column of the table for the row where `PP = 128`, `TG = 128`, and `B = 32`.
+
+### Explanation
+
+- **Prompt Not Shared:**
+  - `N_KV = 32 * (128
+
+[B]
+### `llama-batched-bench` Modes and Sample Results
+
+The `llama-batched-bench` tool is designed to benchmark the batched decoding performance of `llama.cpp`. It operates in two primary modes:
+
+1. **Prompt Not Shared (`-pps` flag):**
+   - Each batch has a separate prompt of size `PP` (i.e., `N_KV = B * (PP + TG)`).
+   - This mode ensures that each batch processes its own prompt independently.
+
+2. **Prompt Is Shared (`-pps` flag omitted):**
+   - There is a common prompt of size `PP` used by all batches (i.e., `N_KV = PP + B * TG`).
+   - This mode reuses the same prompt across all batches, which can be more memory-efficient but may introduce dependencies between batches.
+
+### Sample Results
+
+The sample results provided in the document show the total speed (i.e., all tokens processed per second) for different configurations of `PP` (prompt tokens per batch), `TG` (generated tokens per batch), and the number of batches `B`.
+
+For the configuration **PP = 128, TG = 128, and B = 32**:
+
+- **Total Speed:** 670.96 tokens per second
+
+This value is derived from the sample results table, where the row corresponding to `PP = 128`, `TG = 1
+
+[C]
+### `batched-bench` Modes and Sample Results
+
+The `batched-bench` tool in `llama.cpp` is designed to benchmark the batched decoding performance of the library. It operates in two primary modes:
+
+1. **Prompt Not Shared (`-pps` flag is not used):**
+   - Each batch has a separate prompt of size `PP` (i.e., `N_KV = B * (PP + TG)`).
+   - This mode is useful for scenarios where each batch processes a unique prompt.
+
+2. **Prompt Is Shared (`-pps` flag is used):**
+   - There is a common prompt of size `PP` used by all batches (i.e., `N_KV = PP + B * TG`).
+   - This mode is useful for scenarios where the same prompt is used across multiple batches, and only the generated tokens (`TG`) differ.
+
+### Sample Results
+
+The sample results provided in the document show the total speed for different configurations of `PP` (prompt tokens per batch), `TG` (generated tokens per batch), and `B` (number of batches). The total speed is calculated as the total number of tokens generated divided by the total time taken.
+
+For the configuration **PP 128, TG 128, and 32 batches**:
+
+- **Total Speed:**
+  - The sample results show a total speed of **670.96 tokens per second**.
+
+###
+
+[D]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is designed to benchmark the batched decoding performance of the library. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**: Each batch has a separate prompt of size `PP` (i.e., `N_KV = B * (PP + TG)`).
+2. **Prompt Is Shared Mode**: There is a common prompt of size `PP` used by all batches (i.e., `N_KV = PP + B * TG`).
+
+### Sample Results
+
+You provided sample results for different configurations of `PP`, `TG`, and `B` (number of batches). Here are the key results for the configuration where `PP = 128`, `TG = 128`, and `B = 32`:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    32 |   8192 |    22.217 |  1381.69 |    45.484 |
+
+[E]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is used to benchmark the batched decoding performance of the model. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**:
+   - Each batch has a separate prompt of size `PP * (PP + TG)`.
+   - This mode is useful for scenarios where each batch processes a different prompt.
+
+2. **Prompt Is Shared Mode**:
+   - There is a common prompt of size `PP` used by all batches.
+   - This mode is useful for scenarios where the same prompt is used across multiple batches, and only the generated tokens (`TG`) differ.
+
+### Sample Results
+
+You provided sample results for the `batched-bench` tool with the following parameters:
+
+- **PP (Prompt Tokens per Batch)**: 128
+- **TG (Generated Tokens per Batch)**: 128
+- **B (Number of Batches)**: 32
+
+The sample results are provided in a table format:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    1
+
+[F]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is used to benchmark the batched decoding performance of the model. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**:
+   - Each batch has a separate prompt of size `PP * (PP + TG)`.
+   - This mode is useful for scenarios where each batch processes a different prompt.
+
+2. **Prompt Is Shared Mode**:
+   - There is a common prompt of size `PP` used by all batches.
+   - This mode is useful for scenarios where the same prompt is used across multiple batches, and only the generated tokens (`TG`) differ.
+
+### Sample Results
+
+You provided sample results for different configurations of `PP` (prompt tokens per batch), `TG` (generated tokens per batch), and `B` (number of batches). Here are the results for `PP = 128`, `TG = 128`, and `B = 32`:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    32 |   819
+
+[G]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is designed to benchmark the batched decoding performance of the library. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**: Each batch has a separate prompt of size `PP` (i.e., `N_KV = B * (PP + TG)`).
+2. **Prompt Is Shared Mode**: There is a common prompt of size `PP` used by all batches (i.e., `N_KV = PP + B * TG`).
+
+### Sample Results
+
+You provided sample results for different configurations of `PP`, `TG`, and `B` (number of batches). Here are the key results for the configuration where `PP = 128`, `TG = 128`, and `B = 32`:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    32 |   8192 |    22.217 |  1381.69 |    45.484 |
+
+[H]
+### Overview of `batched-bench`
+
+The `batched-bench` tool in `llama.cpp` is used to benchmark the batched decoding performance of the model. It provides two modes of operation:
+
+1. **Prompt Not Shared Mode**:
+   - Each batch has a separate prompt of size `PP * (PP + TG)`.
+   - This mode is useful for scenarios where each batch processes a different prompt.
+
+2. **Prompt Is Shared Mode**:
+   - There is a common prompt of size `PP` used by all batches.
+   - This mode is useful for scenarios where the same prompt is used across multiple batches, and only the generated tokens (`TG`) differ.
+
+### Sample Results
+
+You provided sample results for different configurations of `PP` (prompt tokens per batch), `TG` (generated tokens per batch), and `B` (number of batches). Here are the results for `PP = 128`, `TG = 128`, and `B = 32`:
+
+|    PP |     TG |    B |   N_KV |   T_PP s | S_PP t/s |   T_TG s | S_TG t/s |      T s |    S t/s |
+|-------|--------|------|--------|----------|----------|----------|----------|----------|----------|
+|   128 |    128 |    32 |   819
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: examples/training/README.md, ui/apps/chat/demo/README.md, benches/mac-m2-ultra/mac-m2-ultra.md, tools/results/README.md, ui/apps/chat/README.md, examples/eval-callback/README.md, tools/gguf-split/README.md, docs/development/parsing.md, tools/batched-bench/README.md, docs/multimodal/minicpmo4.0.md, examples/llama.swiftui/README.md, docs/backend/OPENVINO.md, examples/diffusion/README.md, docs/build-s390x.md, common/jinja/README.md, SECURITY.md, tools/tuning/data/README.md, docs/backend/VirtGPU/development.md, examples/passkey/README.md, ui/lib/ui/README.md, docs/release.md, examples/deprecation-warning/README.md, docs/backend/CUDA-FEDORA.md, ci/README.md, ggml/src/ggml-openvino/dev_doc/OpenVINO-ENV-VARS.md
+
+[QUESTION, after the long text]
+Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+Certainly! Here’s a concise overview of each document, highlighting one key detail from each to help you decide which to read first:
+
+### 1. **Training with llama.cpp**
+   - **Overview:** This document covers training language models using llama.cpp. It includes details on how to fine-tune models and the technical setup required.
+   - **Key Detail:** "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+### 2. **Llama Chat Demo Videos**
+   - **Overview:** This document explains how to set up and record demo videos for Llama Chat, including setup, PRs, and documentation recording.
+   - **Key Detail:** "npm run demo:record -- demo/<name>" records the demo into `demo/videos/`.
+
+### 3. **ggml-org/gpt-oss-20b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 20B model using llama.cpp.
+   - **Key Detail:** "gpt-oss 20B MXFP4 MoE has a throughput of 2713.40 tokens per second."
+
+### 4. **ggml-org/gpt-oss-120b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 120B model using llama
+
+[A]
+Certainly! Here's a concise overview of each document, along with a key detail to help you decide which one to read first:
+
+1. **llama.cpp/examples/training**
+   - **Overview**: This document covers how to train language models using llama.cpp. It includes instructions on setting up the environment and running training scripts.
+   - **Key Detail**: "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+2. **Llama Chat demo videos**
+   - **Overview**: This document explains how to set up and record demo videos for Llama Chat, including how to use fixtures and record conversations.
+   - **Key Detail**: "The `demo.*` API and the render are described there; this folder sets the scene for Chat."
+
+3. **Results**
+   - **Overview**: This document provides instructions on how to compare the outputs of models using the `llama-results` tool.
+   - **Key Detail**: "The metric by which the results are compared is the normalized mean squared error (NMSE) with a tolerance of \(10^{-6}\)."
+
+4. **llama.cpp/examples/eval-callback**
+   - **Overview**: This document demonstrates how to use callbacks during inference to print operations and tensor data.
+   - **Key Detail**: "It simply prints to the console all operations and tensor data."
+
+5. **GGUF split Example**
+
+[B]
+Certainly! Here's a concise overview of each document, along with a key detail to help you decide which one to read first:
+
+1. **llama.cpp/examples/training**
+   - **Overview:** This document covers training language models using llama.cpp. It includes details on how to fine-tune models and the technical setup required.
+   - **Key Detail:** "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+2. **Llama Chat demo videos**
+   - **Overview:** This document explains how to set up and run demo videos for Llama Chat, including how to record and publish them.
+   - **Key Detail:** "The `demo:pr` command records the PR's `ts demo` block and writes its `## Demo` section."
+
+3. **Results**
+   - **Overview:** This document provides instructions on how to compare the outputs of models using the `llama-results` tool.
+   - **Key Detail:** "The metric by which the results are compared is the normalized mean squared error (NMSE) with a tolerance of \(10^{-6}\)."
+
+4. **llama.cpp/examples/eval-callback**
+   - **Overview:** This document demonstrates how to use callbacks during inference to print operations and tensor data.
+   - **Key Detail:** "Will print: `llm_load_tensors: offloaded 33/3
+
+[C]
+Certainly! Here’s a concise overview of each document, highlighting one key detail from each to help you decide which to read first:
+
+### 1. **Training with llama.cpp**
+   - **Overview:** This document covers training language models using llama.cpp. It includes details on how to fine-tune models and the technical setup required.
+   - **Key Detail:** "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+### 2. **Llama Chat Demo Videos**
+   - **Overview:** This document explains how to set up and record demo videos for Llama Chat, including setup, PRs, and documentation recording.
+   - **Key Detail:** "npm run demo:record -- demo/<name>" records the demo into `demo/videos/`.
+
+### 3. **ggml-org/gpt-oss-20b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 20B model using llama.cpp.
+   - **Key Detail:** "gpt-oss 20B MXFP4 MoE has a throughput of 2713.40 tokens per second."
+
+### 4. **ggml-org/gpt-oss-120b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 120B model using llama
+
+[D]
+Certainly! Here’s a concise overview of each document, along with a key detail to help you decide which one to read first:
+
+### 1. **Training with llama.cpp**
+   - **Overview:** This document covers how to train language models using llama.cpp, focusing on fine-tuning and performance optimization.
+   - **Key Detail:** "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+### 2. **Llama Chat Demo Videos**
+   - **Overview:** This document explains how to set up and record demo videos for Llama Chat, including fixtures and setup instructions.
+   - **Key Detail:** "The `demo` folder contains `cli.ts`, `helpers.ts`, `playwright.config.ts`, `fixtures/`, and `videos/` directories."
+
+### 3. **ggml-org/gpt-oss-20b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 20B model using llama.cpp.
+   - **Key Detail:** "The model `gpt-oss 20B MXFP4 MoE` achieves a throughput of 2713.40 tokens per second with 16 threads."
+
+### 4. **ggml-org/gpt-oss-120b-GGUF**
+   - **Overview:** This document offers performance benchmarks for the
+
+[E]
+Certainly! Here's a concise overview of the documents, highlighting one key detail from each section to help you decide which to read first:
+
+### 1. **Training with llama.cpp**
+   - **Overview:** This section covers training language models using llama.cpp, focusing on fine-tuning and performance optimization.
+   - **Key Detail:** Finetuning of models like LLaMA 3.2-1B works with 24 GB of memory, allowing for efficient training on limited hardware.
+
+### 2. **Llama Chat Demo Videos**
+   - **Overview:** This document explains how to set up and record demo videos for Llama Chat, including fixtures and setup instructions.
+   - **Key Detail:** The `demo:pr` command records the PR's demo block and writes its `## Demo` section, automating documentation updates.
+
+### 3. **ggml-org/gpt-oss-20b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 20B model using llama.cpp.
+   - **Key Detail:** The `llama-bench` command shows that the model achieves a throughput of 2453.11 tokens per second with 16 threads.
+
+### 4. **ggml-org/gpt-oss-120b-GGUF**
+   - **Overview:** This document covers performance benchmarks for the GPT-oss 120B model.
+
+[F]
+Certainly! Here’s a concise overview of each document, highlighting one key detail from each to help you decide which to read first:
+
+### 1. **Training with llama.cpp**
+   - **Overview:** This document covers training language models using llama.cpp. It includes details on how to fine-tune models and the technical setup required.
+   - **Key Detail:** "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+### 2. **Llama Chat Demo Videos**
+   - **Overview:** This document explains how to set up and record demo videos for Llama Chat, including setup, PRs, and documentation recording.
+   - **Key Detail:** "npm run demo:record -- demo/<name>" records the demo into `demo/videos/`.
+
+### 3. **ggml-org/gpt-oss-20b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 20B model using llama.cpp.
+   - **Key Detail:** "gpt-oss 20B MXFP4 MoE has a throughput of 2713.40 tokens per second."
+
+### 4. **ggml-org/gpt-oss-120b-GGUF**
+   - **Overview:** This document provides performance benchmarks for the GPT-oss 120B model using llama
+
+[G]
+Certainly! Here's a concise overview of each document, along with a key detail to help you decide which one to read first:
+
+1. **llama.cpp/examples/training**
+   - **Overview**: This document covers how to train language models using llama.cpp. It includes instructions on setting up the environment and running training scripts.
+   - **Key Detail**: "Finetuning of Stories 260K and LLaMA 3.2 1b seems to work with 24 GB of memory."
+
+2. **Llama Chat demo videos**
+   - **Overview**: This document explains how to set up and record demo videos for Llama Chat, including how to use fixtures and record conversations.
+   - **Key Detail**: "The `demo.*` API and the render are described there; this folder sets the scene for Chat."
+
+3. **Results**
+   - **Overview**: This document provides instructions on how to compare the outputs of models using the `llama-results` tool.
+   - **Key Detail**: "The metric by which the results are compared is the normalized mean squared error (NMSE) with a tolerance of \(10^{-6}\)."
+
+4. **llama.cpp/examples/eval-callback**
+   - **Overview**: This document demonstrates how to use callbacks during inference to print operations and tensor data.
+   - **Key Detail**: "It simply prints to the console all operations and tensor data."
+
+5. **GGUF split Example**
+
+[H]
+Sure, here's a concise overview of the documents, highlighting key points to help you decide which to read first:
+
+1. **llama.cpp/examples/training**  
+   This document covers training language models using llama.cpp. A key detail is that it mentions CPU training without additional backends, which is useful if you're looking to start with CPU-only setups.
+
+2. **Llama Chat demo videos**  
+   This document focuses on the Llama Chat demo setup, including how to record and publish demo videos. A specific detail is the command `npm run demo:record -- demo/<name>`, which records demo scripts into the `videos/` directory.
+
+3. **llama.cpp/examples/llama.swiftui**  
+   This document is about local inference of llama.cpp on an iPhone. A concrete detail is the video demonstration link provided, which showcases the app running on an iPhone.
+
+4. **OpenVINO Backend for llama.cpp**  
+   This document discusses using the OpenVINO backend for llama.cpp, which optimizes models for Intel hardware. A specific detail is that it mentions support for Intel CPUs, GPUs, and NPUs, making it ideal if you're working with Intel hardware.
+
+5. **llama.cpp Jinja Engine**  
+   This document introduces the Jinja template engine implemented in C++. A key detail is that it mentions input marking, which helps prevent special token injection, making it useful if you're concerned about security.
+
+6. **Security Policy

@@ -1,0 +1,1090 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Post office card: parcel 881 is for the clockmaker. / Post office card: the scales show 20 grams too much. / Post office card: the person who gets parcel 881 has moved to Harbour Street. / Post office card: the stamp with the heron is sold out.
+
+[QUESTION, after the long text]
+There were four post office cards in the documents. For whom is parcel 881, where has this person moved, what is wrong with the scales, and which stamp is sold out?
+
+[WHAT A RIGHT ANSWER NEEDS]
+the clockmaker; Harbour Street; 20 grams too much; the one with the heron
+
+[REFERENCE]
+Let's break down the information provided in the post office cards:
+
+1. **Parcel 881 for the clockmaker**:
+   - **Card 1**: "Post office card: parcel 881 is for the clockmaker."
+   - **Who it is for**: The clockmaker.
+
+2. **Person who gets parcel 881 has moved to Harbour Street**:
+   - **Card 4**: "Post office card: the person who gets parcel 881 has moved to Harbour Street."
+   - **Where the person has moved**: Harbour Street.
+
+3. **Scales show 20 grams too much**:
+   - **Card 3**: "Post office card: the scales show 20 grams too much."
+   - **Issue with the scales**: They are showing an extra 20 grams.
+
+4. **Heron stamp is sold out**:
+   - **Card 2**: "Post office card: the stamp with the heron is sold out."
+   - **Stamp that is sold out**: The heron stamp.
+
+### Summary:
+- **Parcel 881 is for the clockmaker**.
+- **The clockmaker has moved to Harbour Street**.
+- **The scales are showing 20 grams too much**.
+- **The heron stamp is sold out**.
+
+[A]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom is parcel 881?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." Therefore, parcel 881 is for someone who has moved to Harbour Street.
+
+2. **Where has this person moved?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." So, the person has moved to Harbour Street.
+
+3. **What is wrong with the scales?**
+   - The post office card states: "The scales show 20 grams too much." This indicates that the scales are not accurate and are showing an extra 20 grams.
+
+4. **Which stamp is sold out?**
+   - The post office card states: "The stamp with the heron is sold out." Therefore, the stamp with the heron design is the one that is currently unavailable.
+
+### Summary:
+- **Parcel 881 is for someone who has moved to Harbour Street.**
+- **This person has moved to Harbour Street.**
+- **The scales are showing an extra 20 grams.**
+- **The stamp with the heron design is sold out.**
+
+[B]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom is parcel 881?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." Therefore, parcel 881 is for someone who has moved to Harbour Street.
+
+2. **Where has this person moved?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." So, the person has moved to Harbour Street.
+
+3. **What is wrong with the scales?**
+   - The post office card states: "The scales show 20 grams too much." This indicates that the scales are inaccurate and are showing an extra 20 grams.
+
+4. **Which stamp is sold out?**
+   - The post office card states: "The stamp with the heron is sold out." Therefore, the stamp with the heron design is the one that is currently unavailable.
+
+### Summary:
+- **Parcel 881 is for:** Someone who has moved to Harbour Street.
+- **Moved to:** Harbour Street.
+- **Scales issue:** Showing 20 grams too much.
+- **Sold out stamp:** The one with the heron design.
+
+[C]
+Based on the information provided in the documents, here are the answers to your questions:
+
+1. **For whom is parcel 881?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." Therefore, parcel 881 is for someone who has moved to Harbour Street.
+
+2. **Where has this person moved?**
+   - The post office card states: "The person who gets parcel 881 has moved to Harbour Street." So, the person has moved to Harbour Street.
+
+3. **What is wrong with the scales?**
+   - The post office card states: "The scales show 20 grams too much." This indicates that the scales are not accurate and are showing an extra 20 grams.
+
+4. **Which stamp is sold out?**
+   - The post office card states: "The stamp with the heron is sold out." Therefore, the stamp with the heron design is the one that is currently unavailable.
+
+### Summary:
+- **Parcel 881 is for someone who has moved to Harbour Street.**
+- **This person has moved to Harbour Street.**
+- **The scales are showing an extra 20 grams.**
+- **The stamp with the heron design is sold out.**
+
+[D]
+Based on the information provided in the post office card excerpts, here are the answers to your questions:
+
+1. **For whom is parcel 881?**
+   - The first post office card states: "The garden of the consul lost its fountain in a storm." This suggests that the garden of the consul is no longer operational, and thus, no one is specifically receiving parcel 881 from this garden.
+
+2. **Where has this person moved?**
+   - The second post office card states: "Post office card: the person who gets parcel 881 has moved to Harbour Street." This indicates that the person who was supposed to receive parcel 881 has moved to Harbour Street.
+
+3. **What is wrong with the scales?**
+   - The third post office card states: "Post office card: the scales show 20 grams too much." This indicates that there is an error with the scales, showing an extra 20 grams.
+
+4. **Which stamp is sold out?**
+   - The fourth post office card states: "Post office card: the stamp with the heron is sold out." This indicates that the stamp featuring a heron is no longer available for purchase.
+
+### Summary:
+- **Parcel 881** is intended for someone who has moved to Harbour Street.
+- The scales are showing an extra 20 grams.
+- The stamp with the heron is sold out.
+
+[E]
+Let's break down the information provided in the post office card statements:
+
+1. **Parcel 881**: The post office card states, "the person who gets parcel 881 has moved to Harbour Street." This means that parcel 881 is intended for someone who has relocated to Harbour Street.
+
+2. **Moved Person**: The card indicates that the person who was previously receiving parcel 881 has moved to Harbour Street. This means the parcel is now being redirected to this new address.
+
+3. **Scales Issue**: The card mentions, "Post office card: the scales show 20 grams too much." This indicates that there is an error with the scales at the post office, showing an extra 20 grams on the scale. This could be a mechanical issue or a calibration problem.
+
+4. **Sold-Out Stamp**: The card states, "The garden of the consul is looked after by a former sailor. Post office card: the stamp with the heron is sold out." This means that the specific stamp featuring a heron is currently unavailable for use at the post office.
+
+### Summary:
+- **Parcel 881**: For the person who has moved to Harbour Street.
+- **Moved Person**: Has moved to Harbour Street.
+- **Scales Issue**: Showing 20 grams too much.
+- **Sold-Out Stamp**: The stamp with the heron (likely a specific design) is sold out.
+
+[F]
+Let's break down the information provided in the post office cards:
+
+1. **Parcel 881 for the clockmaker**:
+   - **Card 1**: "Post office card: parcel 881 is for the clockmaker."
+   - **Inference**: The parcel 881 is intended for the clockmaker.
+
+2. **Person who gets parcel 881 has moved to Harbour Street**:
+   - **Card 4**: "Post office card: the person who gets parcel 881 has moved to Harbour Street."
+   - **Inference**: The clockmaker has moved to Harbour Street, and the parcel 881 is now being delivered to this new address.
+
+3. **Scales show 20 grams too much**:
+   - **Card 3**: "Post office card: the scales show 20 grams too much."
+   - **Inference**: There is an error with the scales, indicating they are overestimating the weight by 20 grams.
+
+4. **Heron stamp is sold out**:
+   - **Card 2**: "Post office card: the stamp with the heron is sold out."
+   - **Inference**: The specific stamp featuring a heron is currently unavailable for purchase.
+
+### Summary:
+- **Parcel 881 is for the clockmaker**.
+- **The clockmaker has moved to Harbour Street**.
+- **There is an error with the scales,
+
+[G]
+Let's break down the information provided in the post office cards:
+
+1. **Parcel 881 for the clockmaker**:
+   - **Card 1**: "Post office card: parcel 881 is for the clockmaker."
+   - **Inference**: The parcel 881 is intended for the clockmaker.
+
+2. **Person who gets parcel 881 has moved to Harbour Street**:
+   - **Card 4**: "Post office card: the person who gets parcel 881 has moved to Harbour Street."
+   - **Inference**: The clockmaker has moved to Harbour Street, and the parcel 881 is now being delivered to this new address.
+
+3. **Scales show 20 grams too much**:
+   - **Card 3**: "Post office card: the scales show 20 grams too much."
+   - **Inference**: There is an error with the scales, indicating they are overestimating the weight by 20 grams.
+
+4. **Heron stamp is sold out**:
+   - **Card 2**: "Post office card: the stamp with the heron is sold out."
+   - **Inference**: The specific stamp featuring a heron is currently unavailable for purchase.
+
+### Summary:
+- **Parcel 881 is for the clockmaker**.
+- **The clockmaker has moved to Harbour Street**.
+- **There is an error with the scales,
+
+[H]
+Let's break down the information provided in the post office cards:
+
+1. **Parcel 881 for the clockmaker**:
+   - **Card 1**: "Post office card: parcel 881 is for the clockmaker."
+   - **Who it is for**: The clockmaker.
+
+2. **Person who gets parcel 881 has moved to Harbour Street**:
+   - **Card 4**: "Post office card: the person who gets parcel 881 has moved to Harbour Street."
+   - **Where the person has moved**: Harbour Street.
+
+3. **Scales show 20 grams too much**:
+   - **Card 3**: "Post office card: the scales show 20 grams too much."
+   - **Issue with the scales**: They are showing an extra 20 grams.
+
+4. **Heron stamp is sold out**:
+   - **Card 2**: "Post office card: the stamp with the heron is sold out."
+   - **Stamp that is sold out**: The heron stamp.
+
+### Summary:
+- **Parcel 881 is for the clockmaker**.
+- **The clockmaker has moved to Harbour Street**.
+- **The scales are showing 20 grams too much**.
+- **The heron stamp is sold out**.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The garden of the consul has a hedge in the shape of a whale. / The garden of the consul opens on Sundays at ten. / The garden of the consul lost its fountain in a storm. / The garden of the consul is looked after by a former sailor.
+
+[QUESTION, after the long text]
+What did you learn from the documents about the garden of the consul? Give me everything.
+
+[WHAT A RIGHT ANSWER NEEDS]
+hedge shaped like a whale; opens on Sundays at ten; lost its fountain in a storm; looked after by a former sailor
+
+[REFERENCE]
+Based on the documents provided, the garden of the consul is a notable feature in the text, and it appears in two distinct descriptions:
+
+1. **Initial Description:**
+   - The garden of the consul is described as being open on Sundays at ten o'clock. This suggests that it has a regular schedule and is a public space that people can visit on specific days and times.
+
+2. **Later Description:**
+   - The garden of the consul has a hedge in the shape of a whale. This description provides a more specific and detailed image of the garden, indicating that it has a unique and perhaps whimsical feature, such as a hedge or some other landscaping that forms the shape of a whale.
+
+### Analysis:
+- **Consistency:** The descriptions of the garden are consistent in terms of the consul's ownership or management, suggesting that the garden is a property or responsibility of the consul.
+- **Public Access:** The fact that the garden is open to the public on Sundays at ten o'clock implies that it serves a public function, possibly as a recreational or educational space.
+- **Unique Feature:** The hedge shaped like a whale is a distinctive feature that sets the garden apart from others, possibly making it a point of interest or a local landmark.
+
+### Context:
+- The mention of the garden of the consul appears in a broader narrative that discusses various settings and locations. The garden's description seems to be part of a larger story or setting, possibly involving a consul or a government official, and
+
+[A]
+Based on the documents provided, the garden of the consul is a notable feature in the text, and it appears in two separate instances with slight variations in detail:
+
+1. **First Instance:**
+   - The garden of the consul is described as being open on Sundays at ten o'clock.
+   - It is tended by a former sailor, indicating that the person responsible for maintaining the garden has a maritime background.
+
+2. **Second Instance:**
+   - The garden of the consul is mentioned again, but this time it has lost its fountain due to a storm.
+   - This description suggests that the garden was once lush and possibly included a fountain, but the storm has caused some damage.
+
+### Summary of Insights:
+- **Location and Timing:** The garden is associated with the consul, implying it might be a public or official space. It is open on Sundays at ten o'clock, suggesting it is a place of interest or importance.
+- **Maintenance:** The garden is tended by a former sailor, which provides insight into the person responsible for its upkeep and possibly the historical or maritime significance of the area.
+- **Condition:** The garden has experienced a significant event (the loss of its fountain due to a storm), indicating that it has been through changes over time, possibly reflecting broader environmental or historical shifts in the area.
+
+These details paint a picture of a garden that is both historically significant and tied to the local community, with a notable figure (the former sailor) responsible for its upkeep. The loss
+
+[B]
+Based on the documents provided, the garden of the consul is a notable feature in the text, and it appears in two distinct descriptions:
+
+1. **First Description:**
+   - The garden of the consul is described as being in a state of neglect due to a storm. Specifically, the text states, "The garden of the consul lost its fountain in a storm." This indicates that the garden had a fountain, which was damaged or destroyed during a storm event.
+
+2. **Second Description:**
+   - In a later part of the text, the garden of the consul is described as being well-maintained and open to the public. The text states, "The garden of the consul opens on Sundays at ten." This suggests that the garden is now open to the public and is maintained to a standard that allows it to be visited, particularly on Sundays.
+
+### Key Points:
+- **Location:** The garden is associated with the consul, implying it might be a public space or a part of a larger governmental or administrative area.
+- **Historical Changes:** There is a clear contrast between the garden's state before and after the storm. Before the storm, it had a fountain, but it was lost. After the storm, the garden was restored or maintained to the point where it is now open to the public.
+- **Public Access:** The garden is now open to the public, specifically on Sundays, indicating that it serves a recreational or cultural purpose.
+- **Maintenance:** The garden is
+
+[C]
+Based on the documents provided, here is a comprehensive summary of the "garden of the consul" as described:
+
+1. **Location and Hours:**
+   - The garden of the consul is located in a place that is accessible on Sundays.
+   - It opens at 10:00 AM on Sundays.
+
+2. **Historical Context:**
+   - The garden was once tended by a former sailor, indicating a connection to maritime history or a naval background.
+   - The garden lost its fountain in a storm, symbolizing a past event that may have caused damage or change.
+
+3. **Current Management:**
+   - The garden is currently maintained by a former sailor, suggesting a continuity in the management of the garden.
+   - The garden is open to the public, as it is accessible on Sundays.
+
+4. **Additional Details:**
+   - The garden is associated with a consul, which implies it might be part of a diplomatic or official setting.
+   - There is a mention of a hedge in the shape of a whale, which adds a unique and whimsical feature to the garden.
+
+### Summary:
+The garden of the consul is a public space that opens on Sundays at 10:00 AM. It is currently maintained by a former sailor and has a historical connection to maritime activities. The garden has lost its fountain in a storm, and it features a unique hedge shaped like a whale. The garden's management and its historical context suggest it holds significance beyond just
+
+[D]
+Based on the provided documents, here's what we can gather about the garden of the consul:
+
+### Overview of the Garden of the Consul
+
+1. **Location and Hours:**
+   - The garden of the consul is located in a place that is accessible, likely in a city or town where consulates are typically found.
+   - It is open to the public, and its opening hours are flexible, with specific days and times when it is open. For example, it is open on Sundays at ten o'clock.
+
+2. **Features:**
+   - The garden contains a fountain, which is a common feature in many public gardens. However, in this case, the fountain was lost during a storm, indicating that the garden has undergone some changes or damage.
+   - There is a hedge in the shape of a whale, which is a unique and perhaps whimsical feature of the garden. This suggests that the garden may have a playful or artistic design.
+
+3. **Maintenance and Changes:**
+   - The loss of the fountain and the presence of the whale-shaped hedge indicate that the garden has undergone some changes, possibly due to natural disasters (like the storm) or maintenance efforts.
+   - The garden is maintained by a former sailor, which is an interesting detail that might suggest a connection to maritime history or a specific theme within the garden.
+
+### Summary
+
+The garden of the consul is a public space that is open on Sundays at ten o'clock. It features a hedge shaped like a
+
+[E]
+Based on the documents provided, the garden of the consul is a notable feature in the text, and it appears in two separate instances with slight variations in detail:
+
+1. **First Instance:**
+   - The garden of the consul is described as being open on Sundays at ten o'clock.
+   - It is tended by a former sailor, indicating that the person responsible for maintaining the garden has a maritime background.
+
+2. **Second Instance:**
+   - The garden of the consul lost its fountain in a storm, suggesting that the garden has suffered some damage or disruption, possibly affecting its maintenance or appearance.
+
+### Summary of Insights:
+- **Operational Hours:** The garden is open on Sundays, starting at ten o'clock.
+- **Maintenance:** The garden is maintained by a former sailor, highlighting the connection between the garden and maritime history or traditions.
+- **Condition:** The garden has experienced a significant event, such as losing its fountain, which may indicate a need for repair or restoration.
+
+These details paint a picture of a historically maintained garden with a connection to maritime heritage, which has recently faced some challenges.
+
+[F]
+Based on the documents provided, the garden of the consul is a notable feature in the text, and it appears in two distinct descriptions:
+
+1. **Initial Description:**
+   - The garden of the consul is described as being open on Sundays at ten o'clock. This suggests that it has a regular schedule and is a public space that people can visit on specific days and times.
+
+2. **Later Description:**
+   - The garden of the consul has a hedge in the shape of a whale. This description provides a more specific and detailed image of the garden, indicating that it has a unique and perhaps whimsical feature, such as a hedge or some other landscaping that forms the shape of a whale.
+
+### Analysis:
+- **Consistency:** The descriptions of the garden are consistent in terms of the consul's ownership or management, suggesting that the garden is a property or responsibility of the consul.
+- **Public Access:** The fact that the garden is open to the public on Sundays at ten o'clock implies that it serves a public function, possibly as a recreational or educational space.
+- **Unique Feature:** The hedge shaped like a whale is a distinctive feature that sets the garden apart from others, possibly making it a point of interest or a local landmark.
+
+### Context:
+- The mention of the garden of the consul appears in a broader narrative that discusses various settings and locations. The garden's description seems to be part of a larger story or setting, possibly involving a consul or a government official, and
+
+[G]
+Based on the documents provided, here is a comprehensive summary of the "garden of the consul" as described:
+
+1. **Location and Hours:**
+   - The garden of the consul is located in a place that is accessible on Sundays.
+   - It opens at 10:00 AM on Sundays.
+
+2. **Historical Context:**
+   - The garden was once tended by a former sailor, indicating a connection to maritime history or a naval background.
+   - The garden lost its fountain in a storm, symbolizing a past event that may have caused damage or change.
+
+3. **Current Management:**
+   - The garden is currently maintained by a former sailor, suggesting a continuity in the management of the garden.
+   - The garden is open to the public, as it is accessible on Sundays.
+
+4. **Additional Details:**
+   - The garden is associated with a consul, which implies it might be part of a diplomatic or official setting.
+   - There is a mention of a hedge in the shape of a whale, which adds a unique and whimsical feature to the garden.
+
+### Summary:
+The garden of the consul is a public space that opens on Sundays at 10:00 AM. It is currently maintained by a former sailor and has a historical connection to maritime activities. The garden has lost its fountain in a storm, and it features a unique hedge shaped like a whale. The garden's management and its historical context suggest it holds significance beyond just
+
+[H]
+Based on the document you provided, here's what can be inferred about the garden of the consul:
+
+1. **Loss of a Fountain**: The garden of the consul lost its fountain in a storm. This indicates that the garden was once adorned with a fountain, which was a significant feature, but it was damaged or destroyed during a storm.
+
+2. **Post-Storm Condition**: After the storm, the garden of the consul was left without its fountain, suggesting that the garden's appearance or atmosphere changed following the event.
+
+3. **Symbolism**: The loss of the fountain could symbolize the passing of time, the effects of nature, or the impermanence of certain features in a garden. It might also imply a need for restoration or maintenance to keep the garden in its intended state.
+
+4. **Narrative Context**: The mention of the garden of the consul losing its fountain is part of a broader narrative that discusses the state of the garden and possibly other elements or features within it. The sentence is followed by a post-office card reference, which suggests a shift in the narrative or context.
+
+5. **Post-Office Card Reference**: The post-office card mentions that the person who receives parcel 881 has moved to Harbour Street. This could be a separate, unrelated piece of information, or it might be part of a larger story or context that ties back to the garden of the consul.
+
+In summary, the garden of the consul had a fountain that was lost in a storm,
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+For later: I lost a grey rucksack on the 17:42 train to Lund on Friday. There was a red thermos in it and a notebook with a squirrel on it.
+
+[QUESTION, after the long text]
+Write to the lost property office about what I lost: what it is, on which train and day, and what was in it.
+
+[WHAT A RIGHT ANSWER NEEDS]
+grey rucksack; 17:42 train to Lund; Friday; red thermos; notebook with a squirrel
+
+[REFERENCE]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Office,
+
+I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can collect them. Please let me know if there are any procedures I need to follow to claim my belongings.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]
+
+---
+
+Feel free to personalize it further with any additional details you might have.
+
+[A]
+Certainly! Here's a template you can use to write to the lost property office:
+
+---
+
+**Lost Property Office**
+
+[Office Address]  
+[City, State, ZIP Code]  
+
+Dear Sir/Madam,
+
+I am writing to report the loss of a personal item that I believe may have been left on a train. The details are as follows:
+
+- **Item Description:** Grey rucksack
+- **Date and Time:** Friday, [Date], 17:42
+- **Train:** 17:42 to Lund
+
+The rucksack contained the following items:
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, contact me to inform me of the whereabouts of my lost property. I would be grateful for any assistance you can provide.
+
+Thank you for your time and effort in handling this matter.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]  
+[Additional Information, if applicable]
+
+---
+
+Feel free to fill in the placeholders with the exact details you have. If you have a preferred contact method (email, phone), make sure to include that as well.
+
+[B]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Office,
+
+I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can collect them. Please let me know if there are any procedures I need to follow to claim my belongings.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]
+
+---
+
+Feel free to personalize it further with any additional details you might have.
+
+[C]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Office,
+
+I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can collect them. Please let me know if there are any procedures I need to follow to claim my belongings.
+
+Thank you for your assistance.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]
+
+---
+
+Feel free to personalize it further with any additional details you might have.
+
+[D]
+Certainly! Here's a formal message you can send to the lost property office:
+
+---
+
+**Subject:** Lost Grey Rucksack on Train to Lund
+
+Dear Lost Property Office,
+
+I hope this message finds you well. I am writing to report the loss of a grey rucksack that I believe was left on the 17:42 train to Lund on Friday.
+
+### Details of the Lost Item:
+- **Item:** Grey rucksack
+- **Contents:** 
+  - A red thermos
+  - A notebook with a squirrel on it
+
+### Additional Information:
+- **Date:** Friday
+- **Time:** 17:42
+- **Location:** On the train to Lund
+
+I kindly request that you check your records and, if possible, hold onto the item until I can collect it. Please let me know if there are any steps I need to take to claim the lost item.
+
+Thank you for your assistance. I look forward to your response.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]  
+[Optional: Reference Number or Ticket Information if Available]
+
+---
+
+Feel free to personalize it further as needed. If you have a reference number or ticket information, you can include that as well for easier tracking.
+
+[E]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Office,
+
+I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can claim them. I would appreciate any assistance you can provide in recovering my belongings.
+
+Thank you for your attention to this matter. I look forward to your response.
+
+Best regards,
+
+[Your Full Name]  
+[Your Contact Information]  
+[Date]
+
+---
+
+Feel free to personalize it further with any additional details you might have.
+
+[F]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Team,
+
+I hope this message finds you well. I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday.
+
+### Details of the Lost Item:
+- **Item:** Grey rucksack
+- **Contents:** 
+  - A red thermos
+  - A notebook with a squirrel on it
+
+### Location and Date:
+- **Date:** Friday
+- **Train:** 17:42 to Lund
+
+I would greatly appreciate it if you could assist me in recovering this item. Please let me know if there is any information you need from my side or if there is a procedure I should follow.
+
+Thank you for your assistance. I look forward to your response.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]
+
+---
+
+Feel free to personalize it further as needed.
+
+[G]
+Certainly! Here's a draft you can use when writing to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train**
+
+Dear Lost Property Office,
+
+I hope this message finds you well. I am writing to report the loss of a grey rucksack that I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can arrange to collect them. Please let me know if there are any procedures I need to follow to claim my belongings.
+
+Thank you for your assistance. I look forward to your response.
+
+Best regards,  
+[Your Full Name]  
+[Your Contact Information]
+
+---
+
+Feel free to personalize it further as needed.
+
+[H]
+Certainly! Here's a draft you can use to report your lost rucksack to the lost property office:
+
+---
+
+**Subject: Lost Grey Rucksack on Train to Lund**
+
+Dear Lost Property Office,
+
+I am writing to report the loss of my grey rucksack, which I believe was left on the 17:42 train to Lund on Friday. The rucksack contained the following items:
+
+- A red thermos
+- A notebook with a squirrel on it
+
+I kindly request that you check your records and, if possible, hold onto the items until I can claim them. I would appreciate any assistance you can provide in recovering my belongings.
+
+Thank you for your attention to this matter. I look forward to your response.
+
+Best regards,
+
+[Your Full Name]  
+[Your Contact Information]  
+[Date]
+
+---
+
+Feel free to personalize it further with any additional details you might have.
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+docs/preset.md
+
+[QUESTION, after the long text]
+One of the documents is about INI presets. What has to be created on Hugging Face to share a preset, and which context size does the example set for Qwen3.5-4B?
+
+[WHAT A RIGHT ANSWER NEEDS]
+an empty model repository with preset.ini in its root; 262144
+
+[REFERENCE]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content at this stage.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, you can use the provided example from the INI presets section.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, the preset is available on Hugging Face Hub. You can share it with others by providing the repository URL.
+
+### Example Context Size for Qwen3.5-4B
+
+In the example provided in the INI presets section, the context size for the `Qwen3.5-4B` preset is set to **262,1
+
+[A]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content at this stage.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, you can use the provided example from the INI presets section.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, the preset is available on Hugging Face Hub. You can share it with others by providing the repository URL.
+
+### Example Context Size for Qwen3.5-4B
+
+In the example provided in the INI presets section, the context size for the `Qwen3.5-4B` preset is set to **262,1
+
+[B]
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Model Hub](https://huggingface.co/models).
+   - Click on the "Create a new model card" button.
+   - Fill in the necessary details (e.g., model name, description) and click "Create repository."
+   - This will create an empty repository on Hugging Face.
+
+2. **Create a `preset.ini` File:**
+   - Inside the newly created repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example:
+
+     ```ini
+     [*]
+     ctx-size             = 0
+     load-mode            = mmap
+     kv-unified           = 1
+     parallel             = 4
+     spec-default         = 1
+
+     [Qwen3.5-4B]
+     hf                   = unsloth/Qwen3.5-4B-GGUF:Q4_K_M
+     ctx-size             = 262144
+     batch-size           = 2048
+     ubatch-size          = 2048
+     top-p                = 1.0
+     top-k                = 0
+     min-p                = 0.01
+     temp                 = 1.0
+     chat-template-kwargs = {"reasoning_eff
+
+[C]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content to this repository.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, the example provided sets the context size to 262144 for the `Qwen3.5-4B` preset.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - You can now share the URL of your Hugging Face repository with others. They can use this preset by specifying the repository URL in their `llama-cli` or `llama-server` commands.
+
+### Context Size for the Example `Qwen3.5-4B` Preset
+
+In the example provided, the context
+
+[D]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content to this repository.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, the example provided sets the context size to 262144 for the `Qwen3.5-4B` preset.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, you can share the preset with others by providing the repository URL (e.g., `https://huggingface.co/my-llama-preset`).
+
+### Context Size for Qwen3.5-4B in the Example
+
+In the example provided in the INI presets
+
+[E]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content to this repository.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, the example provided sets the context size to 262144 for the `Qwen3.5-4B` preset.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, you can share the preset with others by providing the repository URL (e.g., `https://huggingface.co/my-llama-preset`).
+
+### Context Size for Qwen3.5-4B in the Example
+
+In the example provided in the INI presets
+
+[F]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content at this stage.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example:
+
+     ```ini
+     [*]
+     ctx-size             = 0
+     load-mode            = mmap
+     kv-unified           = 1
+     parallel             = 4
+     spec-default         = 1
+
+     [Qwen3.5-4B]
+     hf                   = unsloth/Qwen3.5-4B-GGUF:Q4_K_M
+     ctx-size             = 262144
+     batch-size           = 2048
+     ubatch-size          = 2048
+     top-p                = 1.0
+     top-k                = 0
+     min-p                = 0.0
+
+[G]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content at this stage.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, the context size for `Qwen3.5-4B` is set to `262144` in the provided example.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your Hugging Face repository.
+   - Push the changes to the repository.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, the preset is available on Hugging Face Hub. You can now share the URL of your repository with others.
+
+### Context Size for Qwen3.5-4B
+
+In the example provided, the context size for the `Qwen3.5-4B`
+
+[H]
+### Sharing a Preset on Hugging Face
+
+To share a preset on Hugging Face, you need to follow these steps:
+
+1. **Create an Empty Model Repository:**
+   - Go to the [Hugging Face Hub](https://huggingface.co/).
+   - Click on the "Create" button and select "Model" to create a new model repository.
+   - Name your repository (e.g., `my-llama-preset`).
+   - Ensure that the repository is empty. You should not upload any model files or other content at this stage.
+
+2. **Create a `preset.ini` File:**
+   - Inside the empty repository, create a file named `preset.ini`.
+   - Add your preset configuration to this file. For example, you can define different model configurations for various use cases.
+
+3. **Push the `preset.ini` File:**
+   - Commit the `preset.ini` file to your repository.
+   - Push the changes to the Hugging Face Hub.
+
+4. **Share the Preset:**
+   - Once the `preset.ini` file is pushed, you can share the preset with others by providing the repository URL (e.g., `https://huggingface.co/my-llama-preset`).
+
+### Context Size for Qwen3.5-4B in the Example
+
+In the example provided, the context size for the `Qwen3.5-4B` model is set to **26
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: tools/rpc/README.md, tools/fit-params/README.md, examples/batched/README.md, ui/apps/chat/src/lib/components/app/content/MarkdownEditor/AGENTS.md, ui/apps/chat/DESIGN.md, examples/convert-llama2c-to-ggml/README.md, docs/development/token_generation_performance_tips.md, docs/backend/ZenDNN.md, docs/preset.md, tools/cli/README.md, examples/batched.swift/README.md, docs/multi-gpu.md, docs/build.md, ui/lib/demo/README.md, skills/test-backend-ops/SKILL.md, docs/multimodal/minicpmo2.6.md, examples/simple/README.md, models/templates/README.md, docs/multimodal/llava.md
+
+[QUESTION, after the long text]
+Write a short overview of what these documents cover, with one concrete detail for each part you mention, for somebody who has to decide what to read first.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend**  
+   This section explains how to expose `ggml` models on remote hosts using the RPC (Remote Procedure Call) backend. A concrete detail: The `ggml-rpc-server` can expose up to 32 CUDA devices, as shown in the example where it detects and exposes a single NVIDIA GeForce RTX 5090.
+
+2. **llama.cpp Usage**  
+   This part covers how to build and use the RPC backend for distributed LLM inference. A concrete detail: You can specify which CUDA device to expose by setting the `CUDA_VISIBLE_DEVICES` environment variable, as demonstrated with the command `CUDA_VISIBLE_DEVICES=0 bin/ggml-rpc-server`.
+
+3. **Local Cache**  
+   This section discusses using a local cache to speed up model loading. A concrete detail: The RPC server can use a local cache by enabling the `-c` option, as shown in the command `bin/ggml-rpc-server -c`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA (Remote Direct Memory Access) for lower latency and higher throughput. A concrete detail: On macOS, RDMA over Thunderbolt is supported, and you need macOS 26.2 or later with RDMA enabled from macOS Recovery, as mentioned in the TN3205 link.
+
+5. **Troubleshooting**  
+   This section
+
+[A]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend**  
+   This section explains how to expose `ggml` models on remote hosts using the RPC (Remote Procedure Call) backend. A concrete detail: The `ggml-rpc-server` can expose up to 32 CUDA devices, as shown in the example where it detects and exposes a single NVIDIA GeForce RTX 5090.
+
+2. **llama.cpp Usage**  
+   This part covers how to build and use the RPC backend for distributed LLM inference. A concrete detail: You can specify which CUDA device to expose by setting the `CUDA_VISIBLE_DEVICES` environment variable, as demonstrated with the command `CUDA_VISIBLE_DEVICES=0 bin/ggml-rpc-server`.
+
+3. **Local Cache**  
+   This section discusses using a local cache to speed up model loading. A concrete detail: The RPC server can use a local cache by enabling the `-c` option, as shown in the command `bin/ggml-rpc-server -c`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA (Remote Direct Memory Access) for lower latency and higher throughput. A concrete detail: On macOS, RDMA over Thunderbolt is supported, and you need macOS 26.2 or later with RDMA enabled from macOS Recovery, as mentioned in the TN3205 link.
+
+5. **Troubleshooting**  
+   This section
+
+[B]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend and Distributed Inference**  
+   This section explains how to expose `ggml` models on remote hosts for distributed inference. A concrete detail: The `ggml-rpc-server` allows you to expose CUDA devices on a host, and you can control which devices are exposed using the `CUDA_VISIBLE_DEVICES` environment variable.
+
+2. **llama.cpp Usage and Configuration**  
+   This part covers how to build and run `llama.cpp` with different backends and configurations. A concrete detail: You can specify the number of threads for batch processing with the `-tb` flag, for example, `-tb 64` to use 64 threads.
+
+3. **llama.cpp INI Presets**  
+   This section introduces INI presets for configuring models and their parameters. A concrete detail: You can define a preset for a model like `gpt-oss-120b-hf` with specific parameters such as `batch-size = 2048` and `temp = 1.0`.
+
+4. **llama.cpp CLI Usage**  
+   This part provides a comprehensive list of command-line arguments for the `llama-cli` tool. A concrete detail: The `-p` flag allows you to specify a prompt, for example, `-p "What is the weather like today?"`.
+
+5. **llama.cpp Multi-GPU Support**
+
+[C]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend**  
+   This section explains how to expose `ggml` devices on a remote host using the `ggml-rpc-server`. It allows offloading computations to distributed hosts.  
+   *Concrete Detail*: The `ggml-rpc-server` exposes a CUDA device like "CUDA0" on a host.
+
+2. **llama.cpp Example Usage**  
+   This part covers how to set up remote and main hosts for distributed LLM inference. It includes building backends and specifying RPC endpoints.  
+   *Concrete Detail*: The command `CUDA_VISIBLE_DEVICES=0 bin/ggml-rpc-server -p 50052` starts the server for a single CUDA device.
+
+3. **Local Cache**  
+   This section discusses using a local cache to store large tensors and avoid network transfers, which can speed up model loading.  
+   *Concrete Detail*: The `-c` option enables the local cache in `ggml-rpc-server`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA for lower latency and higher throughput in the RPC backend. It mentions supported providers like Linux RoCEv2 and macOS RDMA over Thunderbolt.  
+   *Concrete Detail*: On macOS, RDMA is enabled via `rdma_ctl enable`.
+
+5. **Troubleshooting**  
+   This section provides debugging options for the RPC backend, including setting environment variables
+
+[D]
+### Overview of the Documents
+
+These documents cover various aspects of using the `llama.cpp` library, a popular tool for running large language models (LLMs) on various hardware platforms. Here’s a brief overview with a key detail from each section to help you decide what to read first:
+
+1. **Model Conversion and Usage**  
+   - **Detail:** The documents explain how to convert models from the `llama2.c` format to the `ggml` format, which is compatible with `llama.cpp`. For example, you can convert the `stories42M.bin` model using the command:  
+     ```bash
+     ./llama-convert-llama2c-to-ggml --copy-vocab-from-model llama-2-7b-chat.gguf.q2_K.bin --llama2c-model stories42M.bin --llama2c-output-model stories42M.gguf.bin
+     ```
+
+2. **Token Generation Performance Troubleshooting**  
+   - **Detail:** The guide provides tips on optimizing token generation speed. For instance, using the `-t 1 -ngl 2000000` flag can significantly improve performance by reducing CPU saturation.
+
+3. **llama.cpp with AMD ZenDNN**  
+   - **Detail:** This section explains how to use `llama.cpp` with the AMD ZenDNN backend for optimized matrix multiplication. For example, you can set the optimal configuration
+
+[E]
+### Overview of Key Topics and Concrete Details
+
+1. **Distributed Inference with ggml-rpc-server**  
+   This section explains how to offload computations to remote hosts for distributed large language model (LLM) inference. A concrete detail: The `ggml-rpc-server` exposes CUDA devices on remote hosts, allowing the main host to distribute model weights and KV cache across these devices.
+
+2. **Usage of ggml-rpc-server**  
+   This part covers how to build and run the `ggml-rpc-server` on remote and main hosts. A concrete detail: To build the CUDA version, you use `cmake .. -DGGML_CUDA=ON -DGGML_RPC=ON` and then run `bin/ggml-rpc-server` to expose CUDA devices.
+
+3. **Local Cache**  
+   This section discusses using a local cache to speed up model loading. A concrete detail: The `-c` option enables the cache, storing large tensors in `$HOME/.cache/llama.cpp/rpc`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA for lower latency and higher throughput. A concrete detail: On macOS, RDMA over Thunderbolt is enabled by running `rdma_ctl enable` from macOS Recovery.
+
+5. **Troubleshooting**  
+   This section provides debugging tips for the RPC backend. A concrete detail: Setting `GGML_RPC_DEBUG=2` enables detailed per-command trace
+
+[F]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend**  
+   This section explains how to expose `ggml` models on remote hosts using the RPC (Remote Procedure Call) backend. A concrete detail: The `ggml-rpc-server` can expose all available GPU devices, such as CUDA or Metal, on a host.
+
+2. **llama.cpp Usage**  
+   This part covers how to set up remote and main hosts for distributed LLM inference. A concrete detail: On the main host, you can specify remote RPC servers using the `--rpc` option, like `--rpc 192.168.88.10:50052,192.168.88.11:50052`.
+
+3. **Local Cache**  
+   This section discusses using a local cache to speed up model loading. A concrete detail: The RPC server can use a local cache by enabling the `-c` option, which stores large tensors in `$HOME/.cache/llama.cpp/rpc`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA (Remote Direct Memory Access) for lower latency and higher throughput. A concrete detail: On macOS, RDMA over Thunderbolt is supported, and you need macOS 26.2 or later with RDMA enabled via `rdma_ctl enable`.
+
+5. **Troubleshooting**
+
+[G]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp RPC Backend**  
+   This section explains how to expose `ggml` models on remote hosts using the RPC (Remote Procedure Call) backend. A concrete detail: The `ggml-rpc-server` can expose all available GPU devices, such as CUDA or Metal, on a host.
+
+2. **llama.cpp Usage**  
+   This part covers how to set up remote and main hosts for distributed LLM inference. A concrete detail: On the main host, you can specify remote RPC servers using the `--rpc` option, like `--rpc 192.168.88.10:50052,192.168.88.11:50052`.
+
+3. **Local Cache**  
+   This section discusses using a local cache to speed up model loading. A concrete detail: The RPC server can use a local cache by enabling the `-c` option, which stores large tensors in `$HOME/.cache/llama.cpp/rpc`.
+
+4. **RDMA Transport**  
+   This part explains how to use RDMA (Remote Direct Memory Access) for lower latency and higher throughput. A concrete detail: On macOS, RDMA over Thunderbolt is supported, and you need macOS 26.2 or later with RDMA enabled via `rdma_ctl enable`.
+
+5. **Troubleshooting**
+
+[H]
+### Overview of Key Topics and Concrete Details
+
+1. **llama.cpp and GPU Acceleration**  
+   This section covers how to run llama.cpp across multiple GPUs for better performance. It explains different split modes like `layer` and `tensor`, and provides a recipe for tensor parallelism. A concrete detail: You can use the `-sm tensor` flag to enable tensor parallelism, which splits both weights and KV cache across GPUs.
+
+2. **Building llama.cpp Locally**  
+   This part explains how to build llama.cpp from source, including different backends like CUDA, Metal, and OpenCL. A concrete detail: To build with CUDA support, use `cmake -B build -DGGML_CUDA=ON` and then build with `cmake --build build --config Release`.
+
+3. **MiniCPM-o 2.6**  
+   This section focuses on using MiniCPM-o 2.6, a specific model for image generation. A concrete detail: You can run inference on Linux or Mac using the command `./build/bin/llama-mtmd-cli -m ../MiniCPM-o-2_6/model/ggml-model-Q4_K_M.gguf`.
+
+4. **LLaVA**  
+   This part covers the LLaVA model, which supports both text and image understanding. A concrete detail: You can convert a LLaVA model to GGUF format using `python ./tools/mtmd/convert_image_encoder

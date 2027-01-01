@@ -67,24 +67,27 @@ speed 30 word1024 2
 speed 30 all 2
 # the same without the card, on the processor of that computer, and whole tokens
 processor 1
+# do the newest words of a chat bring back what both methods together lost? first on texts where that was seen
+t120 1 word4096 b0.25w
+t60 2 word4096 b0.25w
 # three more texts per length, in the ways that matter
-t120 4 all exact,b0.25
-t120 4 word4096 follow,exact,b0.25
+t120 4 all exact,b0.25,b0.25w
+t120 4 word4096 follow,exact,b0.25,b0.25w
 t120 4 batch follow,exact
-t60 4 all exact,b0.25
-t60 4 word4096 follow,exact,b0.25
+t60 4 all exact,b0.25,b0.25w
+t60 4 word4096 follow,exact,b0.25,b0.25w
 t60 4 batch follow,exact
-t120 5 all exact,b0.25
-t120 5 word4096 follow,exact,b0.25
+t120 5 all exact,b0.25,b0.25w
+t120 5 word4096 follow,exact,b0.25,b0.25w
 t120 5 batch follow,exact
-t60 5 all exact,b0.25
-t60 5 word4096 follow,exact,b0.25
+t60 5 all exact,b0.25,b0.25w
+t60 5 word4096 follow,exact,b0.25,b0.25w
 t60 5 batch follow,exact
-t120 6 all exact,b0.25
-t120 6 word4096 follow,exact,b0.25
+t120 6 all exact,b0.25,b0.25w
+t120 6 word4096 follow,exact,b0.25,b0.25w
 t120 6 batch follow,exact
-t60 6 all exact,b0.25
-t60 6 word4096 follow,exact,b0.25
+t60 6 all exact,b0.25,b0.25w
+t60 6 word4096 follow,exact,b0.25,b0.25w
 t60 6 batch follow,exact
 processor 2
 # how text 0 looks in the quick measure

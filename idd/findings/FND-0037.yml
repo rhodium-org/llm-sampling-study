@@ -1,0 +1,25 @@
+uid: FND-0037
+type: finding
+status: proposed
+title: In texts of 60000 and 120000 tokens the rare words keep facts that random
+  blocks lose
+text: 'Three texts of each length that did not shape the rule, five questions each,
+  a 7B model, two different models as blind readers who agree on 235 of 240 counts
+  of facts. Points of 121: everything read with other rounding 103.5; 1024 far tokens
+  at random with their full weight 89.5; 1024 with a limit of 16 and half of them
+  by rare words 95; 4096 in the same way 104.5. On the questions that collect four
+  scattered statements about one thing the random blocks got 7 of 24, 1024 with words
+  14, 4096 with words 18, other rounding 22. Replies called broken, of 30: 10, 4,
+  0.5 and none. So the new choice replaces the published one. The random blocks were
+  better only at naming five subjects of the whole text, 27 of 30 against 21 for
+  other rounding; why is not known.'
+normative: true
+links:
+- target: REQ-0024
+  type: answers
+  stamp: sha256:289f4c92896ba830944fb802d741fe0ba77fe5609c8988f9aa5b2aeeb697cdef
+attrs:
+  outcome: holds
+  evidence: long/unseen_tally.txt, long/unseen_sheet1_t120_1.txt and the other sheets,
+    long/unseen_reader1_t120_1.json and the other scores, long/unseen_key.json, long/replies.txt
+  origin: ai

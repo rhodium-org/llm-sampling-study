@@ -856,3 +856,51 @@ t60 3 far1024 exact 3 59996 139.52 300 300 | 14374 56035 264 4111 295 389 472 35
 t60 3 far1024 follow exact 4 59985 293 300 0.2802
 t60 3 far1024 exact 4 59985 139.18 300 300 | 14374 34807 315 5309 40894 323 36532 12309 271 16 13 3070 654 3029 7208 323 22670 46905 367 334 2303 256 1096 3772 14521 1246 311 1598 93676 7208 3941 5248 70403 369 2664 5068 13 1084 14758 2155 6718 19777 1075 1565 10333 63 323 1565 46111 7808 323 5707 264 11116 369 15626 15279 2142 13 362 14175 7716 25 1446 646 990 279 93797 3563 15626 63 5181 311 7283 15626 15279 2142 11 892 40467 2176 14324 323 84648 6500 3941 70403 382 17 13 3070 30133 93676 7208 13600 745 334 2303 256 1096 949 14758 1246 311 1936 93676 7208 504 2530 11 2670 2155 1182 1412 1075 54809 11 19206 11 323 5264 3140 13 362 14175 7716 25 2014 1936 448 54809 1824 11 990 1565 6226 726 481 33 1936 481 35 22254 2668 94861 28 711 63 323 1221 1936 448 1565 6226 726 1177 5834 1936 1177 1676 17381 62338 18 13 3070 54213 7123 44 16022 220 17 13 21 334 2303 256 1096 3772 23497 389 1667 19643 7123 44 16022 220 17 13 21 11 264 3151 1614 369 2168 9471 13 362 14175 7716 25 1446 646 1598 44378 389 14340 476 7401 1667 279 3210 1565 1725 5834 8749 14 654 3029 1448 83 2277 54797 481 76 22082 54213 7123 44 16022 12 17 62 21 24882 4846 70 1014 28244 28242 19 10102 1245 77679 1704 62338 19 13 3070 4086 64 12820 334 2303 256 1096 949 14521 279 444 8747 12820 1614 11 892 11554 2176 1467 323 2168 8660 13 362 14175 7716 25 1446 646 5508 264 444 8747 12820 1614 311 56698 20538 3561 1667 1565 12669 12991 15918 14 2501 2277 14 14166 4954 39068
 t60 3 far1024 ATTN_READ 107 of 118 batches with lists, 0.0845 of the cells of these, a cell counted up to 177 times, 0 layers in full, 0 blocks by words
+speed 30 all 1 read 29999 tokens in 13.1 s
+speed 30 all 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 77, 1845 MHz
+speed 30 word1024 1 read 29999 tokens in 9.4 s
+speed 30 word1024 1 ATTN_READ 47 of 59 batches with lists, 0.1571 of the cells of these, a cell counted up to 16 times, 0 layers in full, 752 blocks by words
+speed 30 word1024 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 76, 1845 MHz
+speed 30 word4096 1 read 29999 tokens in 11.9 s
+speed 30 word4096 1 ATTN_READ 35 of 59 batches with lists, 0.2805 of the cells of these, a cell counted up to 16 times, 0 layers in full, 2240 blocks by words
+speed 30 word4096 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 75, 1845 MHz
+speed 60 all 1 read 59999 tokens in 41.9 s
+speed 60 all 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 78, 1845 MHz
+speed 60 word1024 1 read 59999 tokens in 18.8 s
+speed 60 word1024 1 ATTN_READ 106 of 118 batches with lists, 0.0853 of the cells of these, a cell counted up to 16 times, 0 layers in full, 1696 blocks by words
+speed 60 word1024 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 77, 1845 MHz
+speed 60 word4096 1 read 59999 tokens in 25.4 s
+speed 60 word4096 1 ATTN_READ 94 of 118 batches with lists, 0.1631 of the cells of these, a cell counted up to 16 times, 0 layers in full, 6016 blocks by words
+speed 60 word4096 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 76, 1845 MHz
+speed 120 all 1 read 119999 tokens in 149.0 s
+speed 120 all 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 78, 1845 MHz
+speed 120 word1024 1 read 119999 tokens in 38.2 s
+speed 120 word1024 1 ATTN_READ 223 of 235 batches with lists, 0.0447 of the cells of these, a cell counted up to 16 times, 0 layers in full, 3568 blocks by words
+speed 120 word1024 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 77, 1845 MHz
+speed 120 word4096 1 read 119999 tokens in 53.0 s
+speed 120 word4096 1 ATTN_READ 211 of 235 batches with lists, 0.0891 of the cells of these, a cell counted up to 16 times, 0 layers in full, 13504 blocks by words
+speed 120 word4096 1 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 75, 1860 MHz
+speed 120 word4096 2 read 119999 tokens in 53.0 s
+speed 120 word4096 2 ATTN_READ 211 of 235 batches with lists, 0.0891 of the cells of these, a cell counted up to 16 times, 0 layers in full, 13504 blocks by words
+speed 120 word4096 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 75, 1860 MHz
+speed 120 word1024 2 read 119999 tokens in 38.1 s
+speed 120 word1024 2 ATTN_READ 223 of 235 batches with lists, 0.0447 of the cells of these, a cell counted up to 16 times, 0 layers in full, 3568 blocks by words
+speed 120 word1024 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 75, 1845 MHz
+speed 120 all 2 read 119999 tokens in 149.1 s
+speed 120 all 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 6e3a798a7, card 78, 1845 MHz
+speed 60 word4096 2 read 59999 tokens in 25.1 s
+speed 60 word4096 2 ATTN_READ 94 of 118 batches with lists, 0.1631 of the cells of these, a cell counted up to 16 times, 0 layers in full, 6016 blocks by words
+speed 60 word4096 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 66, 1875 MHz
+speed 60 word1024 2 read 59999 tokens in 18.6 s
+speed 60 word1024 2 ATTN_READ 106 of 118 batches with lists, 0.0853 of the cells of these, a cell counted up to 16 times, 0 layers in full, 1696 blocks by words
+speed 60 word1024 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 69, 1860 MHz
+speed 60 all 2 read 59999 tokens in 40.8 s
+speed 60 all 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 77, 1845 MHz
+speed 30 word4096 2 read 29999 tokens in 11.9 s
+speed 30 word4096 2 ATTN_READ 35 of 59 batches with lists, 0.2805 of the cells of these, a cell counted up to 16 times, 0 layers in full, 2240 blocks by words
+speed 30 word4096 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 76, 1860 MHz
+speed 30 word1024 2 read 29999 tokens in 9.3 s
+speed 30 word1024 2 ATTN_READ 47 of 59 batches with lists, 0.1571 of the cells of these, a cell counted up to 16 times, 0 layers in full, 752 blocks by words
+speed 30 word1024 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 75, 1860 MHz
+speed 30 all 2 read 29999 tokens in 13.1 s
+speed 30 all 2 run with 0 MiB of the card in use before, exit 0, llama.cpp 04d3a03de, card 77, 1845 MHz

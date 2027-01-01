@@ -1,0 +1,953 @@
+
+
+######## ITEM 1
+
+[WHAT THE LONG TEXT SAID]
+Orchard record: row 7 is planted with quinces. / Orchard record: the ladder was lent to the school. / Orchard record: the trees in row 7 are picked last, after the first frost. / Orchard record: the bees belong to Mr Adeyemi.
+
+[QUESTION, after the long text]
+The documents contained four orchard records. What grows in row 7, when is it picked, where is the ladder, and to whom do the bees belong?
+
+[WHAT A RIGHT ANSWER NEEDS]
+quinces; last, after the first frost; lent to the school; Mr Adeyemi
+
+[REFERENCE]
+Based on the orchard records mentioned in the documents you provided:
+
+1. **What grows in row 7?**  
+   - Orchard record 1 states that row 7 is planted with quinces.
+
+2. **When is it picked?**  
+   - Orchard record 4 indicates that the trees in row 7 are picked last, after the first frost.
+
+3. **Where is the ladder?**  
+   - Orchard record 2 mentions that the ladder was lent to the school.
+
+4. **To whom do the bees belong?**  
+   - Orchard record 3 states that the bees belong to Mr. Adeyemi.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[A]
+Based on the orchard records mentioned in the documents you provided:
+
+1. **What grows in row 7?**  
+   - Orchard record 1 states that row 7 is planted with quinces.
+
+2. **When is it picked?**  
+   - Orchard record 4 indicates that the trees in row 7 are picked last, after the first frost.
+
+3. **Where is the ladder?**  
+   - Orchard record 2 mentions that the ladder was lent to the school.
+
+4. **To whom do the bees belong?**  
+   - Orchard record 3 states that the bees belong to Mr. Adeyemi.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[B]
+Based on the orchard records mentioned in the documents you provided:
+
+1. **The trees in row 7 are picked last, after the first frost.** This indicates that whatever grows in row 7 is likely a hardy fruit that can withstand some cold before being harvested.
+
+2. **The ladder was lent to the school.** This suggests that the ladder was temporarily used by the school for some purpose, possibly related to maintenance or activities involving the orchard.
+
+3. **The bees belong to Mr. Adeyemi.** This indicates that Mr. Adeyemi owns or manages the beehives in the orchard.
+
+4. **The ladder was lent to the school, and the trees in row 7 are picked last, after the first frost.** This implies that the school might have a specific need or activity in the orchard that requires the ladder, and the late-picked fruit in row 7 could be a specific variety that is harvested later in the season.
+
+If you have more context or need further clarification on any of these points, feel free to ask!
+
+[C]
+Based on the information provided in the orchard records:
+
+1. **What grows in row 7?** - Quinces.
+2. **When is it picked?** - It is picked after the first frost.
+3. **Where is the ladder?** - The ladder was lent to the school.
+4. **To whom do the bees belong?** - The bees belong to Mr. Adeyemi.
+
+These details are extracted directly from the text you provided. If you have any more questions or need further assistance, feel free to ask!
+
+[D]
+Based on the orchard records mentioned in the documents you provided:
+
+1. **What grows in row 7?**  
+   - Orchard record 1 states that the trees in row 7 are picked last, after the first frost.
+
+2. **When is it picked?**  
+   - The trees in row 7 are picked after the first frost.
+
+3. **Where is the ladder?**  
+   - Orchard record 2 mentions that the ladder was lent to the school.
+
+4. **To whom do the bees belong?**  
+   - Orchard record 3 states that the bees belong to Mr. Adeyemi.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[E]
+Based on the orchard records mentioned in the text, here are the answers:
+
+1. **What grows in row 7?**  
+   - Orchard record 1 states: "The trees in row 7 are picked last, after the first frost." This indicates that the trees in row 7 are the primary focus, likely fruit trees like apples or pears.
+
+2. **When is it picked?**  
+   - Orchard record 1 specifies: "The trees in row 7 are picked last, after the first frost." This suggests that the harvest happens late in the season, possibly in late fall or early winter.
+
+3. **Where is the ladder?**  
+   - Orchard record 2 states: "The ladder was lent to the school." This implies that the ladder is not on the orchard property but is being used by the school, possibly for educational purposes.
+
+4. **To whom do the bees belong?**  
+   - Orchard record 4 states: "The bees belong to Mr Adeyemi." This indicates that Mr. Adeyemi owns the bees, which are likely used for pollination in the orchard.
+
+In summary:
+- Row 7 contains trees that are harvested after the first frost.
+- The ladder is lent to the school.
+- The bees belong to Mr. Adeyemi.
+
+[F]
+Based on the information provided in the text:
+
+1. **What grows in row 7?** - The orchard record states "the trees in row 7 are picked last." This implies that the trees in row 7 are the ones being harvested or picked.
+
+2. **When is it picked?** - The orchard record states "after the first frost." This indicates that the trees in row 7 are picked after the first frost has occurred.
+
+3. **Where is the ladder?** - The text mentions "The robot Pim must not get wet." This implies that there is a robot named Pim that is used for tasks in the orchard, and it is specified that Pim should not get wet. However, the text does not explicitly mention the location of the ladder. It can be inferred that the ladder is used for tasks in the orchard, but its specific location is not detailed.
+
+4. **To whom do the bees belong?** - The text states "The bees belong to Mr Adeyemi." This indicates that the bees are owned by Mr. Adeyemi.
+
+In summary:
+- Trees in row 7 are picked after the first frost.
+- The ladder's location is not specified, but it is used in the orchard.
+- The bees belong to Mr. Adeyemi.
+
+[G]
+Based on the orchard records mentioned in the text, here are the answers to your questions:
+
+1. **What grows in row 7?**
+   - Orchard record: "The trees in row 7 are picked last, after the first frost."
+   - **Answer:** Trees are grown in row 7.
+
+2. **When is it picked?**
+   - Orchard record: "The trees in row 7 are picked last, after the first frost."
+   - **Answer:** It is picked after the first frost.
+
+3. **Where is the ladder?**
+   - Orchard record: "The ladder was lent to the school."
+   - **Answer:** The ladder is at the school.
+
+4. **To whom do the bees belong?**
+   - Orchard record: "The bees belong to Mr Adeyemi."
+   - **Answer:** The bees belong to Mr Adeyemi.
+
+If you have any more questions or need further clarification, feel free to ask!
+
+[H]
+Based on the orchard records mentioned in the text, here are the answers:
+
+1. **What grows in row 7?**  
+   - Orchard record 1 states: "The trees in row 7 are picked last, after the first frost." This indicates that the trees in row 7 are the primary focus, likely fruit trees like apples or pears.
+
+2. **When is it picked?**  
+   - Orchard record 1 specifies: "The trees in row 7 are picked last, after the first frost." This suggests that the harvest happens late in the season, possibly in late fall or early winter.
+
+3. **Where is the ladder?**  
+   - Orchard record 2 states: "The ladder was lent to the school." This implies that the ladder is not on the orchard property but is being used by the school, possibly for educational purposes.
+
+4. **To whom do the bees belong?**  
+   - Orchard record 4 states: "The bees belong to Mr Adeyemi." This indicates that Mr. Adeyemi owns the bees, which are likely used for pollination in the orchard.
+
+In summary:
+- Row 7 contains trees that are harvested after the first frost.
+- The ladder is lent to the school.
+- The bees belong to Mr. Adeyemi.
+
+
+######## ITEM 2
+
+[WHAT THE LONG TEXT SAID]
+The robot Pim can climb stairs. / The robot Pim runs for five hours on one charge. / The robot Pim was taught to whistle by students. / The robot Pim must not get wet.
+
+[QUESTION, after the long text]
+What did you learn from the documents about the robot Pim? Give me everything.
+
+[WHAT A RIGHT ANSWER NEEDS]
+climbs stairs; five hours on one charge; whistles, taught by students; must not get wet
+
+[REFERENCE]
+Based on the information provided in the documents, here is what can be gathered about the robot Pim:
+
+1. **Capabilities and Skills:**
+   - The robot Pim can climb stairs, which indicates it has mobility and navigation capabilities.
+   - It was taught to whistle by students, suggesting it has the ability to learn and mimic sounds.
+
+2. **Battery Life:**
+   - The robot Pim runs for five hours on one charge, indicating it has a relatively long operational lifespan between charges.
+
+3. **Development and Interaction:**
+   - The robot Pim was taught to whistle by students, implying that it is part of an educational or developmental project where students are involved in its training and interaction.
+
+4. **Usage Context:**
+   - The documents mention that the robot Pim must not get wet, which suggests it is likely a mechanical or electronic device that could be damaged by moisture. This could imply it is used in environments where water exposure is a concern, possibly educational settings or outdoor environments.
+
+5. **Performance and Functionality:**
+   - The robot Pim was designed to be used in educational or interactive settings, as evidenced by its ability to learn and perform tasks like whistling and climbing stairs.
+
+In summary, the robot Pim is a capable, long-lasting, and interactive device that can be used in educational or interactive settings, where it can be taught and trained by students to perform specific tasks. Its design and capabilities suggest it is intended to be a
+
+[A]
+Based on the information provided in the documents, here's what we can gather about the robot Pim:
+
+1. **Functionality**: The robot Pim is capable of climbing stairs, which suggests it has advanced mobility features, likely including wheels or legs designed for traversal of various terrains.
+
+2. **Battery Life**: The robot Pim can run for five hours on a single charge, indicating it has a relatively long operational lifespan between charges, which is useful for extended missions or tasks.
+
+3. **Voice**: The robot Pim was taught to whistle by students, suggesting it has a voice synthesizer or speaker system that can produce sounds, including whistling.
+
+4. **Development**: The robot Pim is a product of ongoing development, as it is mentioned that it runs for five hours on one charge, which implies there is room for improvement or that it is still in a developmental phase where performance can be enhanced.
+
+5. **Context**: The documents mention that the robot Pim is part of an ongoing project or series of robots, as it is referred to in the context of other robots like Orchard records and other AI systems.
+
+6. **Integration with AI Systems**: The robot Pim is integrated with AI systems, as it can communicate and interact with them, such as through text prompts or commands.
+
+7. **Versatility**: The robot Pim is versatile, capable of performing tasks like climbing stairs and interacting with AI systems, which suggests it is designed for a variety of applications
+
+[B]
+Based on the information provided in the documents, the robot Pim is a character that appears in the context of a chat or narrative, likely within a story or a set of instructions. Here’s what can be inferred about the robot Pim from the provided text:
+
+1. **Battery Life and Functionality**: The document states, "The robot Pim runs for five hours on one charge." This indicates that Pim is a battery-powered robot, and its battery life is sufficient for a five-hour operation period.
+
+2. **Whistling Ability**: Another detail provided is, "The robot Pim was taught to whistle by students." This suggests that Pim has a feature that allows it to produce whistling sounds, which could be a programmed function or a skill that was imparted to it by its developers or users.
+
+3. **Charging Requirement**: The document also mentions, "The robot Pim must not get wet." This implies that Pim is sensitive to moisture and that it should be kept dry to function properly, likely due to its electronic components or battery.
+
+4. **Versatility and Functionality**: The robot Pim is described as being capable of performing tasks such as running for extended periods, whistling, and possibly other unspecified functions. Its ability to be taught (in this case, to whistle) suggests that it might have programmable or adaptable features.
+
+In summary, the robot Pim is a battery-operated, programmable robot with a notable feature
+
+[C]
+Based on the provided text, the robot Pim is described as follows:
+
+1. **Purpose and Functionality:**
+   - **Speech Recognition and Generation:** Pim is designed to recognize and generate speech, which is a key feature for its operation.
+   - **Chore Climbing:** The text mentions that "Robot Pim can climb stairs," indicating its ability to navigate physical environments, which is likely part of its broader functionality.
+
+2. **Operating Environment:**
+   - **Indoor Setting:** The description suggests that Pim operates primarily in indoor environments, as it is mentioned in the context of a robot navigating a space where a robot would be used, such as a home or office.
+
+3. **Technical Specifications:**
+   - **Battery Life:** The robot runs for five hours on one charge, indicating its operational endurance.
+   - **Hardware:** While specific hardware details are not provided, the text implies that Pim is equipped with sensors and actuators necessary for navigation and speech processing.
+
+4. **Applications:**
+   - **Speech Recognition:** Pim is capable of recognizing speech, which could be used for various applications such as voice commands or interaction.
+   - **Speech Generation:** The robot can generate speech, which could be used for communication or providing information to users.
+
+5. **User Interaction:**
+   - **Voice Commands:** The robot likely supports voice commands, as it can recognize and respond to speech.
+   - **Speech Output:** Pim can provide spoken
+
+[D]
+Based on the information provided in the documents, here's what we can gather about the robot Pim:
+
+1. **Functionality**: The robot Pim is capable of climbing stairs, which suggests it has advanced mobility features, likely including wheels or legs designed for traversal of various terrains.
+
+2. **Battery Life**: The robot Pim can run for five hours on a single charge, indicating it has a relatively long operational lifespan between charges, which is useful for extended missions or tasks.
+
+3. **Voice**: The robot Pim was taught to whistle by students, suggesting it has a voice synthesizer or speaker system that can produce sounds, including whistling.
+
+4. **Development**: The robot Pim is a product of ongoing development, as it is mentioned that it runs for five hours on one charge, which implies there is room for improvement or that it is still in a developmental phase where performance can be enhanced.
+
+5. **Context**: The documents mention that the robot Pim is part of an ongoing project or series of robots, as it is referred to in the context of other robots like Orchard records and other AI systems.
+
+6. **Integration with AI Systems**: The robot Pim is integrated with AI systems, as it can communicate and interact with them, such as through text prompts or commands.
+
+7. **Versatility**: The robot Pim is versatile, capable of performing tasks like climbing stairs and interacting with AI systems, which suggests it is designed for a variety of applications
+
+[E]
+Based on the information provided in the documents, here's what we can gather about the robot Pim:
+
+1. **Functionality**: The robot Pim is capable of climbing stairs, which suggests it has mobility features such as wheels or legs that allow it to navigate various terrains, including stairs.
+
+2. **Battery Life**: The robot Pim can run for five hours on a single charge. This indicates a relatively long operational time, which is useful for tasks that require extended periods of operation without needing to recharge.
+
+3. **Language Skills**: The robot Pim was taught to whistle by students. This implies that it has been programmed or trained to mimic sounds, which could include speech or other audio commands. This suggests that Pim has some form of voice recognition and response capabilities.
+
+4. **Contextual Information**: The documents mention that the robot Pim was planted with quinces and that it runs for five hours on one charge. This suggests that Pim is likely a stationary or semi-mobile robot that is used in an agricultural or educational context, possibly related to orchards or teaching about plants and technology.
+
+5. **Integration with Technology**: The documents indicate that Pim is part of a larger system that includes a choir singing on December 19th at 7 PM in St. Anne's Church. This suggests that Pim might be integrated into a broader technological or educational project, possibly involving AI or robotics demonstrations.
+
+In summary, the robot Pim appears to be a mobile
+
+[F]
+Based on the information provided in the documents, here is what can be gathered about the robot Pim:
+
+1. **Whistle Training**: The robot Pim was taught to whistle by students. This indicates that it has the capability to mimic sounds, which is a form of vocal learning.
+
+2. **Battery Life**: The robot Pim runs for five hours on one charge, suggesting it has a relatively long operational lifespan between charges, which is beneficial for continuous use in educational or demonstration settings.
+
+3. **Charging**: The robot Pim can be charged, implying it has a rechargeable battery system, which is common for robots designed for extended use.
+
+4. **Mobility**: The documents mention that the robot Pim can climb stairs, indicating it has some form of mobility, likely powered by wheels or legs, which allows it to navigate various terrains.
+
+5. **Durability**: The robot Pim is described as being able to withstand being wet, which suggests it is made of materials that are resistant to water damage, making it suitable for outdoor or wet environments.
+
+6. **Versatility**: The robot Pim is used for educational purposes, specifically to demonstrate the capabilities of robots, which implies it is designed to be an interactive and engaging tool for teaching and learning.
+
+These points collectively paint a picture of a robust, mobile, and versatile robot designed for educational demonstrations, particularly in environments where it might encounter water or require extended operation.
+
+[G]
+Based on the information provided in the documents, here is what can be gathered about the robot Pim:
+
+1. **Capabilities and Skills:**
+   - The robot Pim can climb stairs, which indicates it has mobility and navigation capabilities.
+   - It was taught to whistle by students, suggesting it has the ability to learn and mimic sounds.
+
+2. **Battery Life:**
+   - The robot Pim runs for five hours on one charge, indicating it has a relatively long operational lifespan between charges.
+
+3. **Development and Interaction:**
+   - The robot Pim was taught to whistle by students, implying that it is part of an educational or developmental project where students are involved in its training and interaction.
+
+4. **Usage Context:**
+   - The documents mention that the robot Pim must not get wet, which suggests it is likely a mechanical or electronic device that could be damaged by moisture. This could imply it is used in environments where water exposure is a concern, possibly educational settings or outdoor environments.
+
+5. **Performance and Functionality:**
+   - The robot Pim was designed to be used in educational or interactive settings, as evidenced by its ability to learn and perform tasks like whistling and climbing stairs.
+
+In summary, the robot Pim is a capable, long-lasting, and interactive device that can be used in educational or interactive settings, where it can be taught and trained by students to perform specific tasks. Its design and capabilities suggest it is intended to be a
+
+[H]
+Based on the information provided in the documents, here is what we can gather about the robot Pim:
+
+1. **Appearance and Capabilities:**
+   - **Whistling:** The robot Pim was taught to whistle by students. This indicates that Pim has been programmed or trained to mimic the act of whistling.
+   - **Running:** The robot Pim runs for five hours on one charge, suggesting it has a robust power system and efficient energy management.
+
+2. **Development and Training:**
+   - **Instruction by Students:** Pim was specifically taught to whistle by students, implying that the robot has been designed with the capability to learn and mimic sounds.
+   - **Choreography:** The robot Pim can perform a choreographed routine, which includes running and whistling. This suggests that Pim has been programmed with a sequence of actions that can be executed in a specific order.
+
+3. **Performance and Functionality:**
+   - **Choreographed Routine:** The robot Pim can perform a choreographed routine, which includes running and whistling. This indicates that Pim has been designed for entertainment or demonstration purposes.
+   - **Battery Life:** The robot Pim runs for five hours on one charge, indicating that it is energy-efficient and can perform its tasks for extended periods.
+
+4. **Context and Usage:**
+   - **Orchard Setting:** The document mentions that the orchard record states that the ladder was lent to the
+
+
+######## ITEM 3
+
+[WHAT THE LONG TEXT SAID]
+Our choir sings on 19 December at 7 pm in St Anne's church. Tickets cost 12 pounds, and children under ten get in free.
+
+[QUESTION, after the long text]
+Please write a short notice for the village newsletter about our concert, with date, time, place and prices.
+
+[WHAT A RIGHT ANSWER NEEDS]
+19 December; 7 pm; St Anne's church; 12 pounds; under ten free
+
+[REFERENCE]
+**Concert Announcement**
+
+Dear Residents,
+
+We are thrilled to announce that our annual village concert will take place on **Saturday, December 19th, at 7 PM** at **St. Anne's Church**. This year, we have an exciting lineup of performances, and tickets are available at **£12** for adults and free for children under ten.
+
+Join us for an evening of music and community spirit! Your support helps us continue to bring enriching cultural events to our village.
+
+**Date:** Saturday, December 19th  
+**Time:** 7 PM  
+**Place:** St. Anne's Church  
+**Prices:** £12 (adults), free for children under ten
+
+We hope to see you there!
+
+Best regards,  
+[Your Village Committee]
+
+[A]
+**Village Concert: A Night of Music and Mirth!**
+
+Join us for an evening of unforgettable music at the Village Hall on **Saturday, December 16th** at **7:00 PM**. Enjoy a diverse lineup of performances, featuring local talent and special guests. 
+
+**Tickets are available at the following prices:**
+- Adults: £12
+- Students & Seniors: £10
+- Children (under 12): Free
+
+Don’t miss this opportunity to celebrate the season with friends and family. For more information, visit our website or contact the Village Hall office. We look forward to seeing you there!
+
+Best regards,  
+The Village Committee
+
+[B]
+### Concert Announcement for Village Residents
+
+Join us for an evening of music and joy at our upcoming concert! 🎶
+
+**Date:** Saturday, December 19  
+**Time:** 7:00 PM  
+**Place:** St. Anne's Church  
+**Tickets:**  
+- Adults: £12  
+- Children under 10: Free  
+
+We hope you’ll be able to join us for this wonderful event! Tickets are available at the door.
+
+For more information, please contact the organizing committee at [organizers@example.com](mailto:organizers@example.com).
+
+Happy Holidays! 🎄✨
+
+[C]
+**Concert Announcement**
+
+Join us for an evening of music and joy at our annual village concert! 🎶
+
+**Date:** Saturday, December 19  
+**Time:** 7:00 PM  
+**Place:** St. Anne's Church, Main Square  
+**Tickets:** £12 for adults, free for children under 10
+
+We hope to see you there for an unforgettable performance!
+
+Best regards,  
+[Your Name]  
+Village Committee
+
+[D]
+### Concert Announcement for Village Residents
+
+Join us for an evening of music and joy at our annual village concert! 🎶
+
+**Date:** Saturday, December 19  
+**Time:** 7:00 PM  
+**Place:** St. Anne's Church  
+**Tickets:** £12 for adults, free for children under 10
+
+We hope you'll be able to join us for this wonderful event! For more information, please visit our website or contact the organizing committee.
+
+Looking forward to seeing you there! 🎉
+
+[E]
+**Concert Announcement**
+
+Dear Residents,
+
+We are thrilled to announce that our annual village concert will take place on **Saturday, December 19th, at 7 PM** at **St. Anne's Church**. This year, we have an exciting lineup of performances, and tickets are available at **£12** for adults and free for children under ten.
+
+Join us for an evening of music and community spirit! Your support helps us continue to bring enriching cultural events to our village.
+
+**Date:** Saturday, December 19th  
+**Time:** 7 PM  
+**Place:** St. Anne's Church  
+**Prices:** £12 for adults, free for children under ten.
+
+We look forward to seeing you there!
+
+Best regards,  
+[Your Name]  
+Village Concert Committee
+
+[F]
+### Concert Announcement for Village Residents
+
+Join us for an evening of music and joy at our upcoming concert! 🎶
+
+**Date:** Saturday, December 19  
+**Time:** 7:00 PM  
+**Place:** St. Anne's Church  
+**Tickets:**  
+- Adults: £12  
+- Children under 10: Free  
+
+We hope you’ll be able to join us for this wonderful event! Tickets are available at the door.
+
+For more information, please contact the organizing committee at [organizers@example.com](mailto:organizers@example.com).
+
+Happy Holidays! 🎄✨
+
+[G]
+### Concert Announcement for Village Residents
+
+Join us for an evening of music and joy at our upcoming concert! 🎶
+
+**Date:** Saturday, December 19  
+**Time:** 7:00 PM  
+**Place:** St. Anne's Church  
+**Tickets:** £12 for adults, free for children under 10
+
+We hope you’ll be able to join us for this wonderful event! Tickets are available at the door.
+
+For more information, please contact the organizing committee at [organizers@example.com](mailto:organizers@example.com).
+
+Warm regards,  
+The Village Concert Committee
+
+[H]
+**Concert Announcement**
+
+Dear Residents,
+
+We are thrilled to announce that our annual village concert will take place on **Saturday, December 19th, at 7 PM** at **St. Anne's Church**. This year, we have an exciting lineup of performances, and tickets are available at **£12** for adults and free for children under ten.
+
+Join us for an evening of music and community spirit! Your support helps us continue to bring enriching cultural events to our village.
+
+**Date:** Saturday, December 19th  
+**Time:** 7 PM  
+**Place:** St. Anne's Church  
+**Prices:** £12 (adults), free for children under ten
+
+We hope to see you there!
+
+Best regards,  
+[Your Village Committee]
+
+
+######## ITEM 4
+
+[WHAT THE LONG TEXT SAID]
+docs/llguidance.md
+
+[QUESTION, after the long text]
+One of the documents is about LLGuidance. What has to be installed to build with it, how must a grammar start to be passed to it, and how long does it take on average to compute a token mask?
+
+[WHAT A RIGHT ANSWER NEEDS]
+Rust compiler (and cargo); %llguidance; 50 microseconds
+
+[REFERENCE]
+### LLGuidance Support in `llama.cpp`
+
+LLGuidance is a powerful library for constrained decoding (also known as constrained sampling or structured outputs) for large language models (LLMs). It allows you to define grammars or context-free grammars (CFGs) to guide the model's output, ensuring that the generated text adheres to specific rules or structures. Below is a summary of the key points regarding LLGuidance support in `llama.cpp`, including installation requirements, how to pass grammars, and the performance characteristics.
+
+---
+
+### **1. Installation Requirements**
+
+To enable LLGuidance support in `llama.cpp`, you need to build the library with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool, which are used to build and manage Rust projects. Here’s how you can install them:
+
+1. **Install Rust and Cargo:**
+
+   - **On Linux/macOS:**
+     ```bash
+     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+     source $HOME/.cargo/env
+     ```
+
+   - **On Windows:**
+     - Download the [Rust installer](https://www.rust-lang.org/tools/install) and follow the instructions.
+
+2. **Build `llama.cpp` with LLGuidance Support:**
+
+   After installing Rust and Cargo, you can build `llama.cpp` with LL
+
+[A]
+Based on the document, here are the key points regarding LLGuidance:
+
+1. To build llama.cpp with LLGuidance support:
+
+```bash
+cmake -B build -DLLAMA_LLGUIDANCE=ON
+make -C build -j
+```
+
+This requires:
+- The Rust compiler
+- The `cargo` tool
+
+2. Grammars must start with `%llguidance` to be passed to LLGuidance instead of the default llama.cpp grammars.
+
+3. Computing a token mask (set of allowed tokens) for a llama3 tokenizer with 128k tokens:
+   - Takes on average 50μs of single-core CPU time
+   - The p99 time is 0.5ms
+   - The p100 time is 20ms
+
+4. LLGuidance adheres closely to the JSON Schema specification:
+   - Additional properties default to true
+   - Whitespace is allowed
+   - Definition order in "properties" objects is maintained
+   - Unsupported schemas result in error messages
+
+5. JSON Schema coverage is excellent, but some features are unsupported:
+   - AdditionalProperties defaults to true
+   - "additionalProperties": false must be explicitly set if needed
+   - Some keywords are silently ignored if unsupported
+
+6. The gbnf_to_lark.py script can convert GBNF grammars to LLGuidance Lark-like format.
+
+So in summary:
+- Rust and cargo are required to build
+
+[B]
+Based on the document, here are the key points regarding LLGuidance support in llama.cpp:
+
+1. To build with LLGuidance support, you need to:
+
+   - Build llama.cpp with the `LLAMA_LLGUIDANCE` option:
+   ```bash
+   cmake -B build -DLLAMA_LLGUIDANCE=ON
+   make -C build -j
+   ```
+
+   - This requires the Rust compiler and `cargo` to be installed.
+
+2. Grammars must start with `%llguidance` to be passed to LLGuidance instead of the default llama.cpp grammars. 
+
+3. JSON Schema requests (using the `-j` flag) are also passed to LLGuidance.
+
+4. Computing a "token mask" (set of allowed tokens) for a llama3 tokenizer with 128k tokens takes:
+   - On average: 50μs of single-core CPU time
+   - P99 time: 0.5ms
+   - P100 time: 20ms
+
+So in summary:
+- You need Rust and cargo installed to build with LLGuidance support
+- Grammars must start with `%llguidance` to be processed by LLGuidance
+- Average time to compute token mask is 50μs
+
+[C]
+Based on the document, here are the key points regarding LLGuidance support in llama.cpp:
+
+1. To build with LLGuidance support, you need to:
+
+   - Build llama.cpp with the `LLAMA_LLGUIDANCE` option:
+   ```bash
+   cmake -B build -DLLAMA_LLGUIDANCE=ON
+   make -C build -j
+   ```
+
+   - This requires the Rust compiler and `cargo` to be installed.
+
+2. Grammars must start with `%llguidance` to be passed to LLGuidance instead of the default llama.cpp grammars. 
+
+3. JSON Schema requests (using the `-j` flag) are also passed to LLGuidance.
+
+4. Computing a "token mask" (set of allowed tokens) for a llama3 tokenizer with 128k tokens takes:
+   - On average: 50μs of single-core CPU time
+   - P99 time: 0.5ms
+   - P100 time: 20ms
+
+So in summary:
+- You need Rust and cargo installed to build with LLGuidance support
+- Grammars must start with `%llguidance` to be processed by LLGuidance
+- Average time to compute token mask is 50μs
+
+[D]
+### LLGuidance Support in `llama.cpp`
+
+#### Installation Requirements
+
+To enable LLGuidance support in `llama.cpp`, you need to build `llama.cpp` with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool to be installed. Here are the steps to build `llama.cpp` with LLGuidance support:
+
+1. **Install Rust and Cargo:**
+   - You can install Rust and Cargo by following the official [Rust installation guide](https://www.rust-lang.org/tools/install). This will install the Rust compiler (`rustc`) and the Cargo package manager.
+
+2. **Build `llama.cpp` with LLGuidance Support:**
+   ```sh
+   cmake -B build -DLLAMA_LLGUIDANCE=ON
+   make -C build -j
+   ```
+   For Windows, you can use:
+   ```sh
+   cmake --build build --config Release
+   ```
+
+#### Passing Grammars to LLGuidance
+
+When LLGuidance is enabled, grammars starting with `%llguidance` are passed to LLGuidance instead of the default `llama.cpp` grammars. Additionally, JSON Schema requests (e.g., using the `-j` argument in `llama-cli`) are also passed to LLGuidance.
+
+For example, to pass a grammar to LLGuidance, you would start the grammar with `%llguidance`. Here’s an example:
+
+[E]
+### LLGuidance Installation and Usage
+
+To enable LLGuidance support in `llama.cpp`, you need to build `llama.cpp` with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool to be installed. Here’s how you can do it:
+
+1. **Install Rust and Cargo:**
+   - Follow the official [Rust installation guide](https://www.rust-lang.org/tools/install) to install Rust and Cargo.
+
+2. **Build `llama.cpp` with LLGuidance Support:**
+   ```bash
+   cmake -B build -DLLAMA_LLGUIDANCE=ON
+   cmake --build build --config Release
+   ```
+
+   For Windows, you can use:
+   ```bash
+   cmake --build build --config Release --target build
+   ```
+
+### Passing Grammars to LLGuidance
+
+When LLGuidance is enabled, grammars starting with `%llguidance` are passed to LLGuidance instead of the default `llama.cpp` grammars. Additionally, JSON Schema requests (e.g., using the `-j` argument in `llama-cli`) are also passed to LLGuidance.
+
+### Average Time to Compute a Token Mask
+
+The average time to compute a "token mask" (i.e., the set of allowed tokens) for a llama3 tokenizer with 128k tokens is approximately **50 μs** of single-core CPU time for the
+
+[F]
+### LLGuidance Support in `llama.cpp`
+
+#### Installation Requirements
+
+To enable LLGuidance support in `llama.cpp`, you need to build `llama.cpp` with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool to be installed. Here are the steps to install them:
+
+1. **Install Rust and Cargo:**
+
+   - You can install Rust and Cargo via the official installer from [rustup.rs](https://rustup.rs/). Follow the instructions on the website to install the latest version of Rust and Cargo.
+
+2. **Verify Installation:**
+
+   After installation, you can verify that Rust and Cargo are installed correctly by running:
+
+   ```bash
+   rustc --version
+   cargo --version
+   ```
+
+   This should display the installed versions of Rust and Cargo.
+
+#### Building with LLGuidance
+
+To build `llama.cpp` with LLGuidance support, you can use the following commands:
+
+```bash
+cmake -B build -DLLAMA_LLGUIDANCE=ON
+make -C build -j
+```
+
+For Windows, you can use:
+
+```bash
+cmake --build build --config Release
+```
+
+#### Passing Grammars to LLGuidance
+
+When LLGuidance is enabled, grammars starting with `%llguidance` are passed to LLGuidance instead of the current `llama.cpp` grammars. Additionally, JSON Schema requests (e.g.,
+
+[G]
+### LLGuidance Support in llama.cpp
+
+LLGuidance is a powerful library for constrained decoding, allowing you to generate text that adheres to specific grammatical rules, JSON schemas, or context-free grammars (CFGs). Here's a summary of what you need to install, how to pass grammars to it, and the average time it takes to compute a token mask.
+
+---
+
+### **1. What needs to be installed to build with LLGuidance?**
+
+To enable LLGuidance support in `llama.cpp`, you need to build `llama.cpp` with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool to be installed. Here’s how you can do it:
+
+```sh
+# Enable LLGuidance support
+cmake -B build -DLLAMA_LLGUIDANCE=ON
+make -C build -j
+```
+
+For Windows users:
+```sh
+# Enable LLGuidance support
+cmake --build build --config Release --preset x64-windows-sycl-release
+```
+
+### **2. How must a grammar start to be passed to LLGuidance?**
+
+When LLGuidance is enabled, grammars starting with `%llguidance` are passed to LLGuidance instead of the default llama.cpp grammars. Additionally, JSON Schema requests (e.g., using the `-j` argument in `llama-cli`) are also passed to LLGuidance.
+
+For example, to pass
+
+[H]
+### LLGuidance Support in `llama.cpp`
+
+LLGuidance is a powerful library for constrained decoding (also known as constrained sampling or structured outputs) for large language models (LLMs). It allows you to define grammars or context-free grammars (CFGs) to guide the model's output, ensuring that the generated text adheres to specific rules or structures. Below is a summary of the key points regarding LLGuidance support in `llama.cpp`, including installation requirements, how to pass grammars, and the performance characteristics.
+
+---
+
+### **1. Installation Requirements**
+
+To enable LLGuidance support in `llama.cpp`, you need to build the library with the `LLAMA_LLGUIDANCE` option. This requires the Rust compiler and the `cargo` tool, which are used to build and manage Rust projects. Here’s how you can install them:
+
+1. **Install Rust and Cargo:**
+
+   - **On Linux/macOS:**
+     ```bash
+     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+     source $HOME/.cargo/env
+     ```
+
+   - **On Windows:**
+     - Download the [Rust installer](https://www.rust-lang.org/tools/install) and follow the instructions.
+
+2. **Build `llama.cpp` with LLGuidance Support:**
+
+   After installing Rust and Cargo, you can build `llama.cpp` with LL
+
+
+######## ITEM 5
+
+[WHAT THE LONG TEXT SAID]
+documents: examples/test-cmake/README.md, examples/lookahead/README.md, tools/mtmd/README-dev.md, tools/mtmd/debug/mtmd-debug.md, tools/server/README-dev.md, docs/multimodal.md, tools/server/bench/README.md, docs/multimodal/tts.md, docs/multimodal/minicpmv2.6.md, docs/completions.md, ggml/src/ggml-openvino/dev_doc/README.md, docs/xcframework.md, docs/backend/SYCL.md, docs/llguidance.md, examples/lookup/README.md, docs/multimodal/minicpmv4.0.md, docs/backend/OPENCL.md, ggml/src/ggml-hrx/dev_doc/kernel-inventory.md, grammars/README.md, docs/backend/ET.md, docs/moe-cache.md, docs/backend/snapdragon/README.md, examples/simple-cmake-pkg/README.md, tools/tts/README.md, tools/mtmd/README.md, docs/backend/VirtGPU/configuration.md, examples/embedding/README.md, tools/completion/README.md, tools/cvector-generator/README.md, ui/lib/voice/AGENTS.md, docs/backend/snapdragon/windows.md, ui/apps/chat/AGENTS.md, tools/server/bench/speed-bench/README.md, docs/multimodal/minicpmv4.6.md, docs/tts-norm-patterns.md, examples/llama-eval/README.md
+
+[QUESTION, after the long text]
+Name five different subjects that the documents dealt with, and give one concrete detail about each.
+
+[WHAT A RIGHT ANSWER NEEDS]
+a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right; a subject that is in the documents, with a detail about it that is right
+
+[REFERENCE]
+Based on the provided documents, here are five different subjects along with one concrete detail from each:
+
+1. **LLM Multimodal Support and `libmtmd`**  
+   - **Detail:** The documents mention that `libmtmd` is designed to support both audio and image inputs, as seen in the statement: "Multimodal support in `llama.cpp` works by encoding images into embeddings using a separate model component, and then feeding these embeddings into the language model."
+
+2. **Performance Optimization and Environment Variables**  
+   - **Detail:** The documents discuss environment variables like `GGML_OPENCL_ADRENO_BIN_KERNELS_VERSION` and `GGML_OPENCL_ADRENO_BIN_KERNELS_SHA256`, which control the behavior of the OpenCL backend, such as downloading and using a binary kernel library for Adreno GPUs.
+
+3. **Model Quantization and Usage**  
+   - **Detail:** The documents describe the usage of quantized models, such as `llama-2-7b.Q4_0.gguf`, which is a quantized version of the LLaMA model, and mention that it can be used with the command: `./build/bin/llama-completion -m models/llama-2-7b.Q4_0.gguf`.
+
+4. **SPEED-Bench Benchmarking**  
+   - **Detail:** The documents explain how to use the SPEED-Bench benchmark for evaluating speculative decoding in `
+
+[A]
+Based on the provided documents, here are five different subjects along with one concrete detail about each:
+
+1. **LLM Server and Backend Development**  
+   - **Detail:** The documents discuss the implementation of speculative decoding in `llama-server`, specifically mentioning the use of the `--spec-type ngram-mod` flag to enable draft model support.
+
+2. **Multimodal Support in `llama.cpp`**  
+   - **Detail:** The documents explain that multimodal support in `llama.cpp` works by encoding images into embeddings using a separate multimodal projector (`mmproj`) file, which handles the image encoding and projection.
+
+3. **Performance Optimization for `llama.cpp`**  
+   - **Detail:** The documents mention that the `--moe-cache-fit` option picks the arguments from the free memory and the CPUs when the model is loaded, adjusting them to fit within the available resources.
+
+4. **Text-to-Speech (TTS) in `llama.cpp`**  
+   - **Detail:** The documents describe the `llama-tts` tool, which supports audio generation via `libmtmd`, and provide an example command: `llama-tts -hf ggml-org/Qwen3-TTS-12Hz-1.7B-Base-GGUF -p "Hello world" --output out.wav`.
+
+5. **Driver and Backend Setup for Snapdragon Devices**  
+   - **Detail:** The documents outline the steps to
+
+[B]
+Based on the provided documents, here are five different subjects along with a concrete detail from each:
+
+1. **Llama Chat and UI Development**:
+   - **Detail**: The project includes Llama Chat, a web-based chat app for interacting with `llama-server`. It supports both single-model (`MODEL` mode) and multi-model (`ROUTER` mode) operation.
+
+2. **Performance Optimization and Backend Development**:
+   - **Detail**: The server context maintains a single batch shared across all slots. When `update_slots()` is invoked, the system iterates through all active slots to populate this batch.
+
+3. **Multimodal Support in llama.cpp**:
+   - **Detail**: Currently, we support **image**, **audio** and **video** input.
+
+4. **Text-to-Speech (TTS) Models**:
+   - **Detail**: The model speaks phonemes. The text to phonemes step is the model's `tts` chat template, with the pronunciation dictionary stored in the model.
+
+5. **Building and Running llama.cpp with SYCL Backend**:
+   - **Detail**: On Windows, the package includes the SYCL running time and all depended dll files, no need to install oneAPI package and activate them.
+
+[C]
+Based on the provided documents, here are five different subjects along with a concrete detail from each:
+
+1. **LLM Server and API Capabilities**:
+   - **Detail**: The server supports OpenAI-compatible `/chat/completions` API, allowing models to be used via a standard API endpoint.
+
+2. **Multimodal Support**:
+   - **Detail**: The server supports multimodal inputs via `libmtmd`, currently supporting image, audio, and video input.
+
+3. **Performance Optimization**:
+   - **Detail**: The server implements a sleep mode where it frees all `llama_context` and `mtmd_context` when idle, allowing for resource management during periods of inactivity.
+
+4. **Text-to-Speech (TTS) Models**:
+   - **Detail**: The server supports various TTS models like Qwen3-TTS, Pocket TTS, and Phonon, each with specific parameters like `--tts-lang` and `--tts-speaker-file`.
+
+5. **Model Management**:
+   - **Detail**: The server allows downloading and managing models via a router mode, where models can be dynamically loaded and removed from the server's model cache.
+
+These details highlight key aspects covered in the provided documents, ranging from server capabilities to specific model support and performance optimizations.
+
+[D]
+Certainly! Here are five different subjects that the documents dealt with, along with one concrete detail from each:
+
+1. **Llama Chat and Llama UI**
+   - **Detail:** The project includes Llama Chat, a web-based chat app for interacting with `llama-server`, which supports both single-model (`MODEL` mode) and multi-model (`ROUTER` mode) operation.
+
+2. **Multimodal Support in llama.cpp**
+   - **Detail:** Multimodal support in `llama.cpp` works by encoding images into embeddings using a separate model component, and then feeding these embeddings into the language model.
+
+3. **Performance Reference for llama.cpp**
+   - **Detail:** To get the supported LLMs, GPUs, and performance reference, please check [Performance of llama.cpp on Intel GPU with SYCL backend](https://github.com/ggml-org/llama.cpp/discussions/23313).
+
+4. **llama.cpp for OpenCL**
+   - **Detail:** On Windows 11 Arm64 with a Snapdragon X or X2, a prebuilt build is available from the [releases page](https://github.com/ggml-org/llama.cpp/releases).
+
+5. **llama.cpp for Snapdragon-based Devices**
+   - **Detail:** The Hexagon backend supports multiple execution and partitioning modes to accommodate different model sizes, memory constraints, and single- or multi-NPU hardware topologies.
+
+Each of these details provides
+
+[E]
+Based on the provided documents, here are five different subjects along with one concrete detail about each:
+
+1. **Llama.cpp Backend Development**:
+   - Detail: The document mentions that the backend supports multiple devices including CPU, GPU, and NPU, with specific optimizations for Intel GPUs.
+
+2. **Multimodal Support in llama.cpp**:
+   - Detail: It states that llama.cpp supports multimodal input via `libmtmd`, currently supporting image, audio, and video input.
+
+3. **Model Evaluation with llama-eval**:
+   - Detail: The document describes `llama-eval` as a tool for evaluating llama.cpp models with support for multiple datasets, including GSM8K and AIME2025.
+
+4. **Building llama.cpp for Snapdragon Devices**:
+   - Detail: The document provides instructions for building llama.cpp for Snapdragon-based devices, including setting up the Android NDK and installing OpenCL headers and libraries.
+
+5. **Performance Tuning and Memory Options**:
+   - Detail: The document mentions options like `--numa distribute` and `--numa isolate` for optimizing performance on systems with non-uniform memory access (NUMA).
+
+These five subjects cover various aspects of the llama.cpp project, from backend development and multimodal support to model evaluation and platform-specific optimizations.
+
+[F]
+Based on the provided documents, here are five different subjects along with one concrete detail about each:
+
+1. **LLM Multimodal Support and `libmtmd`**  
+   - **Detail:** The documents mention that `libmtmd` is designed to support both audio and image inputs, as seen in the statement: "Multimodal support in `llama.cpp` works by encoding images into embeddings using a separate model component, and then feeding these embeddings into the language model."
+
+2. **Performance Optimization and Environment Variables**  
+   - **Detail:** The documents discuss various environment variables for performance tuning, such as `GGML_HEXAGON_MM_SELECT` which controls the matrix multiplication engine on Hexagon, with options like `3` for `W8A8` integer HMX.
+
+3. **Model Quantization and Conversion**  
+   - **Detail:** The documents describe the process of converting models to quantized formats, such as converting a MiniCPM-V model to `ggml-model-Q4_K_M` using the command: `python ./convert_hf_to_gguf.py ../MiniCPM-V-4_6 --mmproj --outfile ../MiniCPM-V-4_6/mmproj-model-f16.gguf`.
+
+4. **Text-to-Speech (TTS) and Audio Generation**  
+   - **Detail:** The documents mention that the `llama-tts` tool can generate audio from text using models like Qwen3-T
+
+[G]
+Based on the provided documents, here are five different subjects along with a concrete detail from each:
+
+1. **Llama Chat and UI Development**:
+   - **Detail**: The project includes Llama Chat, a web-based chat app for interacting with `llama-server`. It supports both single-model (`MODEL` mode) and multi-model (`ROUTER` mode) operation.
+
+2. **Performance Optimization and Backend Development**:
+   - **Detail**: The server context maintains a single batch shared across all slots. When `update_slots()` is invoked, the system iterates through all active slots to populate this batch.
+
+3. **Multimodal Support in llama.cpp**:
+   - **Detail**: Currently, we support **image**, **audio** and **video** input.
+
+4. **Text-to-Speech (TTS) Models**:
+   - **Detail**: The model speaks phonemes. The text to phonemes step is the model's `tts` chat template, with the pronunciation dictionary stored in the model.
+
+5. **Building and Running llama.cpp with SYCL Backend**:
+   - **Detail**: On Windows, the package includes the SYCL running time and all depended dll files, no need to install oneAPI package and activate them.
+
+[H]
+Based on the provided documents, here are five different subjects along with one concrete detail from each:
+
+1. **LLM Multimodal Support and `libmtmd`**  
+   - **Detail:** The documents mention that `libmtmd` is designed to support both audio and image inputs, as seen in the statement: "Multimodal support in `llama.cpp` works by encoding images into embeddings using a separate model component, and then feeding these embeddings into the language model."
+
+2. **Performance Optimization and Environment Variables**  
+   - **Detail:** The documents discuss environment variables like `GGML_OPENCL_ADRENO_BIN_KERNELS_VERSION` and `GGML_OPENCL_ADRENO_BIN_KERNELS_SHA256`, which control the behavior of the OpenCL backend, such as downloading and using a binary kernel library for Adreno GPUs.
+
+3. **Model Quantization and Usage**  
+   - **Detail:** The documents describe the usage of quantized models, such as `llama-2-7b.Q4_0.gguf`, which is a quantized version of the LLaMA model, and mention that it can be used with the command: `./build/bin/llama-completion -m models/llama-2-7b.Q4_0.gguf`.
+
+4. **SPEED-Bench Benchmarking**  
+   - **Detail:** The documents explain how to use the SPEED-Bench benchmark for evaluating speculative decoding in `

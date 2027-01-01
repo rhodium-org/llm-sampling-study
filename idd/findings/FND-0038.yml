@@ -1,0 +1,21 @@
+uid: FND-0038
+type: finding
+status: proposed
+title: On a card 120000 tokens are read in 53 seconds instead of 149
+text: 'RTX 2060, the 1.5B model with all its weights on the card, keys and values
+  F16, batches of 512, two rounds that differ by 1.1 s at most. 30000 tokens: normal
+  13.1 s, 4096 far tokens 11.9, 1024 far tokens 9.4. 60000: 41.9, 25.4, 18.8. 120000:
+  149, 53, 38. Normal reading slows down with the length, from 2290 to 805 tokens
+  per second on average; with 1024 far tokens it stays at about 3200.'
+normative: true
+links:
+- target: REQ-0019
+  type: answers
+  stamp: sha256:50b11a40e27827df339f639e1415cc93bf4ffa9726e35c18c09db4c372bb5dec
+- target: REQ-0022
+  type: answers
+  stamp: sha256:794d9d8d2e037c185f7ef2e6dac2e33661fc901a852e576d01df7991d130dc0d
+attrs:
+  outcome: holds
+  evidence: long/replies.txt (speed ...), gpu/long_texts.sh
+  origin: ai
